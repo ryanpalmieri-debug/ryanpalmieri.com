@@ -1,0 +1,65 @@
+export const highlight = {
+  name: 'highlight',
+  title: 'Highlight',
+  type: 'document',
+  fields: [
+    {
+      name: 'headline',
+      title: 'Headline',
+      type: 'string',
+      validation: Rule => Rule.required(),
+    },
+    {
+      name: 'displayDate',
+      title: 'Display date',
+      type: 'string',
+      description: 'Shown as entered, e.g. "September 2026" or "Spring 2026".',
+      validation: Rule => Rule.required(),
+    },
+    {
+      name: 'exactDate',
+      title: 'Exact date',
+      type: 'date',
+      description: 'Optional. Only when the exact date is known.',
+    },
+    {
+      name: 'contribution',
+      title: 'My contribution',
+      type: 'text',
+      rows: 3,
+      description: 'One sentence, in Ryan’s voice, explaining the role and the milestone.',
+      validation: Rule => Rule.required(),
+    },
+    {
+      name: 'sourceUrl',
+      title: 'Source link',
+      type: 'url',
+      description: 'Public URL for the article, announcement, or video.',
+      validation: Rule => Rule.required(),
+    },
+    {
+      name: 'linkLabel',
+      title: 'Link label',
+      type: 'string',
+      description: 'Descriptive label, e.g. "Read the Forbes story".',
+      validation: Rule => Rule.required(),
+    },
+    {
+      name: 'relatedProject',
+      title: 'Related project',
+      type: 'reference',
+      to: [{ type: 'work' }],
+      description: 'Optional. Lets the highlight appear on its project page.',
+    },
+    {
+      name: 'thumbnail',
+      title: 'Thumbnail',
+      type: 'image',
+      options: { hotspot: true },
+      description: 'Optional.',
+    },
+  ],
+  preview: {
+    select: { title: 'headline', subtitle: 'displayDate', media: 'thumbnail' },
+  },
+}

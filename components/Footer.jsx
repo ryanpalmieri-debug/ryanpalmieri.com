@@ -1,23 +1,65 @@
+import { site } from '../data/site'
+
+function ExternalArrow({ size = 12 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
 export default function Footer() {
   return (
-    <footer style={{
-      width: '100%', borderTop: '1px solid var(--color-silver)',
-      padding: '32px var(--container-padding-x)',
-      display: 'flex', justifyContent: 'center',
-    }}>
-      <div style={{
-        width: '100%', maxWidth: 'var(--container-max-width)',
-        display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 24, flexWrap: 'wrap',
-        fontSize: 13, fontWeight: 500, letterSpacing: '-0.42px',
-        color: 'var(--color-tundora)',
-      }}>
-        <span>© 2026 Ryan Palmieri. All rights reserved.</span>
-        <div style={{ display: 'flex', gap: 24 }}>
-          <a href="https://www.linkedin.com/in/ryan-palmieri-715190213/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-tundora)', textDecoration: 'none' }}>LinkedIn</a>
-          <a href="https://x.com/ryanppalmieri" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-tundora)', textDecoration: 'none' }}>X</a>
-          <a href="mailto:ryanpalmieri@gmail.com" style={{ color: 'var(--color-tundora)', textDecoration: 'none' }}>Email</a>
+    <footer id="contact" className="ed-footer">
+      <div className="ed-container">
+        <hr className="ed-rule" />
+        <div className="ed-footer-row">
+          <div>
+            <h2 className="ed-footer-heading">Let’s talk.</h2>
+            <p className="ed-footer-availability">{site.availability}</p>
+          </div>
+          <div className="ed-footer-links">
+            <a href={`mailto:${site.email}`} className="ed-link ed-footer-email">
+              {site.email} <ExternalArrow />
+            </a>
+            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="ed-link ed-footer-li">
+              LinkedIn <ExternalArrow size={10} />
+            </a>
+          </div>
         </div>
       </div>
+      <style>{`
+        .ed-footer { padding: 24px 0 72px; background: var(--paper); }
+        .ed-footer-row {
+          display: flex; justify-content: space-between; align-items: flex-start;
+          gap: 32px; padding-top: 48px; flex-wrap: wrap;
+        }
+        .ed-footer-heading {
+          margin: 0 0 14px;
+          font-size: clamp(30px, 3vw, 40px); font-weight: 600;
+          letter-spacing: -1px; color: var(--ink-strong);
+        }
+        .ed-footer-availability {
+          margin: 0; max-width: 560px;
+          font-size: 16px; line-height: 1.6; color: var(--ink-soft);
+        }
+        .ed-footer-links {
+          display: flex; flex-direction: column; align-items: flex-end; gap: 12px;
+          padding-top: 10px;
+        }
+        .ed-footer-email {
+          display: inline-flex; align-items: center; gap: 6px;
+          font-size: clamp(17px, 1.6vw, 20px); font-weight: 500;
+        }
+        .ed-footer-li {
+          display: inline-flex; align-items: center; gap: 5px;
+          font-size: 15px;
+        }
+        @media (max-width: 700px) {
+          .ed-footer-row { flex-direction: column; }
+          .ed-footer-links { align-items: flex-start; padding-top: 0; }
+        }
+      `}</style>
     </footer>
   )
 }

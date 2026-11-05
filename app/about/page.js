@@ -1,52 +1,110 @@
-import SectionAbout from '../../components/SectionAbout'
-import SectionProcess from '../../components/SectionProcess'
-import SectionContact from '../../components/SectionContact'
+import { about, site } from '../../data/site'
 
-export const metadata = { title: 'About — Ryan Palmieri' }
+export const metadata = {
+  title: 'About — Ryan Palmieri',
+  description: about.intro,
+}
 
-const experience = [
-  { title: 'Head of Marketing (Contract)', company: 'DevSpot', date: '2026 — Present' },
-  { title: 'Head of Marketing', company: 'Gaia', date: '2024 — 2026' },
-  { title: 'Director of Brand Marketing & Creative', company: '4K Protocol', date: '2021 — 2024' },
-  { title: 'Director / Supervising Producer', company: 'Warner Bros / DC Comics', date: '2019 — 2020' },
-  { title: 'Production Operations & Logistics', company: 'RadicalMedia', date: '2009 — 2019' },
-]
+function ExternalArrow({ size = 11 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
 
 export default function AboutPage() {
   return (
-    <main style={{ width: '100%' }}>
-      <SectionAbout />
+    <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
+      <section className="ed-container ed-about">
+        <p className="ed-about-kicker">About</p>
+        <h1 className="ed-about-heading">{about.heading}</h1>
+        <p className="ed-about-intro">{about.intro}</p>
 
-      <section style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
-        <div style={{
-          width: '100%', maxWidth: 'var(--container-max-width)',
-          padding: '0 var(--container-padding-x) 120px',
-          display: 'flex', flexDirection: 'column', gap: 32,
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-            <span style={{ fontSize: 'var(--font-size-sm)', fontWeight: 500, letterSpacing: 'var(--letter-spacing-sm)', color: 'var(--color-cod-gray)' }}>/Experience</span>
-            <span style={{ fontSize: 'var(--font-size-sm)', fontWeight: 500, letterSpacing: 'var(--letter-spacing-sm)', color: 'var(--color-gray)' }}>2009 — Present</span>
+        <hr className="ed-rule" />
+
+        {about.sections.map((s) => (
+          <div className="ed-about-row" key={s.label}>
+            <h2 className="ed-about-label">{s.label}</h2>
+            <p className="ed-about-text">{s.body}</p>
           </div>
-          <ul style={{ listStyle: 'none', borderTop: '1px solid var(--color-silver)' }}>
-            {experience.map((e) => (
-              <li key={e.company + e.date} style={{
-                display: 'flex', justifyContent: 'space-between', alignItems: 'baseline',
-                padding: '20px 0', borderBottom: '1px solid var(--color-silver)',
-                flexWrap: 'wrap', gap: 8,
-              }}>
-                <div>
-                  <span style={{ fontSize: 18, fontWeight: 'var(--font-weight-semibold)', letterSpacing: '-0.4px', color: 'var(--color-cod-gray)' }}>{e.title}</span>
-                  <span style={{ fontSize: 14, fontWeight: 500, letterSpacing: '-0.42px', color: 'var(--color-tundora)' }}> — {e.company}</span>
-                </div>
-                <span style={{ fontSize: 13, fontWeight: 500, letterSpacing: '-0.42px', color: 'var(--color-gray)' }}>{e.date}</span>
+        ))}
+
+        <hr className="ed-rule" />
+
+        <div className="ed-about-row">
+          <h2 className="ed-about-label">Selected roles</h2>
+          <ul className="ed-about-roles" role="list">
+            {about.roles.map((r) => (
+              <li key={r.org} className="ed-about-role">
+                <span className="ed-about-role-org">{r.org}</span>
+                <span className="ed-about-role-title">{r.role}</span>
               </li>
             ))}
           </ul>
         </div>
+
+        <div className="ed-about-actions">
+          <a href={about.resumeUrl} target="_blank" rel="noopener noreferrer" className="ed-about-resume">
+            Download résumé
+          </a>
+          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="ed-link ed-about-linkedin">
+            LinkedIn <ExternalArrow />
+          </a>
+        </div>
       </section>
 
-      <SectionProcess />
-      <SectionContact />
+      <style>{`
+        .ed-about { padding-top: 56px; padding-bottom: 32px; }
+        .ed-about-kicker {
+          margin: 0 0 32px; font-size: 15px; font-weight: 700;
+          color: var(--ink-strong);
+        }
+        .ed-about-heading {
+          margin: 0 0 28px; max-width: 900px;
+          font-size: clamp(36px, 4.6vw, 68px); font-weight: 600;
+          letter-spacing: -2px; line-height: 1.08; color: var(--ink-strong);
+        }
+        .ed-about-intro {
+          margin: 0 0 52px; max-width: 820px;
+          font-size: clamp(19px, 1.9vw, 24px); line-height: 1.5;
+          color: var(--ink); letter-spacing: -0.3px;
+        }
+        .ed-about-row {
+          display: grid; grid-template-columns: 280px 1fr; gap: 16px 48px;
+          padding: 34px 0;
+        }
+        .ed-about-label {
+          margin: 0; font-size: 20px; font-weight: 700;
+          letter-spacing: -0.4px; color: var(--ink-strong);
+        }
+        .ed-about-text {
+          margin: 0; max-width: 680px;
+          font-size: 19px; line-height: 1.6; color: var(--ink);
+        }
+        .ed-about-roles { list-style: none; margin: 0; padding: 0; max-width: 680px; }
+        .ed-about-role {
+          display: flex; justify-content: space-between; align-items: baseline;
+          gap: 24px; padding: 10px 0;
+        }
+        .ed-about-role-org { font-size: 18px; font-weight: 700; color: var(--ink-strong); }
+        .ed-about-role-title { font-size: 16px; color: var(--ink-muted); text-align: right; }
+        .ed-about-actions {
+          display: flex; align-items: center; gap: 28px;
+          padding: 16px 0 24px; flex-wrap: wrap;
+        }
+        .ed-about-resume {
+          display: inline-flex; align-items: center;
+          background: var(--ink-strong); color: #fff;
+          font-size: 15px; font-weight: 600; letter-spacing: -0.1px;
+          padding: 13px 22px; text-decoration: none;
+        }
+        .ed-about-resume:hover, .ed-about-resume:focus-visible { background: var(--accent); }
+        .ed-about-linkedin { display: inline-flex; align-items: center; gap: 5px; font-size: 16px; font-weight: 500; }
+        @media (max-width: 820px) {
+          .ed-about-row { grid-template-columns: 1fr; gap: 12px; padding: 26px 0; }
+        }
+      `}</style>
     </main>
   )
 }

@@ -4,10 +4,17 @@ import Footer from '../components/Footer'
 
 export const metadata = {
   title: 'Ryan Palmieri — Brand & Marketing Leader',
-  description: 'Senior marketing leader and brand strategist. AI infrastructure, Web3, and frontier tech. Based in Los Angeles.',
+  description:
+    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+  icons: {
+    icon: [
+      { url: '/icon.png', type: 'image/png', sizes: '64x64' },
+    ],
+  },
   openGraph: {
     title: 'Ryan Palmieri — Brand & Marketing Leader',
-    description: 'Senior marketing leader and brand strategist. AI infrastructure, Web3, and frontier tech.',
+    description:
+      "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials.",
     type: 'website',
   },
 }
@@ -25,7 +32,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <Nav />
-        <div style={{ paddingTop: 'var(--nav-h)' }}>
+        <div style={{ paddingTop: 'var(--header-h)' }}>
           {children}
         </div>
         <Footer />
