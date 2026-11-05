@@ -202,12 +202,16 @@ export function RecentHighlights({ highlights }) {
           border-bottom: 1px solid var(--rule);
         }
         .ed-highlight-date {
-          font-size: 14px; color: var(--ink-muted); white-space: nowrap;
+          font-family: var(--font-mono);
+          font-size: 11px; font-weight: 500; letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--ink-muted); white-space: nowrap;
+          position: relative; top: -1px;
         }
         .ed-highlight-headline { margin: 0 0 6px; font-size: 19px; font-weight: 500; letter-spacing: -0.3px; }
         .ed-highlight-link { color: var(--ink-strong); text-decoration: none; }
         .ed-highlight-link:hover, .ed-highlight-link:focus-visible {
-          color: var(--accent); text-decoration: underline; text-underline-offset: 3px;
+          text-decoration: underline; text-underline-offset: 3px;
         }
         .ed-highlight-blurb { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-muted); max-width: 640px; }
         .ed-highlight-source {

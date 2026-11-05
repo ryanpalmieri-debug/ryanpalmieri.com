@@ -90,7 +90,7 @@ export default function Nav() {
           color: var(--ink); text-decoration: none;
           padding: 4px 0;
         }
-        .ed-nav-link:hover { color: var(--accent); }
+        .ed-nav-link:hover { color: var(--ink-muted); }
         .ed-nav-link.is-active { font-weight: 600; }
         .ed-nav-link.is-active::after {
           content: '';

@@ -18,7 +18,7 @@
   --color-white: #FFFFFF;
 
   /* Typography */
-  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-primary: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
 
@@ -157,19 +157,35 @@ a { color: inherit; }
    fine gray rules, the Editorial RP mark.
    ============================================================ */
 :root {
-  --ink: #1a1a1a;
-  --ink-strong: #111111;
-  --ink-soft: #4d4d4d;
-  --ink-muted: #6e6e6e;
+  /* Palette adopted from evmsystems.ai: monochrome ink on paper */
+  --ink: #0a0a0a;
+  --ink-strong: #0a0a0a;
+  --ink-soft: #3d3d3d;
+  --ink-muted: #6b6b6b;
   --ink-faint: #8a8a8a;
-  --rule: #e4e4e4;
+  --rule: #e3e3e3;
   --rule-strong: #d6d6d6;
-  --accent: #b1372a;        /* muted red for text links */
+  --panel: #f4f4f4;
+  --accent: #0a0a0a;
   --paper: #ffffff;
+  --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Martian Mono', ui-monospace, monospace;
   --ed-max: 1440px;
   --ed-column: 1100px;
   --ed-pad: 40px;
   --header-h: 68px;
+}
+
+/* Editorial pages render in Archivo; small technical labels in Martian Mono */
+body {
+  font-family: var(--font-sans);
+}
+.ed-mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 @media (max-width: 700px) {
   :root {
@@ -191,13 +207,14 @@ a { color: inherit; }
 }
 
 .ed-link {
-  color: var(--accent);
-  text-decoration: none;
+  color: var(--ink-strong);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 4px;
 }
 .ed-link:hover,
 .ed-link:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-color: var(--ink-strong);
 }
 
 a:focus-visible,
@@ -270,10 +287,14 @@ button:focus-visible {
   letter-spacing: -0.1px;
 }
 .ed-tile-cue {
-  font-size: 12.5px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--ink-faint);
   white-space: nowrap;
-  padding-top: 6px;
+  padding-top: 8px;
 }
 a.ed-tile:hover .ed-tile-name,
 a.ed-tile:focus-visible .ed-tile-name {

@@ -138,7 +138,11 @@ function CaseStyles() {
         margin-bottom: 28px; gap: 16px;
       }
       .ed-case-back { font-size: 15px; font-weight: 500; }
-      .ed-case-category { font-size: 14px; color: var(--ink-muted); }
+      .ed-case-category {
+        font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+        letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink-muted);
+      }
       .ed-case-title {
         margin: 0 0 18px;
         font-size: clamp(38px, 5vw, 70px); font-weight: 600;
@@ -154,8 +158,9 @@ function CaseStyles() {
         max-width: 760px;
       }
       .ed-case-meta-label {
-        display: block; font-size: 12px; font-weight: 600;
-        letter-spacing: 0.12em; text-transform: uppercase;
+        display: block; font-family: var(--font-mono);
+        font-size: 11px; font-weight: 500;
+        letter-spacing: 0.08em; text-transform: uppercase;
         color: var(--ink-faint); margin-bottom: 6px;
       }
       .ed-case-meta-value { font-size: 18px; color: var(--ink-strong); }
@@ -194,7 +199,7 @@ function CaseStyles() {
       }
       .ed-case-next { color: var(--ink-strong); text-decoration: none; font-weight: 500; }
       .ed-case-next:hover, .ed-case-next:focus-visible {
-        color: var(--accent); text-decoration: underline; text-underline-offset: 3px;
+        text-decoration: underline; text-underline-offset: 3px;
       }
       @media (max-width: 820px) {
         .ed-case-row { grid-template-columns: 1fr; gap: 10px; padding: 16px 0; }

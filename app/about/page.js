@@ -57,7 +57,9 @@ export default function AboutPage() {
       <style>{`
         .ed-about { padding-top: 56px; padding-bottom: 32px; }
         .ed-about-kicker {
-          margin: 0 0 32px; font-size: 15px; font-weight: 700;
+          margin: 0 0 32px;
+          font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+          letter-spacing: 0.08em; text-transform: uppercase;
           color: var(--ink-strong);
         }
         .ed-about-heading {
@@ -99,7 +101,7 @@ export default function AboutPage() {
           font-size: 15px; font-weight: 600; letter-spacing: -0.1px;
           padding: 13px 22px; text-decoration: none;
         }
-        .ed-about-resume:hover, .ed-about-resume:focus-visible { background: var(--accent); }
+        .ed-about-resume:hover, .ed-about-resume:focus-visible { background: var(--ink-soft); }
         .ed-about-linkedin { display: inline-flex; align-items: center; gap: 5px; font-size: 16px; font-weight: 500; }
         @media (max-width: 820px) {
           .ed-about-row { grid-template-columns: 1fr; gap: 12px; padding: 26px 0; }
