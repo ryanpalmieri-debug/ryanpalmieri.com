@@ -1,4 +1,4 @@
-import { Intro, Gallery, BrandCredits, RecentHighlights } from '../components/HomeSections'
+import { HeroSplit, Gallery, LogoMarquee } from '../components/HomeSections'
 import { getHomeContent } from '../lib/content'
 
 export const revalidate = 10
@@ -6,17 +6,16 @@ export const revalidate = 10
 export const metadata = {
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
-    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+    'Storyteller building brands and marketing engines for the machine age. Marketing leadership, brand strategy, creative direction, and content production. Los Angeles · Fractional CMO at Quirq.',
 }
 
 export default async function HomePage() {
-  const { home, projects, highlights, logos } = await getHomeContent()
+  const { home, projects, highlights } = await getHomeContent()
   return (
     <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
-      <Intro home={home} />
+      <HeroSplit home={home} highlights={highlights} />
+      <LogoMarquee />
       <Gallery projects={projects} />
-      <BrandCredits logos={logos} />
-      <RecentHighlights highlights={highlights} />
     </main>
   )
 }

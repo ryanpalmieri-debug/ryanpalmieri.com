@@ -18,6 +18,14 @@ export const site = {
 export const home = {
   intro:
     'I’m Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials.',
+  tagline:
+    'Storyteller building brands and marketing engines for the machine age.',
+  disciplines: [
+    'Marketing Leadership',
+    'Brand Strategy',
+    'Creative Direction',
+    'Content Production',
+  ],
   location: 'Los Angeles',
   currentRole: 'Fractional CMO at Quirq',
 }
@@ -107,6 +115,37 @@ export const featuredProjects = [
     destinationMode: 'internal',
     slug: 'generosity-water',
     art: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
+  },
+  // EVM Systems portfolio — Markets practice (project cards, no personal credit implied)
+  {
+    key: 'uhi',
+    title: 'UHI',
+    caption: 'Tokenized compute protocol',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/uhi',
+    externalLabel: 'UHI — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'title', brand: 'EVM Systems', titleText: 'UHI', bg: '#0e0e0e' },
+  },
+  {
+    key: 'rbtc',
+    title: 'rBTC',
+    caption: 'Bitcoin on Robinhood Chain',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/rbtc',
+    externalLabel: 'rBTC — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'title', brand: 'EVM Systems', titleText: 'rBTC', bg: '#0e0e0e' },
+  },
+  {
+    key: 'prediction-machines',
+    title: 'Prediction Machines',
+    caption: 'Onchain prediction slates',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/prediction-machines',
+    externalLabel: 'Prediction Machines — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'title', brand: 'EVM Systems', titleText: 'Prediction Machines', bg: '#0e0e0e' },
   },
 ]
 

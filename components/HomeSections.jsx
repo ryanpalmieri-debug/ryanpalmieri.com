@@ -17,46 +17,165 @@ function ExternalArrow({ size = 11 }) {
   )
 }
 
-export function Intro({ home }) {
+export function HeroSplit({ home, highlights }) {
   return (
-    <section className="ed-intro">
-      <div className="ed-intro-column">
-        <h1 className="ed-intro-headline">{home.intro}</h1>
-        <hr className="ed-rule" />
-        <div className="ed-intro-context">
-          <p className="ed-intro-meta">
-            {home.location} <span aria-hidden="true" className="ed-intro-dot">·</span> {home.currentRole}
-          </p>
-          <Link href="/about" className="ed-link ed-intro-about">
-            About &amp; résumé <ArrowRight />
-          </Link>
+    <section className="ed-hero">
+      <div className="ed-container ed-hero-grid">
+        <div className="ed-hero-left">
+          <h1 className="visually-hidden">Ryan Palmieri — Brand &amp; Marketing Leader</h1>
+          <ul className="ed-hero-disciplines" role="list">
+            {home.disciplines.map((d) => (
+              <li key={d}>{d}</li>
+            ))}
+          </ul>
+          <div className="ed-hero-context">
+            <p className="ed-hero-meta">
+              {home.location} <span aria-hidden="true" className="ed-hero-dot">·</span> {home.currentRole}
+            </p>
+            <Link href="/about" className="ed-link ed-hero-about">
+              About &amp; résumé <ArrowRight />
+            </Link>
+          </div>
+        </div>
+
+        <div className="ed-hero-right" id="highlights">
+          <p className="ed-hero-tagline">{home.tagline}</p>
+          <h2 className="ed-hero-highlights-heading ed-mono">Recent Highlights</h2>
+          <ul className="ed-hero-highlights" role="list">
+            {highlights.map((h) => (
+              <li key={h.headline} className="ed-hero-highlight">
+                <span className="ed-hero-highlight-date">{h.date}</span>
+                <a
+                  href={h.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ed-hero-highlight-link"
+                  aria-label={`${h.headline} — ${h.linkLabel} (opens in a new tab)`}
+                >
+                  {h.headline} <ExternalArrow size={10} />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
       <style>{`
-        .ed-intro { padding: 56px 0 44px; }
-        .ed-intro-column {
-          max-width: calc(900px + 2 * var(--ed-pad));
-          margin: 0 auto;
-          padding: 0 var(--ed-pad);
+        .ed-hero { padding: 64px 0 56px; }
+        .ed-hero-grid {
+          display: grid;
+          grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+          gap: 48px 96px;
+          align-items: start;
         }
-        .ed-intro-headline {
-          margin: 0 0 36px;
-          font-size: clamp(28px, 3.1vw, 45px);
+        .ed-hero-disciplines {
+          list-style: none; margin: 0 0 40px; padding: 0;
+        }
+        .ed-hero-disciplines li {
+          font-size: clamp(24px, 2.4vw, 34px);
           font-weight: 500;
-          line-height: 1.25;
-          letter-spacing: -0.8px;
-          color: var(--ink-strong);
-          text-align: left;
+          line-height: 1.55;
+          letter-spacing: -0.6px;
+          color: var(--ink-muted);
         }
-        .ed-intro-context {
-          display: flex; justify-content: space-between; align-items: baseline;
-          gap: 16px; padding-top: 18px; flex-wrap: wrap;
-        }
-        .ed-intro-meta { margin: 0; font-size: 16px; color: var(--ink-soft); }
-        .ed-intro-dot { margin: 0 6px; color: var(--ink-faint); }
-        .ed-intro-about {
+        .ed-hero-context { display: flex; flex-direction: column; gap: 10px; }
+        .ed-hero-meta { margin: 0; font-size: 15px; color: var(--ink-soft); }
+        .ed-hero-dot { margin: 0 6px; color: var(--ink-faint); }
+        .ed-hero-about {
           display: inline-flex; align-items: center; gap: 7px;
-          font-size: 16px; font-weight: 600;
+          font-size: 15px; font-weight: 600; align-self: flex-start;
+        }
+        .ed-hero-tagline {
+          margin: 0 0 40px;
+          font-size: clamp(26px, 2.9vw, 42px);
+          font-weight: 600;
+          line-height: 1.22;
+          letter-spacing: -1px;
+          color: var(--ink-strong);
+        }
+        .ed-hero-highlights-heading {
+          margin: 0 0 6px;
+          color: var(--ink-faint);
+        }
+        .ed-hero-highlights { list-style: none; margin: 0; padding: 0; }
+        .ed-hero-highlight {
+          display: grid;
+          grid-template-columns: 118px 1fr;
+          gap: 18px;
+          align-items: baseline;
+          padding: 13px 0;
+          border-bottom: 1px solid var(--rule);
+        }
+        .ed-hero-highlight:last-child { border-bottom: 0; }
+        .ed-hero-highlight-date {
+          font-family: var(--font-mono);
+          font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--ink-muted); white-space: nowrap;
+          position: relative; top: -1px;
+        }
+        .ed-hero-highlight-link {
+          display: inline-flex; align-items: center; gap: 6px;
+          font-size: 16.5px; font-weight: 500; letter-spacing: -0.2px;
+          color: var(--ink-strong); text-decoration: none;
+        }
+        .ed-hero-highlight-link:hover, .ed-hero-highlight-link:focus-visible {
+          text-decoration: underline; text-underline-offset: 3px;
+        }
+        @media (max-width: 900px) {
+          .ed-hero { padding: 40px 0 40px; }
+          .ed-hero-grid { grid-template-columns: 1fr; gap: 44px; }
+          .ed-hero-disciplines { margin-bottom: 28px; }
+          .ed-hero-disciplines li { font-size: 26px; }
+          .ed-hero-tagline { font-size: clamp(27px, 7vw, 34px); }
+        }
+        @media (max-width: 420px) {
+          .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
+        }
+      `}</style>
+    </section>
+  )
+}
+
+const MARQUEE_LOGOS = [
+  'sony.png', 'nike.png', 'OKX.png', 'ens.png', 'fc.png', 'io.png',
+  'evm.png', 'linea.png', 'PL.png', 'DS.png', 'XO.png', 'gen.png',
+  'gaia.png', 'intuition.png', 'recall.png', 'kettle.png', 'FXPX.png',
+  'syn.png', 'moonpay.png', '9dcc.png',
+]
+
+export function LogoMarquee() {
+  const logos = [...MARQUEE_LOGOS, ...MARQUEE_LOGOS]
+  return (
+    <section className="ed-marquee-section" aria-label="Selected brand credits">
+      <div className="ed-marquee-mask">
+        <div className="kanso-marquee ed-marquee-track">
+          {logos.map((file, i) => (
+            <div key={i} aria-hidden="true" className="ed-marquee-cell">
+              <img src={`/logos/${file}`} alt="" loading="lazy" />
+            </div>
+          ))}
+        </div>
+      </div>
+      <style>{`
+        .ed-marquee-section { padding: 10px 0 40px; }
+        .ed-marquee-mask {
+          width: 100%;
+          overflow: hidden;
+          -webkit-mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+        }
+        .ed-marquee-track {
+          display: flex; align-items: center; gap: 64px;
+          white-space: nowrap; width: max-content;
+        }
+        .ed-marquee-cell {
+          height: 34px;
+          display: inline-flex; align-items: center; justify-content: center;
+          flex-shrink: 0;
+        }
+        .ed-marquee-cell img {
+          height: 34px; width: auto; object-fit: contain; display: block;
+          filter: grayscale(100%); opacity: 0.7;
         }
       `}</style>
     </section>

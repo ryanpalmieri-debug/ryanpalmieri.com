@@ -18,7 +18,6 @@ export default function Nav() {
       <header className="ed-header">
         <div className="ed-header-inner">
           <Link href="/" aria-label="Ryan Palmieri — Home" className="ed-brand">
-            <img src="/rp-mark.svg" alt="" className="ed-mark" width="56" height="29" />
             <span className="ed-brand-name">Ryan Palmieri</span>
           </Link>
 
