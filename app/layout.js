@@ -2,6 +2,7 @@ import './globals.css'
 import Nav from '../components/Nav'
 import Footer from '../components/Footer'
 import ScrollProgress from '../components/ScrollProgress'
+import RevealObserver from '../components/RevealObserver'
 
 export const metadata = {
   title: 'Ryan Palmieri — Brand & Marketing Leader',
@@ -33,6 +34,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <ScrollProgress />
+        <RevealObserver />
         <Nav />
         <div style={{ paddingTop: 'var(--header-h)' }}>
           {children}

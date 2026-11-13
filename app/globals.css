@@ -302,6 +302,48 @@ a.ed-tile:focus-visible .ed-tile-name {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Hover motion: artwork eases in scale, name underlines */
+.ed-tile-art > img,
+.ed-tile-art > div {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+a.ed-tile:hover .ed-tile-art > img,
+a.ed-tile:hover .ed-tile-art > div,
+a.ed-tile:focus-visible .ed-tile-art > img,
+a.ed-tile:focus-visible .ed-tile-art > div {
+  transform: scale(1.03);
+}
+
+/* Scroll reveal — elements marked data-reveal fade up on first view */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 650ms ease, transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .ed-tile-art > img, .ed-tile-art > div { transition: none; }
+  a.ed-tile:hover .ed-tile-art > img, a.ed-tile:hover .ed-tile-art > div { transform: none; }
+  .kanso-marquee { animation: none; }
+}
+
+/* Mono index numbers (hero disciplines) */
+.ed-hero-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  margin-right: 16px;
+  position: relative;
+  top: -3px;
+}
 @media (max-width: 420px) {
   .ed-tile-name { font-size: 19px; }
   .ed-tile-caption { padding: 10px 16px 12px; min-height: 62px; }

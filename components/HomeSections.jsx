@@ -22,24 +22,21 @@ export function HeroSplit({ home, highlights }) {
     <section className="ed-hero">
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
-          <h1 className="visually-hidden">Ryan Palmieri — Brand &amp; Marketing Leader</h1>
+          <h1 className="ed-hero-tagline">{home.tagline}</h1>
           <ul className="ed-hero-disciplines" role="list">
-            {home.disciplines.map((d) => (
-              <li key={d}>{d}</li>
+            {home.disciplines.map((d, i) => (
+              <li key={d}>
+                <span className="ed-hero-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                {d}
+              </li>
             ))}
           </ul>
-          <div className="ed-hero-context">
-            <p className="ed-hero-meta">
-              {home.location} <span aria-hidden="true" className="ed-hero-dot">·</span> {home.currentRole}
-            </p>
-            <Link href="/about" className="ed-link ed-hero-about">
-              About &amp; résumé <ArrowRight />
-            </Link>
-          </div>
+          <Link href="/about" className="ed-link ed-hero-about">
+            About &amp; résumé <ArrowRight />
+          </Link>
         </div>
 
         <div className="ed-hero-right" id="highlights">
-          <p className="ed-hero-tagline">{home.tagline}</p>
           <h2 className="ed-hero-highlights-heading ed-mono">Recent Highlights</h2>
           <ul className="ed-hero-highlights" role="list">
             {highlights.map((h) => (
@@ -67,30 +64,27 @@ export function HeroSplit({ home, highlights }) {
           gap: 48px 96px;
           align-items: start;
         }
+        .ed-hero-tagline {
+          margin: 0 0 28px;
+          font-size: clamp(22px, 2.1vw, 30px);
+          font-weight: 600;
+          line-height: 1.28;
+          letter-spacing: -0.6px;
+          color: var(--ink-strong);
+        }
         .ed-hero-disciplines {
-          list-style: none; margin: 0 0 40px; padding: 0;
+          list-style: none; margin: 0 0 28px; padding: 0;
         }
         .ed-hero-disciplines li {
-          font-size: clamp(24px, 2.4vw, 34px);
+          font-size: clamp(17px, 1.45vw, 21px);
           font-weight: 500;
-          line-height: 1.55;
-          letter-spacing: -0.6px;
+          line-height: 1.75;
+          letter-spacing: -0.3px;
           color: var(--ink-muted);
         }
-        .ed-hero-context { display: flex; flex-direction: column; gap: 10px; }
-        .ed-hero-meta { margin: 0; font-size: 15px; color: var(--ink-soft); }
-        .ed-hero-dot { margin: 0 6px; color: var(--ink-faint); }
         .ed-hero-about {
           display: inline-flex; align-items: center; gap: 7px;
-          font-size: 15px; font-weight: 600; align-self: flex-start;
-        }
-        .ed-hero-tagline {
-          margin: 0 0 40px;
-          font-size: clamp(26px, 2.9vw, 42px);
-          font-weight: 600;
-          line-height: 1.22;
-          letter-spacing: -1px;
-          color: var(--ink-strong);
+          font-size: 15px; font-weight: 600;
         }
         .ed-hero-highlights-heading {
           margin: 0 0 6px;
@@ -123,10 +117,9 @@ export function HeroSplit({ home, highlights }) {
         }
         @media (max-width: 900px) {
           .ed-hero { padding: 40px 0 40px; }
-          .ed-hero-grid { grid-template-columns: 1fr; gap: 44px; }
-          .ed-hero-disciplines { margin-bottom: 28px; }
-          .ed-hero-disciplines li { font-size: 26px; }
-          .ed-hero-tagline { font-size: clamp(27px, 7vw, 34px); }
+          .ed-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+          .ed-hero-disciplines li { font-size: 18px; }
+          .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
         }
         @media (max-width: 420px) {
           .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
@@ -188,7 +181,7 @@ export function Gallery({ projects }) {
       <h2 id="selected-work-heading" className="visually-hidden">Selected work</h2>
       <ul className="ed-gallery" role="list">
         {projects.map((p) => (
-          <li key={p.key}>
+          <li key={p.key} data-reveal>
             <ProjectTile project={p} />
           </li>
         ))}

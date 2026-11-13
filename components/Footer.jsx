@@ -27,6 +27,7 @@ export default function Footer() {
             </a>
           </div>
         </div>
+        <p className="ed-footer-wordmark" aria-hidden="true">Ryan Palmieri</p>
       </div>
       <style>{`
         .ed-footer { padding: 24px 0 72px; background: var(--paper); }
@@ -55,9 +56,20 @@ export default function Footer() {
           display: inline-flex; align-items: center; gap: 5px;
           font-size: 15px;
         }
+        .ed-footer-wordmark {
+          margin: 72px 0 0;
+          font-size: clamp(56px, 11.5vw, 168px);
+          font-weight: 700;
+          letter-spacing: -0.04em;
+          line-height: 0.95;
+          color: var(--ink-strong);
+          white-space: nowrap;
+          user-select: none;
+        }
         @media (max-width: 700px) {
           .ed-footer-row { flex-direction: column; }
           .ed-footer-links { align-items: flex-start; padding-top: 0; }
+          .ed-footer-wordmark { margin-top: 48px; white-space: normal; }
         }
       `}</style>
     </footer>
