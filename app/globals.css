@@ -18,7 +18,7 @@
   --color-white: #FFFFFF;
 
   /* Typography */
-  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-primary: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
 
@@ -149,4 +149,202 @@ a { color: inherit; }
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ============================================================
+   Editorial theme — shared system for the public pages
+   White background, charcoal type, muted-red text links,
+   fine gray rules, the Editorial RP mark.
+   ============================================================ */
+:root {
+  /* Palette adopted from evmsystems.ai: monochrome ink on paper */
+  --ink: #0a0a0a;
+  --ink-strong: #0a0a0a;
+  --ink-soft: #3d3d3d;
+  --ink-muted: #6b6b6b;
+  --ink-faint: #8a8a8a;
+  --rule: #e3e3e3;
+  --rule-strong: #d6d6d6;
+  --panel: #f4f4f4;
+  --accent: #0a0a0a;
+  --paper: #ffffff;
+  --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Martian Mono', ui-monospace, monospace;
+  --ed-max: 1440px;
+  --ed-column: 1100px;
+  --ed-pad: 40px;
+  --header-h: 68px;
+}
+
+/* Editorial pages render in Archivo; small technical labels in Martian Mono */
+body {
+  font-family: var(--font-sans);
+}
+.ed-mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+@media (max-width: 700px) {
+  :root {
+    --ed-pad: 24px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --ed-pad: 20px;
+  }
+}
+
+.ed-container {
+  width: 100%;
+  max-width: calc(var(--ed-column) + 2 * var(--ed-pad));
+  margin: 0 auto;
+  padding-left: var(--ed-pad);
+  padding-right: var(--ed-pad);
+}
+
+.ed-link {
+  color: var(--ink-strong);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 4px;
+}
+.ed-link:hover,
+.ed-link:focus-visible {
+  text-decoration-color: var(--ink-strong);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ed-rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+
+/* Gallery tiles — shared by the homepage and Work grids */
+.ed-tile {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+  background: var(--paper);
+}
+.ed-tile-art {
+  width: 100%;
+  aspect-ratio: 479 / 244;
+  overflow: hidden;
+  background: #111;
+}
+.ed-tile-caption {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 70px;
+  padding: 12px 18px 14px;
+  background: var(--paper);
+}
+.ed-tile-name {
+  margin: 0 0 3px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  color: var(--ink-strong);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ed-tile-ext {
+  color: var(--ink-muted);
+  display: inline-flex;
+}
+.ed-tile-credit {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-muted);
+  letter-spacing: -0.1px;
+}
+.ed-tile-cue {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  padding-top: 8px;
+}
+a.ed-tile:hover .ed-tile-name,
+a.ed-tile:focus-visible .ed-tile-name {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Hover motion: artwork eases in scale, name underlines */
+.ed-tile-art > img,
+.ed-tile-art > div {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+a.ed-tile:hover .ed-tile-art > img,
+a.ed-tile:hover .ed-tile-art > div,
+a.ed-tile:focus-visible .ed-tile-art > img,
+a.ed-tile:focus-visible .ed-tile-art > div {
+  transform: scale(1.03);
+}
+
+/* Scroll reveal — elements marked data-reveal fade up on first view */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 650ms ease, transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .ed-tile-art > img, .ed-tile-art > div { transition: none; }
+  a.ed-tile:hover .ed-tile-art > img, a.ed-tile:hover .ed-tile-art > div { transform: none; }
+  .kanso-marquee { animation: none; }
+}
+
+/* Mono index numbers (hero disciplines) */
+.ed-hero-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+  margin-right: 16px;
+  position: relative;
+  top: -3px;
+}
+@media (max-width: 420px) {
+  .ed-tile-name { font-size: 19px; }
+  .ed-tile-caption { padding: 10px 16px 12px; min-height: 62px; }
 }

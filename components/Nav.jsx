@@ -1,106 +1,138 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 
-const NAV_FONT = 17 // bumped from 14 by ~20%
+const LINKS = [
+  { href: '/work', label: 'Work', match: '/work' },
+  { href: '/#highlights', label: 'Highlights', match: null },
+  { href: '/about', label: 'About', match: '/about' },
+]
 
 export default function Nav() {
   const [open, setOpen] = useState(false)
+  const pathname = usePathname()
+
   return (
     <>
-      <nav style={{
-        position: 'fixed', top: 0, left: 0, right: 0, zIndex: 100,
-        height: 'var(--nav-h)', background: 'var(--color-white)',
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-      }}>
-        <div style={{
-          width: '100%', maxWidth: 'var(--container-max-width)',
-          padding: '0 var(--container-padding-x)',
-          display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-        }}>
-          <Link href="/" aria-label="Ryan Palmieri — Home" style={{
-            display: 'inline-flex', alignItems: 'center', gap: 6,
-            fontFamily: 'Inter, sans-serif',
-            fontSize: 28,
-            fontWeight: 800,
-            lineHeight: 1,
-            letterSpacing: '-1px',
-            color: 'var(--color-cod-gray)',
-            textDecoration: 'none',
-          }}>
-            <span style={{ color: 'var(--color-silver-chalice)', fontWeight: 600 }}>[</span>
-            <span>rp</span>
-            <span style={{ color: 'var(--color-silver-chalice)', fontWeight: 600 }}>]</span>
+      <header className="ed-header">
+        <div className="ed-header-inner">
+          <Link href="/" aria-label="Ryan Palmieri — Home" className="ed-brand">
+            <span className="ed-brand-name">Ryan Palmieri</span>
           </Link>
-          <div style={{ display: 'flex', gap: 32, alignItems: 'center' }} className="kanso-nav-desktop">
-            <Link href="/work" style={navLinkStyle}>/Work</Link>
-            <a href="/#about" style={navLinkStyle}>/About</a>
-            <a href="mailto:ryanpalmieri@gmail.com" style={navLinkStyle}>/Contact</a>
-            <a
-              href="https://www.linkedin.com/in/ryan-palmieri-715190213/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              style={iconLinkStyle}
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
-            </a>
-            <a
-              href="https://x.com/ryanppalmieri"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="X"
-              style={iconLinkStyle}
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>
+
+          <nav aria-label="Primary" className="ed-nav-desktop">
+            {LINKS.map((l) => {
+              const active = l.match && (pathname === l.match || pathname?.startsWith(l.match + '/'))
+              return (
+                <Link key={l.label} href={l.href} className={`ed-nav-link${active ? ' is-active' : ''}`}>
+                  {l.label}
+                </Link>
+              )
+            })}
+          </nav>
+
+          <div className="ed-nav-desktop ed-nav-right">
+            <a href="mailto:ryanpalmieri@gmail.com" className="ed-nav-link">
+              Contact <ExternalArrow />
             </a>
           </div>
+
           <button
             onClick={() => setOpen(true)}
-            className="kanso-nav-mobile"
-            style={{ background: 'none', border: 'none', fontSize: NAV_FONT, fontWeight: 500, color: 'var(--color-cod-gray)', cursor: 'pointer' }}
+            className="ed-nav-mobile-btn"
             aria-label="Open menu"
           >Menu</button>
         </div>
-      </nav>
+      </header>
 
       {open && (
-        <div style={{
-          position: 'fixed', inset: 0, background: 'var(--color-white)', zIndex: 200,
-          display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 24px', gap: 24,
-        }}>
-          <button onClick={() => setOpen(false)} aria-label="Close menu" style={{ position: 'absolute', top: 24, right: 24, background: 'none', border: 'none', fontSize: 17, fontWeight: 500, cursor: 'pointer' }}>Close</button>
-          <Link href="/work" onClick={() => setOpen(false)} style={mobileLinkStyle}>/Work</Link>
-          <a href="/#about" onClick={() => setOpen(false)} style={mobileLinkStyle}>/About</a>
-          <a href="mailto:ryanpalmieri@gmail.com" onClick={() => setOpen(false)} style={mobileLinkStyle}>/Contact</a>
-          <div style={{ display: 'flex', gap: 24, marginTop: 16 }}>
-            <a href="https://www.linkedin.com/in/ryan-palmieri-715190213/" target="_blank" rel="noopener noreferrer" style={{ fontSize: 22, color: 'var(--color-cod-gray)', textDecoration: 'none' }}>LinkedIn</a>
-            <a href="https://x.com/ryanppalmieri" target="_blank" rel="noopener noreferrer" style={{ fontSize: 22, color: 'var(--color-cod-gray)', textDecoration: 'none' }}>X</a>
-          </div>
+        <div className="ed-mobile-menu" role="dialog" aria-label="Menu">
+          <button onClick={() => setOpen(false)} aria-label="Close menu" className="ed-mobile-close">Close</button>
+          <Link href="/work" onClick={() => setOpen(false)} className="ed-mobile-link">Work</Link>
+          <Link href="/#highlights" onClick={() => setOpen(false)} className="ed-mobile-link">Highlights</Link>
+          <Link href="/about" onClick={() => setOpen(false)} className="ed-mobile-link">About</Link>
+          <a href="mailto:ryanpalmieri@gmail.com" onClick={() => setOpen(false)} className="ed-mobile-link">Contact</a>
         </div>
       )}
 
       <style>{`
-        @media (max-width: 768px) {
-          .kanso-nav-desktop { display: none !important; }
+        .ed-header {
+          position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+          height: var(--header-h);
+          background: var(--paper);
+          border-bottom: 1px solid var(--rule);
         }
-        @media (min-width: 769px) {
-          .kanso-nav-mobile { display: none !important; }
+        .ed-header-inner {
+          height: 100%;
+          max-width: var(--ed-max);
+          margin: 0 auto;
+          padding: 0 var(--ed-pad);
+          display: flex; align-items: center; gap: 40px;
+        }
+        .ed-brand {
+          display: inline-flex; align-items: center; gap: 14px;
+          text-decoration: none; color: var(--ink-strong);
+          margin-right: 8px;
+        }
+        .ed-mark { display: block; width: 56px; height: 29px; }
+        .ed-brand-name {
+          font-size: 17px; font-weight: 700; letter-spacing: -0.3px;
+          white-space: nowrap;
+        }
+        .ed-nav-desktop { display: flex; align-items: center; gap: 28px; }
+        .ed-nav-right { margin-left: auto; }
+        .ed-nav-link {
+          position: relative;
+          display: inline-flex; align-items: center; gap: 5px;
+          font-size: 15px; font-weight: 500; letter-spacing: -0.2px;
+          color: var(--ink); text-decoration: none;
+          padding: 4px 0;
+        }
+        .ed-nav-link:hover { color: var(--ink-muted); }
+        .ed-nav-link.is-active { font-weight: 600; }
+        .ed-nav-link.is-active::after {
+          content: '';
+          position: absolute; left: 0; right: auto; bottom: -4px;
+          width: 26px; height: 2px; background: var(--accent);
+        }
+        .ed-nav-mobile-btn {
+          display: none;
+          margin-left: auto;
+          background: none; border: none; cursor: pointer;
+          font-size: 16px; font-weight: 500; color: var(--ink);
+          font-family: inherit;
+        }
+        .ed-mobile-menu {
+          position: fixed; inset: 0; z-index: 200;
+          background: var(--paper);
+          display: flex; flex-direction: column; justify-content: center;
+          padding: 0 var(--ed-pad); gap: 22px;
+        }
+        .ed-mobile-close {
+          position: absolute; top: 20px; right: var(--ed-pad);
+          background: none; border: none; cursor: pointer;
+          font-size: 16px; font-weight: 500; color: var(--ink);
+          font-family: inherit;
+        }
+        .ed-mobile-link {
+          font-size: 34px; font-weight: 600; letter-spacing: -1px;
+          color: var(--ink-strong); text-decoration: none;
+        }
+        @media (max-width: 768px) {
+          .ed-nav-desktop { display: none; }
+          .ed-nav-mobile-btn { display: block; }
+          .ed-brand-name { font-size: 16px; }
         }
       `}</style>
     </>
   )
 }
 
-const navLinkStyle = {
-  fontSize: NAV_FONT, fontWeight: 500, letterSpacing: '-0.5px',
-  color: 'var(--color-cod-gray)', textDecoration: 'none',
-}
-const iconLinkStyle = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  color: 'var(--color-cod-gray)', textDecoration: 'none',
-}
-const mobileLinkStyle = {
-  fontSize: 36, fontWeight: 600, letterSpacing: '-1px',
-  color: 'var(--color-cod-gray)', textDecoration: 'none',
+export function ExternalArrow({ size = 11 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
 }

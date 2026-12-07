@@ -1,0 +1,295 @@
+/**
+ * Editorial redesign content — seed data for the homepage, Work, About,
+ * and the nine featured case pages. Sanity documents of the matching
+ * types override these values once published (see lib/content.js).
+ */
+
+export const site = {
+  name: 'Ryan Palmieri',
+  title: 'Ryan Palmieri — Brand & Marketing Leader',
+  description:
+    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+  email: 'ryanpalmieri@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/ryan-palmieri-715190213/',
+  availability:
+    "I'm open to brand and marketing leadership roles, fractional CMO engagements, and select projects.",
+}
+
+export const home = {
+  intro:
+    'I’m Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials.',
+  tagline:
+    'Storyteller building brands and marketing engines for the machine age.',
+  disciplines: [
+    'Marketing Leadership',
+    'Brand Strategy',
+    'Creative Direction',
+    'Content Production',
+  ],
+  location: 'Los Angeles',
+  currentRole: 'Fractional CMO at Quirq',
+}
+
+/**
+ * The nine featured projects, in exact reading order.
+ * destinationMode: 'internal' | 'external' | 'static'
+ */
+export const featuredProjects = [
+  {
+    key: 'quirq',
+    title: 'Quirq',
+    caption: 'Fractional CMO',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/quirq',
+    externalLabel: 'Quirq — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'quirq' },
+  },
+  {
+    key: 'gaia',
+    title: 'Gaia',
+    caption: 'Head of Marketing & Brand',
+    destinationMode: 'internal',
+    slug: 'gaia-brand-success-2025',
+    art: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+  },
+  {
+    key: 'machinespeed',
+    title: 'MachineSpeed',
+    caption: 'AI agent deployment',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/machinespeed',
+    externalLabel: 'MachineSpeed — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'image', src: '/work/machinespeed-board.png', alt: 'MachineSpeed product workflow board showing agent task columns', position: 'center top' },
+  },
+  {
+    key: 'devspot',
+    title: 'DevSpot',
+    caption: 'Marketing Consultant',
+    destinationMode: 'external',
+    externalUrl: 'https://devspot.app/',
+    externalLabel: 'DevSpot project website (opens in a new tab)',
+    externalCue: 'Project website',
+    art: { kind: 'field', src: '/logos/DS.png', alt: 'DevSpot logo', bg: '#ECEAF6', logoWidth: '58%' },
+  },
+  {
+    key: 'tesoro',
+    title: 'Tesoro',
+    caption: 'Launch marketing',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/tesoro',
+    externalLabel: 'Tesoro — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
+  },
+  {
+    key: 'money-talks',
+    title: 'Money Talks',
+    caption: 'Supervising Producer',
+    destinationMode: 'external',
+    externalUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+    externalLabel: 'Watch the Money Talks: New Era episode on YouTube (opens in a new tab)',
+    externalCue: 'Watch episode',
+    art: { kind: 'image', src: '/work/money-talks.jpg', alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop' },
+  },
+  {
+    key: 'dc-comics',
+    title: 'DC Comics',
+    caption: 'Producer & Director',
+    destinationMode: 'internal',
+    slug: 'dc-visionnaires',
+    art: { kind: 'image', src: '/work/dc-visionnaires-cms.png', alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode' },
+  },
+  {
+    key: 'apcia',
+    title: 'APCIA',
+    caption: 'Supervising Producer',
+    destinationMode: 'static',
+    art: { kind: 'title', brand: 'APCIA', titleText: 'Protect You', bg: '#16263C' },
+  },
+  {
+    key: 'generosity-water',
+    title: 'Generosity Water',
+    caption: 'Campaign Director',
+    destinationMode: 'internal',
+    slug: 'generosity-water',
+    art: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
+  },
+  {
+    key: 'gaia-samsung',
+    title: 'Gaia x Samsung',
+    caption: 'Marketing & Brand Strategist',
+    destinationMode: 'internal',
+    slug: 'gaia-samsung',
+    art: {
+      kind: 'image',
+      src: '/work/gaia-samsung.png',
+      alt: 'Three Samsung phones running the Gaia AI assistant, showing staking, chat, and model selection screens',
+      position: 'center 42%',
+    },
+  },
+  {
+    key: 'prediction-machines',
+    title: 'Prediction Machines',
+    caption: 'Onchain prediction slates',
+    destinationMode: 'external',
+    externalUrl: 'https://evmsystems.ai/portfolio/prediction-machines',
+    externalLabel: 'Prediction Machines — EVM Systems project (opens in a new tab)',
+    externalCue: 'EVM Systems',
+    art: { kind: 'title', brand: 'EVM Systems', titleText: 'Prediction Machines', bg: '#0e0e0e' },
+  },
+]
+
+export const brandCredits = [
+  { name: 'Nike', src: '/logos/nike.png', alt: 'Nike' },
+  { name: 'Sony Music', src: '/logos/sony.png', alt: 'Sony Music' },
+  { name: 'Protocol Labs', src: '/logos/PL.png', alt: 'Protocol Labs' },
+  { name: 'EVM Systems', src: '/logos/evm.png', alt: 'EVM Systems' },
+  { name: 'Linea', src: '/logos/linea.png', alt: 'Linea' },
+  { name: 'MoonPay', src: '/logos/moonpay.png', alt: 'MoonPay' },
+]
+
+export const highlights = [
+  {
+    date: 'September 2026',
+    headline: 'Tesoro’s launch in Forbes',
+    blurb:
+      'I coordinated marketing for Tesoro’s launch on Robinhood Chain. Forbes contributor Boaz Sobrado interviewed the founders for the story.',
+    url: 'https://www.forbes.com/sites/boazsobrado/2026/09/18/toro-wants-every-memecoin-to-launch-with-real-assets-behind-it/',
+    linkLabel: 'Read the Forbes story',
+  },
+  {
+    date: 'September 2026',
+    headline: 'Quirq gets early access to OpenAI’s Agents API',
+    blurb:
+      'I led marketing at Quirq while our team worked with OpenAI to research how AI agents handle real workloads.',
+    url: 'https://www.linkedin.com/posts/quirqai_an-open-source-project-with-an-agent-maintaining-activity-7505267900761665538-GvZ4',
+    linkLabel: 'Watch Quirq’s demo',
+  },
+  {
+    date: 'August 2026',
+    headline: 'Money Talks: New Era returns on YouTube',
+    blurb:
+      'I was the supervising producer on the Las Vegas reality series. Its August release has passed 800,000 views on YouTube.',
+    url: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+    linkLabel: 'Watch on YouTube',
+  },
+  {
+    date: 'Spring 2026',
+    headline: 'Protocol Labs’ PL_Genesis hackathon',
+    blurb:
+      'I oversaw marketing for Frontiers of Collaboration, Protocol Labs’ global hackathon. The event awarded more than $150,000 in prizes.',
+    url: 'https://www.plgenesis.com/frontiers-of-collaboration',
+    linkLabel: 'See the winning projects',
+  },
+]
+
+export const about = {
+  heading: 'I build brands and lead marketing teams.',
+  intro:
+    'I’m Ryan Palmieri, a brand and marketing leader based in Los Angeles. My work spans company positioning, marketing leadership, television, and commercials.',
+  sections: [
+    {
+      label: 'Brand & marketing',
+      body:
+        'I help companies define their story and bring it to market. My experience includes leading Gaia’s brand and marketing function and serving as fractional CMO at Quirq.',
+    },
+    {
+      label: 'Creative leadership',
+      body:
+        'My production background includes Money Talks, DC’s Visionnaires, and commercial campaigns — including producing and directing DC’s Visionnaires, a branded content series for DC. That experience shapes how I lead creative work and bring teams together.',
+    },
+    {
+      label: 'EVM Systems',
+      body:
+        'I work with EVM Systems, a venture studio for the agent economy. Through that studio I’ve led brand and marketing for four of its projects: Quirq, Gaia, MachineSpeed, and Tesoro.',
+    },
+  ],
+  roles: [
+    { org: 'Quirq', role: 'Fractional CMO' },
+    { org: 'Gaia', role: 'Head of Marketing & Brand' },
+    { org: 'DevSpot', role: 'Marketing Consultant' },
+    { org: 'Money Talks', role: 'Supervising Producer' },
+  ],
+  resumeUrl: '/ryan-palmieri-resume.pdf',
+}
+
+/**
+ * Internal case pages for the featured projects, keyed by route slug.
+ * layout: 'brand' (Brand & Marketing) | 'production'
+ */
+export const caseStudies = {
+  'gaia-brand-success-2025': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Gaia',
+    intro: 'Building a brand and a marketing function around the people running an AI network.',
+    role: 'Head of Marketing & Brand',
+    scope: 'Brand & Marketing',
+    hero: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+    myRole:
+      'I led brand and global marketing at Gaia, shaping its positioning and building the marketing function around node operators.',
+    sections: [
+      {
+        heading: 'Marketing around the community',
+        body:
+          'The work connected brand, communications, community, partnerships, and launches around the people operating the network.',
+      },
+    ],
+    result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
+    nextSlug: 'dc-visionnaires',
+    nextTitle: 'DC’s Visionnaires',
+  },
+  'dc-visionnaires': {
+    layout: 'production',
+    category: 'Production',
+    title: 'DC’s Visionnaires',
+    intro: 'A branded content series about creators shaping the DC universe.',
+    role: 'Producer & Director',
+    scope: 'Branded content',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://vimeo.com/431995868',
+      poster: '/work/dc-visionnaires-cms.png',
+      alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode',
+      watchLabel: 'Watch the film',
+    },
+    myRole: 'I produced and directed DC’s Visionnaires.',
+    sections: [
+      {
+        heading: 'The series',
+        body:
+          'The episode follows artist Jorge Jiménez, from his early ambitions to his work illustrating some of DC’s most recognizable characters.',
+      },
+    ],
+    nextSlug: 'generosity-water',
+    nextTitle: 'Generosity Water',
+  },
+  'generosity-water': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Generosity Water',
+    intro: 'Brand and campaign positioning for Gaia’s partnership with Generosity Water.',
+    role: 'Campaign Director',
+    scope: 'Brand & Campaigns',
+    hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
+    myRole:
+      'I directed the campaign for Gaia and Generosity Water, shaping the story around water infrastructure and data.',
+    sections: [
+      {
+        heading: 'From Water to Data',
+        body:
+          'The campaign connected Generosity’s water infrastructure with Gaia’s AI network, framing a story about trusted data from the physical world.',
+      },
+    ],
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
+  },
+}
+
+/** Slugs of archive entries already represented by a featured tile. */
+export const featuredSlugs = featuredProjects.filter((p) => p.slug).map((p) => p.slug)
+
+/** 4K Protocol is excluded from all featured surfaces and recommendations. */
+export const excludedFromFeatured = ['4k-protocol']

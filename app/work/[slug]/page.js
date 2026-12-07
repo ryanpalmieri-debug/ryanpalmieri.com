@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { works as staticWorks } from '../../../data/works'
+import { caseStudies } from '../../../data/site'
 import { client } from '../../../lib/sanity/client'
+import LegacyCaseStudy from '../../../components/LegacyCaseStudy'
 
 export const revalidate = 10
 
@@ -22,249 +24,225 @@ async function getWork(slug) {
   return staticWorks.find(w => w.slug === slug) || null
 }
 
-function paragraphsFromBody(body) {
-  if (!body) return []
-  if (typeof body === 'string') return body.split('\n\n').map(s => s.trim()).filter(Boolean)
-  if (Array.isArray(body)) {
-    return body
-      .map(b => (b && b._type === 'block' ? (b.children || []).map(c => c.text).join('') : ''))
-      .map(s => s.trim())
-      .filter(Boolean)
+export async function generateMetadata({ params }) {
+  const cs = caseStudies[params.slug]
+  if (cs) {
+    return {
+      title: `${cs.title} — Ryan Palmieri`,
+      description: cs.intro,
+    }
   }
-  return []
+  const w = staticWorks.find((x) => x.slug === params.slug)
+  return { title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri' }
+}
+
+function ExternalArrow({ size = 11 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+function CaseHeader({ cs }) {
+  return (
+    <section className="ed-container ed-case-head">
+      <div className="ed-case-topline">
+        <Link href="/work" className="ed-link ed-case-back">← All work</Link>
+        <span className="ed-case-category">{cs.category}</span>
+      </div>
+      <h1 className="ed-case-title">{cs.title}</h1>
+      <p className="ed-case-intro">{cs.intro}</p>
+      <div className="ed-case-meta">
+        <div>
+          <span className="ed-case-meta-label">Role</span>
+          <span className="ed-case-meta-value">{cs.role}</span>
+        </div>
+        <div>
+          <span className="ed-case-meta-label">Scope</span>
+          <span className="ed-case-meta-value">{cs.scope}</span>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function CaseHero({ hero, title, fullBleed }) {
+  const embed = hero.kind === 'video' ? toEmbed(hero.videoUrl) : null
+  const inner = hero.kind === 'video' ? (
+    <>
+      <div className="ed-case-video">
+        <iframe
+          src={embed}
+          title={title}
+          loading="lazy"
+          allow="fullscreen; picture-in-picture"
+          allowFullScreen
+          style={{ width: '100%', height: '100%', border: 0, display: 'block' }}
+        />
+      </div>
+      <div className="ed-case-watch">
+        <a href={hero.videoUrl} target="_blank" rel="noopener noreferrer" className="ed-link" aria-label={`${hero.watchLabel} (opens in a new tab)`}>
+          {hero.watchLabel} <ExternalArrow />
+        </a>
+      </div>
+    </>
+  ) : (
+    <img src={hero.src} alt={hero.alt || title} style={{ width: '100%', display: 'block' }} />
+  )
+
+  if (fullBleed) {
+    return <section className="ed-case-hero-bleed">{inner}</section>
+  }
+  return <section className="ed-container" style={{ paddingTop: 8 }}>{inner}</section>
+}
+
+function CaseBody({ cs }) {
+  return (
+    <section className="ed-container ed-case-body">
+      <div className="ed-case-row">
+        <h2 className="ed-case-row-label">My role</h2>
+        <p className="ed-case-row-text">{cs.myRole}</p>
+      </div>
+      {(cs.sections || []).map((s) => (
+        <div className="ed-case-row" key={s.heading}>
+          <h2 className="ed-case-row-label">{s.heading}</h2>
+          <p className="ed-case-row-text">{s.body}</p>
+        </div>
+      ))}
+      {cs.result && (
+        <div className="ed-case-result">
+          <hr className="ed-rule" />
+          <p className="ed-case-metric">{cs.result.metric}</p>
+          <p className="ed-case-metric-label">{cs.result.label}</p>
+        </div>
+      )}
+      <div className="ed-case-nav">
+        <Link href="/work" className="ed-link">All work ←</Link>
+        {cs.nextSlug && (
+          <Link href={`/work/${cs.nextSlug}`} className="ed-case-next">
+            Next project — {cs.nextTitle} <span aria-hidden="true">→</span>
+          </Link>
+        )}
+      </div>
+    </section>
+  )
+}
+
+function CaseStyles() {
+  return (
+    <style>{`
+      .ed-case-head { padding-top: 48px; padding-bottom: 36px; }
+      .ed-case-topline {
+        display: flex; justify-content: space-between; align-items: baseline;
+        margin-bottom: 28px; gap: 16px;
+      }
+      .ed-case-back { font-size: 15px; font-weight: 500; }
+      .ed-case-category {
+        font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+        letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink-muted);
+      }
+      .ed-case-title {
+        margin: 0 0 18px;
+        font-size: clamp(38px, 5vw, 70px); font-weight: 600;
+        letter-spacing: -2px; line-height: 1.04; color: var(--ink-strong);
+      }
+      .ed-case-intro {
+        margin: 0 0 36px; max-width: 760px;
+        font-size: clamp(18px, 1.8vw, 23px); line-height: 1.45;
+        color: var(--ink); font-weight: 400; letter-spacing: -0.3px;
+      }
+      .ed-case-meta {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+        max-width: 760px;
+      }
+      .ed-case-meta-label {
+        display: block; font-family: var(--font-mono);
+        font-size: 11px; font-weight: 500;
+        letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink-faint); margin-bottom: 6px;
+      }
+      .ed-case-meta-value { font-size: 18px; color: var(--ink-strong); }
+      .ed-case-hero-bleed { width: 100%; }
+      .ed-case-hero-bleed img { width: 100%; height: auto; }
+      .ed-case-video {
+        width: 100%; aspect-ratio: 16 / 9; background: #111; overflow: hidden;
+      }
+      .ed-case-watch { display: flex; justify-content: flex-end; padding-top: 12px; font-size: 15px; }
+      .ed-case-watch a { display: inline-flex; align-items: center; gap: 5px; font-weight: 500; }
+      .ed-case-body { padding-top: 56px; padding-bottom: 48px; }
+      .ed-case-row {
+        display: grid; grid-template-columns: 280px 1fr; gap: 24px 48px;
+        padding: 20px 0;
+      }
+      .ed-case-row-label {
+        margin: 0; font-size: 20px; font-weight: 700;
+        letter-spacing: -0.4px; color: var(--ink-strong);
+      }
+      .ed-case-row-text {
+        margin: 0; max-width: 680px;
+        font-size: 19px; line-height: 1.55; color: var(--ink);
+      }
+      .ed-case-result { padding: 28px 0 8px; }
+      .ed-case-metric {
+        margin: 36px 0 8px;
+        font-size: clamp(44px, 5.4vw, 72px); font-weight: 500;
+        letter-spacing: -2px; color: var(--ink-strong); line-height: 1;
+      }
+      .ed-case-metric-label { margin: 0; font-size: 15px; color: var(--ink-muted); }
+      .ed-case-nav {
+        display: flex; justify-content: space-between; align-items: baseline;
+        gap: 16px; margin-top: 72px; padding-top: 28px;
+        border-top: 1px solid var(--rule);
+        font-size: 16px;
+      }
+      .ed-case-next { color: var(--ink-strong); text-decoration: none; font-weight: 500; }
+      .ed-case-next:hover, .ed-case-next:focus-visible {
+        text-decoration: underline; text-underline-offset: 3px;
+      }
+      @media (max-width: 820px) {
+        .ed-case-row { grid-template-columns: 1fr; gap: 10px; padding: 16px 0; }
+      }
+      @media (max-width: 520px) {
+        .ed-case-meta { grid-template-columns: 1fr; gap: 18px; }
+      }
+    `}</style>
+  )
 }
 
 export default async function ProjectPage({ params }) {
+  const cs = caseStudies[params.slug]
+
+  if (cs) {
+    return (
+      <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
+        <CaseHeader cs={cs} />
+        <CaseHero hero={cs.hero} title={cs.title} fullBleed={cs.layout === 'brand'} />
+        <CaseBody cs={cs} />
+        <CaseStyles />
+      </main>
+    )
+  }
+
   const p = await getWork(params.slug)
-  if (!p) return (
-    <main style={{ padding: '120px var(--container-padding-x)', maxWidth: 'var(--container-max-width)', margin: '0 auto' }}>
-      <h1>Project not found</h1>
-    </main>
-  )
-
-  const embed = toEmbed(p.videoUrl)
-  let paras = paragraphsFromBody(p.body)
-  if (paras.length === 0 && p.summary) paras = [p.summary]
-  const idx = staticWorks.findIndex(w => w.slug === params.slug)
-  const nextOne = staticWorks[(idx + 1) % staticWorks.length]
-  const nextTwo = staticWorks[(idx + 2) % staticWorks.length]
-
-  return (
-    <main style={{ width: '100%' }}>
-      {/* HERO */}
-      <section style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
-        <div style={{
-          width: '100%',
-          maxWidth: 'var(--container-max-width)',
-          padding: '80px var(--container-padding-x) 48px',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: 32,
-        }}>
-          <h1 style={{
-            margin: 0,
-            fontSize: 'clamp(36px, 4.2vw, 70px)',
-            fontWeight: 'var(--font-weight-semibold)',
-            lineHeight: 1.05,
-            letterSpacing: 'var(--letter-spacing-h1)',
-            color: 'var(--color-cod-gray)',
-          }}>{p.title}.</h1>
-
-          {p.summary && (
-            <p style={{
-              margin: 0,
-              maxWidth: 720,
-              fontSize: 20,
-              fontWeight: 400,
-              lineHeight: 1.5,
-              letterSpacing: '-0.3px',
-              color: 'var(--color-tundora)',
-            }}>{p.summary}</p>
-          )}
-
-          {/* META ROW */}
-          <div className="kanso-case-meta" style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr) auto',
-            gap: 24,
-            alignItems: 'flex-end',
-            paddingTop: 24,
-            borderTop: '1px solid var(--color-silver)',
-          }}>
-            <MetaItem label="Scope" value={p.category || '—'} />
-            <MetaItem label="Client" value={p.client || '—'} />
-            <MetaItem label="Role" value={p.role || '—'} />
-            {p.liveUrl && (
-              <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" style={{
-                display: 'inline-flex', alignItems: 'center', gap: 8,
-                padding: '11px 22px',
-                borderRadius: 'var(--radius-pill)',
-                background: 'var(--color-cod-gray)',
-                color: 'var(--color-white)',
-                fontSize: 14, fontWeight: 500,
-                textDecoration: 'none',
-                letterSpacing: 'var(--letter-spacing-link)',
-              }}>
-                Live preview
-                <svg width="12" height="12" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </a>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* HERO MEDIA — constrained smaller per design direction */}
-      <section style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
-        <div style={{
-          width: '100%',
-          maxWidth: 'var(--container-max-width)',
-          padding: '0 var(--container-padding-x) 80px',
-          display: 'flex', justifyContent: 'center',
-        }}>
-          <div style={{
-            width: '100%',
-            maxWidth: 900,
-            aspectRatio: '16/9',
-            borderRadius: 'var(--radius-md)',
-            overflow: 'hidden',
-            background: '#1a1a1a',
-          }}>
-            {embed ? (
-              <iframe src={embed} style={{ width: '100%', height: '100%', border: 0 }} allow="fullscreen; picture-in-picture" allowFullScreen title={p.title} loading="lazy" />
-            ) : (p.heroImage || p.thumbnail) ? (
-              <img src={p.heroImage || p.thumbnail} alt={p.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
-            ) : null}
-          </div>
-        </div>
-      </section>
-
-      {/* BODY */}
-      {paras.length > 0 && (
-        <section style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
-          <div style={{
-            width: '100%',
-            maxWidth: 'var(--container-max-width)',
-            padding: '40px var(--container-padding-x) 120px',
-          }}>
-            <div className="kanso-case-section" style={{
-              display: 'grid',
-              gridTemplateColumns: '1fr 2fr',
-              gap: 64,
-              alignItems: 'start',
-              paddingTop: 32,
-              borderTop: '1px solid var(--color-silver)',
-            }}>
-              <h3 style={{
-                margin: 0,
-                fontSize: 16,
-                fontWeight: 700,
-                letterSpacing: '-0.2px',
-                color: 'var(--color-cod-gray)',
-              }}>About</h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 24, maxWidth: 760 }}>
-                {paras.map((text, i) => (
-                  <p key={i} style={{
-                    margin: 0,
-                    fontSize: 17,
-                    fontWeight: 400,
-                    lineHeight: 1.7,
-                    letterSpacing: '-0.2px',
-                    color: 'var(--color-cod-gray)',
-                  }}>{text}</p>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* NEXT PROJECTS */}
-      <section style={{ width: '100%', display: 'flex', justifyContent: 'center', borderTop: '1px solid var(--color-silver)' }}>
-        <div style={{
-          width: '100%',
-          maxWidth: 'var(--container-max-width)',
-          padding: '80px var(--container-padding-x) 120px',
-          display: 'flex', flexDirection: 'column', gap: 48,
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24 }}>
-            <span className="kanso-label">/Latest Projects</span>
-            <Link href="/work" style={{
-              display: 'inline-flex', alignItems: 'center', gap: 8,
-              backgroundColor: 'var(--color-gallery)',
-              borderRadius: 'var(--radius-pill)',
-              padding: '11px 26px',
-              textDecoration: 'none',
-              fontSize: 16, fontWeight: 500,
-              letterSpacing: 'var(--letter-spacing-link)',
-              color: 'var(--color-cod-gray)',
-            }}>
-              View all work
-              <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </Link>
-          </div>
-          <div className="kanso-case-next-grid" style={{
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 24,
-          }}>
-            {[nextOne, nextTwo].filter(Boolean).map((n) => (
-              <Link key={n.slug} href={`/work/${n.slug}`} style={{
-                display: 'flex', flexDirection: 'column', gap: 12,
-                backgroundColor: 'var(--color-gallery)',
-                borderRadius: 'var(--radius-md)',
-                overflow: 'hidden',
-                padding: '6px 6px 12px 6px',
-                textDecoration: 'none',
-              }}>
-                <div style={{
-                  width: '100%',
-                  aspectRatio: '745 / 559',
-                  borderRadius: 'var(--radius-sm)',
-                  overflow: 'hidden',
-                  background: '#1a1a1a',
-                }}>
-                  {n.thumbnail && (
-                    <img src={n.thumbnail} alt={n.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
-                  )}
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 2, padding: '0 6px' }}>
-                  <span style={{
-                    fontSize: 'var(--font-size-h3)', fontWeight: 700,
-                    lineHeight: 'var(--line-height-h3)', letterSpacing: 'var(--letter-spacing-h3)',
-                    color: 'var(--color-cod-gray)',
-                  }}>{n.title || n.client || 'Project'}</span>
-                  <span style={{ fontSize: 14, fontWeight: 500, color: 'var(--color-tundora)' }}>{n.category || n.client || ''}</span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <style>{`
-        @media (max-width: 900px) {
-          .kanso-case-meta { grid-template-columns: 1fr 1fr !important; }
-          .kanso-case-section { grid-template-columns: 1fr !important; gap: 24px !important; }
-          .kanso-case-next-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </main>
-  )
-}
-
-function MetaItem({ label, value }) {
-  return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-      <span style={{ fontSize: 13, fontWeight: 500, letterSpacing: '0.12em', color: 'var(--color-gray)', textTransform: 'uppercase' }}>{label}</span>
-      <span style={{ fontSize: 18, fontWeight: 500, color: 'var(--color-cod-gray)' }}>{value}</span>
-    </div>
-  )
+  if (!p) {
+    return (
+      <main style={{ padding: '120px var(--ed-pad)', maxWidth: 'var(--ed-column)', margin: '0 auto' }}>
+        <h1>Project not found</h1>
+      </main>
+    )
+  }
+  return <LegacyCaseStudy p={p} slug={params.slug} />
 }
 
 export function generateStaticParams() {
-  return staticWorks.map(w => ({ slug: w.slug }))
+  const legacy = staticWorks.map(w => ({ slug: w.slug }))
+  const featured = Object.keys(caseStudies).map(slug => ({ slug }))
+  const seen = new Set()
+  return [...featured, ...legacy].filter(({ slug }) => {
+    if (seen.has(slug)) return false
+    seen.add(slug)
+    return true
+  })
 }
