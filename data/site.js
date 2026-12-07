@@ -152,6 +152,22 @@ export const brandCredits = [
 
 export const highlights = [
   {
+    date: 'December 2026',
+    headline: 'Tesoro brings Streamex gold to Robinhood Chain',
+    blurb:
+      'I lead launch marketing for Tesoro, which announced $TORO V2 — bringing Streamex gold to Robinhood Chain. The announcement ran on FT.com.',
+    url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+    linkLabel: 'Read the FT announcement',
+  },
+  {
+    date: 'September 2026',
+    headline: 'Quirq partners with Nirvana Labs',
+    blurb:
+      'I lead marketing at Quirq as it works with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
+    url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
+    linkLabel: 'Read Nirvana Labs’ recap',
+  },
+  {
     date: 'September 2026',
     headline: 'Tesoro’s launch in Forbes',
     blurb:
@@ -180,8 +196,8 @@ export const highlights = [
     headline: 'Protocol Labs’ PL_Genesis hackathon',
     blurb:
       'I oversaw marketing for Frontiers of Collaboration, Protocol Labs’ global hackathon. The event awarded more than $150,000 in prizes.',
-    url: 'https://www.plgenesis.com/frontiers-of-collaboration',
-    linkLabel: 'See the winning projects',
+    url: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+    linkLabel: 'Read the Blockworks report',
   },
 ]
 
