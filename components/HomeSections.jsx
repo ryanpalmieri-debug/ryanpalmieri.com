@@ -20,6 +20,9 @@ function ExternalArrow({ size = 11 }) {
 export function HeroSplit({ home, highlights }) {
   return (
     <section className="ed-hero">
+      <div className="ed-container">
+        <p className="ed-hero-wordmark" aria-hidden="true">Ryan Palmieri</p>
+      </div>
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
           <h1 className="ed-hero-tagline">{home.tagline}</h1>
@@ -56,8 +59,52 @@ export function HeroSplit({ home, highlights }) {
           </ul>
         </div>
       </div>
+      <div className="ed-container">
+        <a href="mailto:ryanpalmieri@gmail.com" className="ed-talk-rule" aria-label="Let’s talk — email Ryan">
+          <span className="ed-talk-label">Let’s talk</span>
+          <span className="ed-talk-line" aria-hidden="true" />
+          <span className="ed-talk-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
       <style>{`
-        .ed-hero { padding: 64px 0 56px; }
+        .ed-hero { padding: 40px 0 56px; }
+        .ed-hero-wordmark {
+          margin: 0 0 44px;
+          font-size: clamp(56px, 10.5vw, 150px);
+          font-weight: 700;
+          letter-spacing: -0.045em;
+          line-height: 0.95;
+          color: var(--ink-strong);
+          white-space: nowrap;
+          user-select: none;
+        }
+        .ed-talk-rule {
+          display: flex; align-items: center; gap: 20px;
+          margin-top: 52px;
+          padding: 14px 0;
+          border-top: 1px solid var(--rule);
+          text-decoration: none;
+          color: var(--ink-strong);
+        }
+        .ed-talk-label {
+          font-family: var(--font-mono);
+          font-size: 12px; font-weight: 500;
+          letter-spacing: 0.1em; text-transform: uppercase;
+          white-space: nowrap;
+        }
+        .ed-talk-line {
+          flex: 1 1 auto; height: 1px; background: var(--rule-strong);
+          transform-origin: left center;
+          transition: background 300ms ease;
+        }
+        .ed-talk-arrow {
+          font-size: 20px; line-height: 1;
+          transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .ed-talk-rule:hover .ed-talk-line,
+        .ed-talk-rule:focus-visible .ed-talk-line { background: var(--ink-strong); }
+        .ed-talk-rule:hover .ed-talk-arrow,
+        .ed-talk-rule:focus-visible .ed-talk-arrow { transform: translateX(8px); }
         .ed-hero-grid {
           display: grid;
           grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -116,10 +163,16 @@ export function HeroSplit({ home, highlights }) {
           text-decoration: underline; text-underline-offset: 3px;
         }
         @media (max-width: 900px) {
-          .ed-hero { padding: 40px 0 40px; }
+          .ed-hero { padding: 28px 0 40px; }
           .ed-hero-grid { grid-template-columns: 1fr; gap: 40px; }
           .ed-hero-disciplines li { font-size: 18px; }
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
+          .ed-hero-wordmark {
+            font-size: clamp(40px, 13.5vw, 56px);
+            white-space: normal;
+            margin-bottom: 32px;
+          }
+          .ed-talk-rule { margin-top: 36px; }
         }
         @media (max-width: 420px) {
           .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
@@ -178,7 +231,9 @@ export function LogoMarquee() {
 export function Gallery({ projects }) {
   return (
     <section aria-labelledby="selected-work-heading">
-      <h2 id="selected-work-heading" className="visually-hidden">Selected work</h2>
+      <div className="ed-container">
+        <h2 id="selected-work-heading" className="ed-selected-heading">Selected work</h2>
+      </div>
       <ul className="ed-gallery" role="list">
         {projects.map((p) => (
           <li key={p.key} data-reveal>
@@ -207,6 +262,13 @@ export function Gallery({ projects }) {
         .ed-allwork {
           display: inline-flex; align-items: center; gap: 7px;
           font-size: 16px; font-weight: 600;
+        }
+        .ed-selected-heading {
+          margin: 8px 0 28px;
+          font-size: clamp(30px, 3.6vw, 50px);
+          font-weight: 600;
+          letter-spacing: -1.4px;
+          color: var(--ink-strong);
         }
         @media (max-width: 1099px) {
           .ed-gallery { grid-template-columns: repeat(2, 1fr); }

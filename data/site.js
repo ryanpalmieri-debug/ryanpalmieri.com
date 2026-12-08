@@ -253,6 +253,10 @@ export const caseStudies = {
           'The work connected brand, communications, community, partnerships, and launches around the people operating the network.',
       },
     ],
+    gallery: [
+      { src: '/work/gaia-token2049.png', alt: 'Gaia brand activation at TOKEN2049', caption: 'TOKEN2049 activation' },
+      { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
+    ],
     result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
     nextSlug: 'dc-visionnaires',
     nextTitle: 'DC’s Visionnaires',

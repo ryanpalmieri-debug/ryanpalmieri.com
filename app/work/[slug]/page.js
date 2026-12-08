@@ -110,6 +110,16 @@ function CaseBody({ cs }) {
           <p className="ed-case-row-text">{s.body}</p>
         </div>
       ))}
+      {cs.gallery && cs.gallery.length > 0 && (
+        <div className="ed-case-gallery">
+          {cs.gallery.map((g) => (
+            <figure key={g.src} className="ed-case-gallery-item">
+              <img src={g.src} alt={g.alt} loading="lazy" />
+              {g.caption && <figcaption>{g.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      )}
       {cs.result && (
         <div className="ed-case-result">
           <hr className="ed-rule" />
@@ -183,6 +193,23 @@ function CaseStyles() {
       .ed-case-row-text {
         margin: 0; max-width: 680px;
         font-size: 19px; line-height: 1.55; color: var(--ink);
+      }
+      .ed-case-gallery {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+        margin: 36px 0 8px;
+      }
+      .ed-case-gallery-item { margin: 0; }
+      .ed-case-gallery-item img {
+        width: 100%; aspect-ratio: 479 / 300; object-fit: cover; display: block;
+        background: #111;
+      }
+      .ed-case-gallery-item figcaption {
+        font-family: var(--font-mono);
+        font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase;
+        color: var(--ink-muted); padding: 10px 2px 0;
+      }
+      @media (max-width: 700px) {
+        .ed-case-gallery { grid-template-columns: 1fr; }
       }
       .ed-case-result { padding: 28px 0 8px; }
       .ed-case-metric {
