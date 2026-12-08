@@ -242,15 +242,37 @@ export const caseStudies = {
     scope: 'Brand & Marketing',
     hero: { kind: 'quirq' },
     myRole:
-      'As fractional CMO, I led Quirq’s rebrand and shaped how the company explains its work in AI agents.',
+      'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
       {
         heading: 'Building the brand',
         body:
           'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
       },
+      {
+        heading: 'Working with OpenAI',
+        body:
+          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API — testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
+      },
+      {
+        heading: 'The announcement',
+        body:
+          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
+      },
     ],
     coverage: [
+      {
+        label: 'Quirq’s announcement with OpenAI',
+        note: 'The launch-day thread, quoting OpenAI’s Agents API public beta announcement.',
+        url: 'https://x.com/quirq_ai/status/2098132401075663011',
+        linkLabel: 'Read the thread on X',
+      },
+      {
+        label: 'OpenAI launches the Agents API',
+        note: 'OpenAI’s own public beta announcement, which Quirq built alongside.',
+        url: 'https://x.com/OpenAIDevs/status/2098130570048045453',
+        linkLabel: 'See OpenAI’s announcement',
+      },
       {
         label: 'Early access to OpenAI’s Agents API',
         note: 'I led marketing while the Quirq team researched the API with OpenAI.',
@@ -264,6 +286,7 @@ export const caseStudies = {
         linkLabel: 'Read the recap',
       },
     ],
+    result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'gaia-brand-success-2025',
     nextTitle: 'Gaia',
   },
