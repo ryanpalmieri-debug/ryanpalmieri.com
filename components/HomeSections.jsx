@@ -21,7 +21,17 @@ export function HeroSplit({ home, highlights }) {
   return (
     <section className="ed-hero">
       <div className="ed-container">
-        <p className="ed-hero-wordmark" aria-hidden="true">Ryan Palmieri</p>
+        <div className="ed-heroname" aria-hidden="true">
+          <p className="ed-heroname-line">Ryan</p>
+          <div className="ed-heroname-strip">
+            <img src="/work/quirq-hero-art.png" alt="" style={{ aspectRatio: '4 / 5' }} />
+            <img src="/work/gaia-token2049.png" alt="" style={{ aspectRatio: '16 / 11' }} />
+            <img src="/work/money-talks.jpg" alt="" style={{ aspectRatio: '16 / 10' }} />
+            <img src="/work/dc-visionnaires-cms.png" alt="" style={{ aspectRatio: '4 / 3' }} className="ed-heroname-opt" />
+            <img src="/work/gaia-installation.png" alt="" style={{ aspectRatio: '16 / 11' }} className="ed-heroname-opt" />
+          </div>
+          <p className="ed-heroname-line ed-heroname-line2">Palmieri</p>
+        </div>
       </div>
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
@@ -68,15 +78,34 @@ export function HeroSplit({ home, highlights }) {
       </div>
       <style>{`
         .ed-hero { padding: 40px 0 56px; }
-        .ed-hero-wordmark {
-          margin: 0 0 44px;
-          font-size: clamp(56px, 10.5vw, 150px);
+        .ed-heroname { margin: 0 0 52px; user-select: none; }
+        .ed-heroname-line {
+          margin: 0;
+          font-size: clamp(72px, 14.5vw, 210px);
           font-weight: 700;
-          letter-spacing: -0.045em;
-          line-height: 0.95;
+          letter-spacing: -0.05em;
+          line-height: 0.88;
           color: var(--ink-strong);
           white-space: nowrap;
-          user-select: none;
+          position: relative;
+          z-index: 1;
+        }
+        .ed-heroname-line2 { text-align: right; }
+        .ed-heroname-strip {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          position: relative;
+          z-index: 2;
+          margin: clamp(-34px, -2.6vw, -16px) 0;
+          padding-left: 14%;
+        }
+        .ed-heroname-strip img {
+          height: clamp(76px, 10.5vw, 158px);
+          width: auto;
+          object-fit: cover;
+          display: block;
+          background: #111;
         }
         .ed-talk-rule {
           display: flex; align-items: center; gap: 20px;
@@ -167,11 +196,15 @@ export function HeroSplit({ home, highlights }) {
           .ed-hero-grid { grid-template-columns: 1fr; gap: 40px; }
           .ed-hero-disciplines li { font-size: 18px; }
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
-          .ed-hero-wordmark {
-            font-size: clamp(40px, 13.5vw, 56px);
-            white-space: normal;
-            margin-bottom: 32px;
+          .ed-heroname { margin-bottom: 36px; }
+          .ed-heroname-line { font-size: clamp(48px, 15.5vw, 72px); }
+          .ed-heroname-strip {
+            margin: clamp(-14px, -2vw, -8px) 0;
+            padding-left: 6%;
+            gap: 6px;
           }
+          .ed-heroname-strip img { height: clamp(52px, 13vw, 76px); }
+          .ed-heroname-strip img.ed-heroname-opt { display: none; }
           .ed-talk-rule { margin-top: 36px; }
         }
         @media (max-width: 420px) {
