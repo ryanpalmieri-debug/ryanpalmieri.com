@@ -68,6 +68,31 @@ function CaseHeader({ cs }) {
 }
 
 function CaseHero({ hero, title, fullBleed }) {
+  if (hero.kind === 'field') {
+    return (
+      <section className="ed-case-hero-bleed" style={{
+        background: hero.bg, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        minHeight: 'clamp(260px, 38vw, 520px)', padding: '48px 0',
+      }}>
+        <img src={hero.src} alt={hero.alt || title} style={{ maxHeight: 'clamp(200px, 30vw, 420px)', width: 'auto', display: 'block' }} />
+      </section>
+    )
+  }
+  if (hero.kind === 'quirq') {
+    return (
+      <section className="ed-case-hero-bleed" role="img" aria-label="Quirq wordmark beside iridescent brand artwork on black" style={{
+        background: '#000', display: 'flex', alignItems: 'center', overflow: 'hidden',
+        minHeight: 'clamp(260px, 36vw, 500px)',
+      }}>
+        <div style={{ flex: '0 0 44%', display: 'flex', justifyContent: 'center' }}>
+          <img src="/work/quirq-logo.svg" alt="" style={{ width: '58%', display: 'block' }} />
+        </div>
+        <div style={{ flex: '1 1 auto', display: 'flex', alignItems: 'center', justifyContent: 'center', maxHeight: '100%' }}>
+          <img src="/work/quirq-hero-art.png" alt="" style={{ width: '70%', display: 'block' }} />
+        </div>
+      </section>
+    )
+  }
   const embed = hero.kind === 'video' ? toEmbed(hero.videoUrl) : null
   const inner = hero.kind === 'video' ? (
     <>
@@ -110,6 +135,25 @@ function CaseBody({ cs }) {
           <p className="ed-case-row-text">{s.body}</p>
         </div>
       ))}
+      {cs.coverage && cs.coverage.length > 0 && (
+        <div className="ed-case-coverage">
+          <hr className="ed-rule" />
+          <h2 className="ed-case-coverage-label">Coverage &amp; receipts</h2>
+          <ul className="ed-case-coverage-list" role="list">
+            {cs.coverage.map((c) => (
+              <li key={c.url} className="ed-case-coverage-row">
+                <div>
+                  <p className="ed-case-coverage-headline">{c.label}</p>
+                  <p className="ed-case-coverage-note">{c.note}</p>
+                </div>
+                <a href={c.url} target="_blank" rel="noopener noreferrer" className="ed-link ed-case-coverage-link" aria-label={`${c.linkLabel} (opens in a new tab)`}>
+                  {c.linkLabel} <ExternalArrow />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {cs.gallery && cs.gallery.length > 0 && (
         <div className="ed-case-gallery">
           {cs.gallery.map((g) => (
@@ -193,6 +237,24 @@ function CaseStyles() {
       .ed-case-row-text {
         margin: 0; max-width: 680px;
         font-size: 19px; line-height: 1.55; color: var(--ink);
+      }
+      .ed-case-coverage { padding-top: 28px; margin-top: 10px; }
+      .ed-case-coverage-label {
+        font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+        letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink-faint); margin: 26px 0 4px;
+      }
+      .ed-case-coverage-list { list-style: none; margin: 0; padding: 0; }
+      .ed-case-coverage-row {
+        display: flex; justify-content: space-between; align-items: baseline;
+        gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--rule);
+      }
+      .ed-case-coverage-row:last-child { border-bottom: 0; }
+      .ed-case-coverage-headline { margin: 0 0 3px; font-size: 17px; font-weight: 600; letter-spacing: -0.3px; color: var(--ink-strong); }
+      .ed-case-coverage-note { margin: 0; font-size: 14px; color: var(--ink-muted); max-width: 560px; }
+      .ed-case-coverage-link { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 500; white-space: nowrap; }
+      @media (max-width: 700px) {
+        .ed-case-coverage-row { flex-direction: column; gap: 8px; }
       }
       .ed-case-gallery {
         display: grid; grid-template-columns: 1fr 1fr; gap: 2px;

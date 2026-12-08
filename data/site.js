@@ -39,10 +39,8 @@ export const featuredProjects = [
     key: 'quirq',
     title: 'Quirq',
     caption: 'Fractional CMO',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/quirq',
-    externalLabel: 'Quirq — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
+    destinationMode: 'internal',
+    slug: 'quirq',
     art: { kind: 'quirq' },
   },
   {
@@ -77,20 +75,16 @@ export const featuredProjects = [
     key: 'tesoro',
     title: 'Tesoro',
     caption: 'Launch marketing',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/tesoro',
-    externalLabel: 'Tesoro — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
+    destinationMode: 'internal',
+    slug: 'tesoro',
     art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
   },
   {
     key: 'money-talks',
     title: 'Money Talks',
     caption: 'Supervising Producer',
-    destinationMode: 'external',
-    externalUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
-    externalLabel: 'Watch the Money Talks: New Era episode on YouTube (opens in a new tab)',
-    externalCue: 'Watch episode',
+    destinationMode: 'internal',
+    slug: 'money-talks',
     art: { kind: 'image', src: '/work/money-talks.jpg', alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop' },
   },
   {
@@ -236,6 +230,104 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'quirq': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Quirq',
+    intro: 'Brand and marketing for AI agents that do real work.',
+    role: 'Fractional CMO',
+    scope: 'Brand & Marketing',
+    hero: { kind: 'quirq' },
+    myRole:
+      'As fractional CMO, I led Quirq’s rebrand and shaped how the company explains its work in AI agents.',
+    sections: [
+      {
+        heading: 'Building the brand',
+        body:
+          'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Early access to OpenAI’s Agents API',
+        note: 'I led marketing while the Quirq team researched the API with OpenAI.',
+        url: 'https://www.linkedin.com/posts/quirqai_an-open-source-project-with-an-agent-maintaining-activity-7505267900761665538-GvZ4',
+        linkLabel: 'Watch the demo',
+      },
+      {
+        label: 'Benchmark partnership with Nirvana Labs',
+        note: 'Quirq ran the sandbox benchmark featured in Nirvana Labs’ recap.',
+        url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
+        linkLabel: 'Read the recap',
+      },
+    ],
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
+  },
+  'tesoro': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Tesoro',
+    intro: 'Launch marketing for a new memecoin platform on Robinhood Chain.',
+    role: 'Launch marketing',
+    scope: 'Marketing & Creative',
+    hero: {
+      kind: 'field',
+      src: '/work/tesoro-coin.webp',
+      alt: 'Gold Tesoro coin with a parrot wearing an eye patch',
+      bg: '#F2DE8A',
+    },
+    myRole:
+      'I coordinated creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
+    sections: [
+      {
+        heading: 'Bringing the launch together',
+        body:
+          'The work spanned creative assets, copy, distribution schedules, and coordination with vendors and community teams.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Tesoro’s launch in Forbes',
+        note: 'The launch was covered by Forbes contributor Boaz Sobrado.',
+        url: 'https://www.forbes.com/sites/boazsobrado/2026/09/18/toro-wants-every-memecoin-to-launch-with-real-assets-behind-it/',
+        linkLabel: 'Read the Forbes story',
+      },
+      {
+        label: '$TORO V2 brings Streamex gold to Robinhood Chain',
+        note: 'The December announcement ran on FT.com.',
+        url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+        linkLabel: 'Read the FT announcement',
+      },
+    ],
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
+  'money-talks': {
+    layout: 'production',
+    category: 'Production',
+    title: 'Money Talks: New Era',
+    intro: 'A returning reality series, released on YouTube.',
+    role: 'Supervising Producer',
+    scope: 'Television',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+      poster: '/work/money-talks.jpg',
+      alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
+      watchLabel: 'Watch the episode on YouTube',
+    },
+    myRole: 'I served as supervising producer on Money Talks: New Era.',
+    sections: [
+      {
+        heading: 'The series',
+        body:
+          'The Las Vegas reality series returned in August 2026. Its release has passed 800,000 views on YouTube.',
+      },
+    ],
+    nextSlug: 'dc-visionnaires',
+    nextTitle: 'DC’s Visionnaires',
+  },
   'gaia-brand-success-2025': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -258,8 +350,8 @@ export const caseStudies = {
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
     result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
-    nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextSlug: 'tesoro',
+    nextTitle: 'Tesoro',
   },
   'dc-visionnaires': {
     layout: 'production',
@@ -286,6 +378,7 @@ export const caseStudies = {
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
   },
+  // generosity-water closes the loop back to quirq below
   'generosity-water': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -303,8 +396,8 @@ export const caseStudies = {
           'The campaign connected Generosity’s water infrastructure with Gaia’s AI network, framing a story about trusted data from the physical world.',
       },
     ],
-    nextSlug: 'gaia-brand-success-2025',
-    nextTitle: 'Gaia',
+    nextSlug: 'quirq',
+    nextTitle: 'Quirq',
   },
 }
 
