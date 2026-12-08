@@ -74,7 +74,7 @@ export const featuredProjects = [
   {
     key: 'tesoro',
     title: 'Tesoro',
-    caption: 'Launch marketing',
+    caption: 'Marketing & Brand Consultant, GTM',
     destinationMode: 'internal',
     slug: 'tesoro',
     art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
@@ -269,7 +269,7 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'Tesoro',
     intro: 'Launch marketing for a new memecoin platform on Robinhood Chain.',
-    role: 'Launch marketing',
+    role: 'Marketing & Brand Consultant, GTM',
     scope: 'Marketing & Creative',
     hero: {
       kind: 'field',
@@ -278,7 +278,7 @@ export const caseStudies = {
       bg: '#F2DE8A',
     },
     myRole:
-      'I coordinated creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
+      'As marketing and brand consultant, I led go-to-market — coordinating creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
     sections: [
       {
         heading: 'Bringing the launch together',
