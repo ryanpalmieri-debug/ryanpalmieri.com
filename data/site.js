@@ -63,13 +63,16 @@ export const featuredProjects = [
   },
   {
     key: 'devspot',
-    title: 'DevSpot',
+    title: 'DevSpot / PL_Genesis Frontiers of Collaboration Hackathon',
     caption: 'Marketing Consultant',
-    destinationMode: 'external',
-    externalUrl: 'https://devspot.app/',
-    externalLabel: 'DevSpot project website (opens in a new tab)',
-    externalCue: 'Project website',
-    art: { kind: 'field', src: '/logos/DS.png', alt: 'DevSpot logo', bg: '#ECEAF6', logoWidth: '58%' },
+    destinationMode: 'internal',
+    slug: 'devspot',
+    art: {
+      kind: 'image',
+      src: '/work/devspot-plgenesis.webp',
+      alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
+      position: 'center top',
+    },
   },
   {
     key: 'tesoro',
@@ -300,6 +303,50 @@ export const caseStudies = {
         linkLabel: 'Read the FT announcement',
       },
     ],
+    nextSlug: 'devspot',
+    nextTitle: 'DevSpot / PL_Genesis',
+  },
+  'devspot': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'DevSpot / PL_Genesis',
+    intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
+    role: 'Marketing Consultant',
+    scope: 'Marketing',
+    hero: {
+      kind: 'image',
+      src: '/work/devspot-plgenesis.webp',
+      alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
+    },
+    myRole:
+      'As marketing consultant to DevSpot, I oversaw marketing for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ global hackathon.',
+    sections: [
+      {
+        heading: 'The hackathon',
+        body:
+          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers — Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology — with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
+      },
+      {
+        heading: 'The field',
+        body:
+          'Builders from more than 70 countries created 880 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'PL_Genesis in Blockworks',
+        note: 'The hackathon features in Blockworks’ State of Filecoin report.',
+        url: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+        linkLabel: 'Read the Blockworks report',
+      },
+      {
+        label: 'Official hackathon site',
+        note: 'Winners, tracks, judges, and the Founders Forge cohort.',
+        url: 'https://www.plgenesis.com/frontiers-of-collaboration',
+        linkLabel: 'Visit plgenesis.com',
+      },
+    ],
+    result: { metric: '$150K+', label: 'Awarded across 22 challenges' },
     nextSlug: 'money-talks',
     nextTitle: 'Money Talks',
   },
