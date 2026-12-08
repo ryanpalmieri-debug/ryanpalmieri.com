@@ -39,10 +39,8 @@ export const featuredProjects = [
     key: 'quirq',
     title: 'Quirq',
     caption: 'Fractional CMO',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/quirq',
-    externalLabel: 'Quirq — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
+    destinationMode: 'internal',
+    slug: 'quirq',
     art: { kind: 'quirq' },
   },
   {
@@ -65,32 +63,31 @@ export const featuredProjects = [
   },
   {
     key: 'devspot',
-    title: 'DevSpot',
+    title: 'DevSpot / PL_Genesis Frontiers of Collaboration Hackathon',
     caption: 'Marketing Consultant',
-    destinationMode: 'external',
-    externalUrl: 'https://devspot.app/',
-    externalLabel: 'DevSpot project website (opens in a new tab)',
-    externalCue: 'Project website',
-    art: { kind: 'field', src: '/logos/DS.png', alt: 'DevSpot logo', bg: '#ECEAF6', logoWidth: '58%' },
+    destinationMode: 'internal',
+    slug: 'devspot',
+    art: {
+      kind: 'image',
+      src: '/work/devspot-plgenesis.webp',
+      alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
+      position: 'center top',
+    },
   },
   {
     key: 'tesoro',
     title: 'Tesoro',
-    caption: 'Launch marketing',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/tesoro',
-    externalLabel: 'Tesoro — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
+    caption: 'Marketing & Brand Consultant, GTM',
+    destinationMode: 'internal',
+    slug: 'tesoro',
     art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
   },
   {
     key: 'money-talks',
     title: 'Money Talks',
     caption: 'Supervising Producer',
-    destinationMode: 'external',
-    externalUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
-    externalLabel: 'Watch the Money Talks: New Era episode on YouTube (opens in a new tab)',
-    externalCue: 'Watch episode',
+    destinationMode: 'internal',
+    slug: 'money-talks',
     art: { kind: 'image', src: '/work/money-talks.jpg', alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop' },
   },
   {
@@ -152,6 +149,22 @@ export const brandCredits = [
 
 export const highlights = [
   {
+    date: 'December 2026',
+    headline: 'Tesoro brings Streamex gold to Robinhood Chain',
+    blurb:
+      'I lead launch marketing for Tesoro, which announced $TORO V2 — bringing Streamex gold to Robinhood Chain. The announcement ran on FT.com.',
+    url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+    linkLabel: 'Read the FT announcement',
+  },
+  {
+    date: 'September 2026',
+    headline: 'Quirq partners with Nirvana Labs',
+    blurb:
+      'I lead marketing at Quirq as it works with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
+    url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
+    linkLabel: 'Read Nirvana Labs’ recap',
+  },
+  {
     date: 'September 2026',
     headline: 'Tesoro’s launch in Forbes',
     blurb:
@@ -180,8 +193,8 @@ export const highlights = [
     headline: 'Protocol Labs’ PL_Genesis hackathon',
     blurb:
       'I oversaw marketing for Frontiers of Collaboration, Protocol Labs’ global hackathon. The event awarded more than $150,000 in prizes.',
-    url: 'https://www.plgenesis.com/frontiers-of-collaboration',
-    linkLabel: 'See the winning projects',
+    url: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+    linkLabel: 'Read the Blockworks report',
   },
 ]
 
@@ -220,6 +233,171 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'quirq': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Quirq',
+    intro: 'Brand and marketing for AI agents that do real work.',
+    role: 'Fractional CMO',
+    scope: 'Brand & Marketing',
+    hero: { kind: 'quirq' },
+    myRole:
+      'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+    sections: [
+      {
+        heading: 'Building the brand',
+        body:
+          'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+      },
+      {
+        heading: 'Working with OpenAI',
+        body:
+          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API — testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
+      },
+      {
+        heading: 'The announcement',
+        body:
+          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Quirq’s announcement with OpenAI',
+        note: 'The launch-day thread, quoting OpenAI’s Agents API public beta announcement.',
+        url: 'https://x.com/quirq_ai/status/2098132401075663011',
+        linkLabel: 'Read the thread on X',
+      },
+      {
+        label: 'OpenAI launches the Agents API',
+        note: 'OpenAI’s own public beta announcement, which Quirq built alongside.',
+        url: 'https://x.com/OpenAIDevs/status/2098130570048045453',
+        linkLabel: 'See OpenAI’s announcement',
+      },
+      {
+        label: 'Early access to OpenAI’s Agents API',
+        note: 'I led marketing while the Quirq team researched the API with OpenAI.',
+        url: 'https://www.linkedin.com/posts/quirqai_an-open-source-project-with-an-agent-maintaining-activity-7505267900761665538-GvZ4',
+        linkLabel: 'Watch the demo',
+      },
+      {
+        label: 'Benchmark partnership with Nirvana Labs',
+        note: 'Quirq ran the sandbox benchmark featured in Nirvana Labs’ recap.',
+        url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
+        linkLabel: 'Read the recap',
+      },
+    ],
+    result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
+  },
+  'tesoro': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Tesoro',
+    intro: 'Launch marketing for a new memecoin platform on Robinhood Chain.',
+    role: 'Marketing & Brand Consultant, GTM',
+    scope: 'Marketing & Creative',
+    hero: {
+      kind: 'field',
+      src: '/work/tesoro-coin.webp',
+      alt: 'Gold Tesoro coin with a parrot wearing an eye patch',
+      bg: '#F2DE8A',
+    },
+    myRole:
+      'As marketing and brand consultant, I led go-to-market — coordinating creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
+    sections: [
+      {
+        heading: 'Bringing the launch together',
+        body:
+          'The work spanned creative assets, copy, distribution schedules, and coordination with vendors and community teams.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Tesoro’s launch in Forbes',
+        note: 'The launch was covered by Forbes contributor Boaz Sobrado.',
+        url: 'https://www.forbes.com/sites/boazsobrado/2026/09/18/toro-wants-every-memecoin-to-launch-with-real-assets-behind-it/',
+        linkLabel: 'Read the Forbes story',
+      },
+      {
+        label: '$TORO V2 brings Streamex gold to Robinhood Chain',
+        note: 'The December announcement ran on FT.com.',
+        url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+        linkLabel: 'Read the FT announcement',
+      },
+    ],
+    nextSlug: 'devspot',
+    nextTitle: 'DevSpot / PL_Genesis',
+  },
+  'devspot': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'DevSpot / PL_Genesis',
+    intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
+    role: 'Marketing Consultant',
+    scope: 'Marketing',
+    hero: {
+      kind: 'image',
+      src: '/work/devspot-plgenesis.webp',
+      alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
+    },
+    myRole:
+      'As marketing consultant to DevSpot, I oversaw marketing for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ global hackathon.',
+    sections: [
+      {
+        heading: 'The hackathon',
+        body:
+          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers — Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology — with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
+      },
+      {
+        heading: 'The field',
+        body:
+          'Builders from more than 70 countries created 880 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'PL_Genesis in Blockworks',
+        note: 'The hackathon features in Blockworks’ State of Filecoin report.',
+        url: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+        linkLabel: 'Read the Blockworks report',
+      },
+      {
+        label: 'Official hackathon site',
+        note: 'Winners, tracks, judges, and the Founders Forge cohort.',
+        url: 'https://www.plgenesis.com/frontiers-of-collaboration',
+        linkLabel: 'Visit plgenesis.com',
+      },
+    ],
+    result: { metric: '$150K+', label: 'Awarded across 22 challenges' },
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
+  'money-talks': {
+    layout: 'production',
+    category: 'Production',
+    title: 'Money Talks: New Era',
+    intro: 'A returning reality series, released on YouTube.',
+    role: 'Supervising Producer',
+    scope: 'Television',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+      poster: '/work/money-talks.jpg',
+      alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
+      watchLabel: 'Watch the episode on YouTube',
+    },
+    myRole: 'I served as supervising producer on Money Talks: New Era.',
+    sections: [
+      {
+        heading: 'The series',
+        body:
+          'The Las Vegas reality series returned in August 2026. Its release has passed 800,000 views on YouTube.',
+      },
+    ],
+    nextSlug: 'dc-visionnaires',
+    nextTitle: 'DC’s Visionnaires',
+  },
   'gaia-brand-success-2025': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -237,9 +415,13 @@ export const caseStudies = {
           'The work connected brand, communications, community, partnerships, and launches around the people operating the network.',
       },
     ],
+    gallery: [
+      { src: '/work/gaia-token2049.png', alt: 'Gaia brand activation at TOKEN2049', caption: 'TOKEN2049 activation' },
+      { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
+    ],
     result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
-    nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextSlug: 'tesoro',
+    nextTitle: 'Tesoro',
   },
   'dc-visionnaires': {
     layout: 'production',
@@ -266,6 +448,7 @@ export const caseStudies = {
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
   },
+  // generosity-water closes the loop back to quirq below
   'generosity-water': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -283,8 +466,8 @@ export const caseStudies = {
           'The campaign connected Generosity’s water infrastructure with Gaia’s AI network, framing a story about trusted data from the physical world.',
       },
     ],
-    nextSlug: 'gaia-brand-success-2025',
-    nextTitle: 'Gaia',
+    nextSlug: 'quirq',
+    nextTitle: 'Quirq',
   },
 }
 
