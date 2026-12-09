@@ -43,8 +43,8 @@ export const featuredProjects = [
     slug: 'quirq',
     art: {
       kind: 'image',
-      src: '/work/quirq-topology.jpg',
-      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
+      src: '/work/quirq-prism.jpg',
+      alt: 'The quirq wordmark in white beside an iridescent glass ribbon refracting rainbow light on black',
     },
   },
   {
@@ -53,7 +53,7 @@ export const featuredProjects = [
     caption: 'Head of Marketing & Brand',
     destinationMode: 'internal',
     slug: 'gaia-brand-success-2025',
-    art: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+    art: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
   },
   {
     key: 'machinespeed',
@@ -107,7 +107,7 @@ export const featuredProjects = [
     title: 'APCIA',
     caption: 'Supervising Producer',
     destinationMode: 'static',
-    art: { kind: 'title', brand: 'APCIA', titleText: 'Protect You', bg: '#16263C' },
+    art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
     key: 'generosity-water',
@@ -129,16 +129,6 @@ export const featuredProjects = [
       alt: 'Three Samsung phones running the Gaia AI assistant, showing staking, chat, and model selection screens',
       position: 'center 42%',
     },
-  },
-  {
-    key: 'prediction-machines',
-    title: 'Prediction Machines',
-    caption: 'Onchain prediction slates',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/prediction-machines',
-    externalLabel: 'Prediction Machines — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
-    art: { kind: 'title', brand: 'EVM Systems', titleText: 'Prediction Machines', bg: '#0e0e0e' },
   },
 ]
 
