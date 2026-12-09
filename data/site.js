@@ -43,8 +43,8 @@ export const featuredProjects = [
     slug: 'quirq',
     art: {
       kind: 'image',
-      src: '/work/quirq-horsepower.jpg',
-      alt: 'A man with a horse reads a clipboard beside a glowing server monolith in the desert at golden hour',
+      src: '/work/quirq-topology.jpg',
+      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
   },
   {
@@ -246,8 +246,8 @@ export const caseStudies = {
     scope: 'Brand & Marketing',
     hero: {
       kind: 'image',
-      src: '/work/quirq-riverside.jpg',
-      alt: 'A couple sits on rocks in a river at sunset beside a wooden desk holding an open laptop',
+      src: '/work/quirq-topology.jpg',
+      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
       'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
