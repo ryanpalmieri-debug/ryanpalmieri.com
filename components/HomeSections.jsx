@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import ProjectTile from './ProjectTile'
+import HeroName from './HeroName'
 
 function ArrowRight({ size = 12 }) {
   return (
@@ -21,10 +22,7 @@ export function HeroSplit({ home, highlights }) {
   return (
     <section className="ed-hero">
       <div className="ed-container">
-        <div className="ed-heroname" aria-hidden="true">
-          <p className="ed-heroname-line">Ryan</p>
-          <p className="ed-heroname-line ed-heroname-line2">Palmieri</p>
-        </div>
+        <HeroName />
       </div>
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
