@@ -8,7 +8,7 @@ export const site = {
   name: 'Ryan Palmieri',
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
-    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   email: 'ryanpalmieri@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ryan-palmieri-715190213/',
   availability:
@@ -27,7 +27,7 @@ export const home = {
     'Content Production',
   ],
   location: 'Los Angeles',
-  currentRole: 'Fractional CMO at Quirq',
+  currentRole: 'Principal, independent brand & marketing practice',
 }
 
 /**
@@ -50,7 +50,7 @@ export const featuredProjects = [
   {
     key: 'gaia',
     title: 'Gaia',
-    caption: 'Head of Marketing & Brand',
+    caption: 'Global Head of Marketing',
     destinationMode: 'internal',
     slug: 'gaia-brand-success-2025',
     art: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
@@ -146,7 +146,7 @@ export const highlights = [
     date: 'December 2026',
     headline: 'Tesoro brings Streamex gold to Robinhood Chain',
     blurb:
-      'I lead launch marketing for Tesoro, which announced $TORO V2 — bringing Streamex gold to Robinhood Chain. The announcement ran on FT.com.',
+      'I advise Tesoro on brand and launch communications. It announced $TORO V2 — bringing Streamex gold to Robinhood Chain — on FT.com.',
     url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
     linkLabel: 'Read the FT announcement',
   },
@@ -154,7 +154,7 @@ export const highlights = [
     date: 'September 2026',
     headline: 'Quirq partners with Nirvana Labs',
     blurb:
-      'I lead marketing at Quirq as it works with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
+      'I led marketing at Quirq as it worked with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
     url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
     linkLabel: 'Read Nirvana Labs’ recap',
   },
@@ -200,7 +200,7 @@ export const about = {
     {
       label: 'Brand & marketing',
       body:
-        'I help companies define their story and bring it to market. My experience includes leading Gaia’s brand and marketing function and serving as fractional CMO at Quirq.',
+        'I help companies define their story and bring it to market. My experience includes leading global marketing at Gaia and a term as Quirq’s fractional CMO.',
     },
     {
       label: 'Creative leadership',
@@ -215,7 +215,7 @@ export const about = {
   ],
   roles: [
     { org: 'Quirq', role: 'Fractional CMO' },
-    { org: 'Gaia', role: 'Head of Marketing & Brand' },
+    { org: 'Gaia', role: 'Global Head of Marketing' },
     { org: 'DevSpot', role: 'Marketing Consultant' },
     { org: 'Money Talks', role: 'Supervising Producer' },
   ],
@@ -425,7 +425,7 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'Gaia',
     intro: 'Building a brand and a marketing function around the people running an AI network.',
-    role: 'Head of Marketing & Brand',
+    role: 'Global Head of Marketing',
     scope: 'Brand & Marketing',
     hero: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
     myRole:
@@ -441,7 +441,7 @@ export const caseStudies = {
       { src: '/work/gaia-token2049.png', alt: 'Gaia brand activation at TOKEN2049', caption: 'TOKEN2049 activation' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
-    result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
+    result: { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
     nextSlug: 'tesoro',
     nextTitle: 'Tesoro',
   },
