@@ -313,14 +313,13 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Tesoro',
-    intro: 'Launch marketing for a new memecoin platform on Robinhood Chain.',
+    intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
     role: 'Marketing & Brand Consultant, GTM',
     scope: 'Marketing & Creative',
     hero: {
-      kind: 'field',
-      src: '/work/tesoro-coin.webp',
-      alt: 'Gold Tesoro coin with a parrot wearing an eye patch',
-      bg: '#F2DE8A',
+      kind: 'image',
+      src: '/work/tesoro-blackflag-armada.jpg',
+      alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
       'As marketing and brand consultant, I led go-to-market — coordinating creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
@@ -330,6 +329,20 @@ export const caseStudies = {
         body:
           'The work spanned creative assets, copy, distribution schedules, and coordination with vendors and community teams.',
       },
+      {
+        heading: 'The Black Flag brand',
+        body:
+          'Tesoro pairs the polish of a modern financial product with a world of its own — the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
+      },
+      {
+        heading: 'The treasury story',
+        body:
+          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex — announced on FT.com — points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
+      },
+    ],
+    gallery: [
+      { src: '/work/tesoro-streamex.webp', alt: 'Streamex x Tesoro partnership announcement over a close-up of an iron-banded treasure chest', caption: 'Streamex partnership announcement' },
+      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'The Black Flag — brand world' },
     ],
     coverage: [
       {
