@@ -9,7 +9,7 @@ export const metadata = {
   metadataBase: new URL('https://www.ryanpalmieri.com'),
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
-    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   icons: {
     icon: [
       { url: '/icon.png', type: 'image/png', sizes: '64x64' },

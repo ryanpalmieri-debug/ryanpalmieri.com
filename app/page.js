@@ -6,7 +6,7 @@ export const revalidate = 10
 export const metadata = {
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
-    'Storyteller building brands and marketing engines for the machine age. Marketing leadership, brand strategy, creative direction, and content production. Los Angeles · Fractional CMO at Quirq.',
+    'Storyteller building brands and marketing engines for the machine age. Marketing leadership, brand strategy, creative direction, and content production. Los Angeles · Former Global Head of Marketing at Gaia.',
 }
 
 export default async function HomePage() {
