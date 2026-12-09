@@ -23,13 +23,6 @@ export function HeroSplit({ home, highlights }) {
       <div className="ed-container">
         <div className="ed-heroname" aria-hidden="true">
           <p className="ed-heroname-line">Ryan</p>
-          <div className="ed-heroname-strip">
-            <img src="/work/quirq-hero-art.png" alt="" style={{ aspectRatio: '4 / 5' }} />
-            <img src="/work/gaia-token2049.png" alt="" style={{ aspectRatio: '16 / 11' }} />
-            <img src="/work/money-talks.jpg" alt="" style={{ aspectRatio: '16 / 10' }} />
-            <img src="/work/dc-visionnaires-cms.png" alt="" style={{ aspectRatio: '4 / 3' }} className="ed-heroname-opt" />
-            <img src="/work/gaia-installation.png" alt="" style={{ aspectRatio: '16 / 11' }} className="ed-heroname-opt" />
-          </div>
           <p className="ed-heroname-line ed-heroname-line2">Palmieri</p>
         </div>
       </div>
@@ -91,22 +84,6 @@ export function HeroSplit({ home, highlights }) {
           z-index: 1;
         }
         .ed-heroname-line2 { text-align: right; }
-        .ed-heroname-strip {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          position: relative;
-          z-index: 2;
-          margin: clamp(-34px, -2.6vw, -16px) 0;
-          padding-left: 14%;
-        }
-        .ed-heroname-strip img {
-          height: clamp(76px, 10.5vw, 158px);
-          width: auto;
-          object-fit: cover;
-          display: block;
-          background: #111;
-        }
         .ed-talk-rule {
           display: flex; align-items: center; gap: 20px;
           margin-top: 52px;
@@ -200,13 +177,6 @@ export function HeroSplit({ home, highlights }) {
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
           .ed-heroname { margin-bottom: 36px; }
           .ed-heroname-line { font-size: clamp(48px, 15.5vw, 72px); }
-          .ed-heroname-strip {
-            margin: clamp(-14px, -2vw, -8px) 0;
-            padding-left: 6%;
-            gap: 6px;
-          }
-          .ed-heroname-strip img { height: clamp(52px, 13vw, 76px); }
-          .ed-heroname-strip img.ed-heroname-opt { display: none; }
           .ed-talk-rule { margin-top: 36px; }
         }
         @media (max-width: 420px) {
