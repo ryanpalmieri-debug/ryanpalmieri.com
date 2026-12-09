@@ -177,8 +177,8 @@ export const highlights = [
     headline: 'Quirq gets early access to OpenAI’s Agents API',
     blurb:
       'I led marketing at Quirq while our team worked with OpenAI to research how AI agents handle real workloads.',
-    url: 'https://www.linkedin.com/posts/quirqai_an-open-source-project-with-an-agent-maintaining-activity-7505267900761665538-GvZ4',
-    linkLabel: 'Watch Quirq’s demo',
+    url: 'https://x.com/quirq_ai/status/2098132401075663011',
+    linkLabel: 'Read the announcement',
   },
   {
     date: 'August 2026',

@@ -1,0 +1,26 @@
+
+> rp-portfolio@0.1.0 dev
+> next dev -p 3001
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 1102ms
+ ○ Compiling / ...
+Browserslist: browsers data (caniuse-lite) is 8 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled / in 4.7s (4648 modules)
+(node:44391) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ Compiled in 222ms (1747 modules)
+ GET / 200 in 5299ms
+ ✓ Compiled in 428ms (4648 modules)
+ GET / 200 in 64ms
+ ✓ Compiled in 120ms (1747 modules)
+ ✓ Compiled in 454ms (4634 modules)
+ ✓ Compiled in 832ms (4651 modules)
+ GET / 200 in 369ms
+ ✓ Compiled in 684ms (4651 modules)
+[?25h

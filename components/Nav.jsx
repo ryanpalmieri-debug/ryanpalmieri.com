@@ -56,7 +56,7 @@ export default function Nav() {
         </div>
       )}
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-header {
           position: fixed; top: 0; left: 0; right: 0; z-index: 100;
           height: var(--header-h);
@@ -124,7 +124,7 @@ export default function Nav() {
           .ed-nav-mobile-btn { display: block; }
           .ed-brand-name { font-size: 16px; }
         }
-      `}</style>
+      ` }} />
     </>
   )
 }

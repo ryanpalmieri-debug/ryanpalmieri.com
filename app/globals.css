@@ -171,7 +171,7 @@ a { color: inherit; }
   --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'Martian Mono', ui-monospace, monospace;
   --ed-max: 1440px;
-  --ed-column: 1100px;
+  --ed-column: 1320px;
   --ed-pad: 40px;
   --header-h: 68px;
 }

@@ -81,7 +81,7 @@ export function HeroSplit({ home, highlights }) {
         .ed-heroname { margin: 0 0 52px; user-select: none; }
         .ed-heroname-line {
           margin: 0;
-          font-size: clamp(72px, 14.5vw, 210px);
+          font-size: clamp(72px, 14.5vw, 232px);
           font-weight: 700;
           letter-spacing: -0.05em;
           line-height: 0.88;
@@ -163,8 +163,10 @@ export function HeroSplit({ home, highlights }) {
           font-size: 15px; font-weight: 600;
         }
         .ed-hero-highlights-heading {
-          margin: 0 0 6px;
-          color: var(--ink-faint);
+          margin: 0 0 12px;
+          font-size: 15px;
+          font-weight: 600;
+          color: var(--ink-strong);
         }
         .ed-hero-highlights { list-style: none; margin: 0; padding: 0; }
         .ed-hero-highlight {
