@@ -41,7 +41,11 @@ export const featuredProjects = [
     caption: 'Fractional CMO',
     destinationMode: 'internal',
     slug: 'quirq',
-    art: { kind: 'quirq' },
+    art: {
+      kind: 'image',
+      src: '/work/quirq-horsepower.jpg',
+      alt: 'A man with a horse reads a clipboard beside a glowing server monolith in the desert at golden hour',
+    },
   },
   {
     key: 'gaia',
@@ -240,7 +244,11 @@ export const caseStudies = {
     intro: 'Brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
-    hero: { kind: 'quirq' },
+    hero: {
+      kind: 'image',
+      src: '/work/quirq-riverside.jpg',
+      alt: 'A couple sits on rocks in a river at sunset beside a wooden desk holding an open laptop',
+    },
     myRole:
       'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
@@ -248,6 +256,11 @@ export const caseStudies = {
         heading: 'Building the brand',
         body:
           'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+      },
+      {
+        heading: 'The image system',
+        body:
+          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images — people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
       },
       {
         heading: 'Working with OpenAI',
@@ -285,6 +298,12 @@ export const caseStudies = {
         url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
         linkLabel: 'Read the recap',
       },
+    ],
+    gallery: [
+      { src: '/work/quirq-spaceman.jpg', alt: 'An astronaut reclines in an office chair at a retro terminal, smoke drifting from the helmet', caption: 'Campaign art — the editorial register' },
+      { src: '/work/quirq-desks.jpg', alt: 'A figure works at a CRT terminal in a dark room as a rainbow beam falls beside them', caption: 'Campaign art — the editorial register' },
+      { src: '/work/quirq-cubes.jpg', alt: 'Isometric open-air office cubes filled with plants, desks, and workers', caption: 'Campaign art' },
+      { src: '/work/quirq-library.jpg', alt: 'A reader sits among stacked books in a dark library as prismatic light scatters across the floor', caption: 'Campaign art' },
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'gaia-brand-success-2025',
