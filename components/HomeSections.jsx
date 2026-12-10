@@ -63,11 +63,12 @@ export function HeroSplit({ home, highlights }) {
       <div className="ed-container">
         <a href="mailto:ryanpalmieri@gmail.com" className="ed-talk-rule" aria-label="Let’s talk — email Ryan">
           <span className="ed-talk-label">Let’s talk</span>
+          {home.status && <span className="ed-talk-note">{home.status}</span>}
           <span className="ed-talk-line" aria-hidden="true" />
           <span className="ed-talk-arrow" aria-hidden="true">→</span>
         </a>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-hero { padding: 40px 0 56px; }
         .ed-heroname { margin: 0 0 52px; user-select: none; }
         .ed-heroname-line {
@@ -95,6 +96,9 @@ export function HeroSplit({ home, highlights }) {
           font-size: 12px; font-weight: 500;
           letter-spacing: 0.1em; text-transform: uppercase;
           white-space: nowrap;
+        }
+        .ed-talk-note {
+          font-size: 14px; color: var(--ink-muted); white-space: nowrap;
         }
         .ed-talk-line {
           flex: 1 1 auto; height: 1px; background: var(--rule-strong);
@@ -176,11 +180,62 @@ export function HeroSplit({ home, highlights }) {
           .ed-heroname { margin-bottom: 36px; }
           .ed-heroname-line { font-size: clamp(48px, 15.5vw, 72px); }
           .ed-talk-rule { margin-top: 36px; }
+          .ed-talk-note { display: none; }
         }
         @media (max-width: 420px) {
           .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
         }
-      `}</style>
+      ` }} />
+    </section>
+  )
+}
+
+export function ResultsBand({ results }) {
+  if (!results || results.length === 0) return null
+  return (
+    <section className="ed-results" aria-labelledby="results-heading">
+      <div className="ed-container">
+        <h2 id="results-heading" className="ed-results-heading">Selected results</h2>
+        <ul className="ed-results-grid" role="list">
+          {results.map((r) => (
+            <li key={r.label} className="ed-results-item">
+              <span className="ed-results-metric">{r.metric}</span>
+              <span className="ed-results-label">{r.label}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <style dangerouslySetInnerHTML={{ __html: `
+        .ed-results { padding: 8px 0 56px; }
+        .ed-results-heading {
+          margin: 0 0 14px;
+          font-size: 15px; font-weight: 600; color: var(--ink-strong);
+        }
+        .ed-results-grid {
+          list-style: none; margin: 0; padding: 0;
+          display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+          border-top: 1px solid var(--ink-strong);
+          border-bottom: 1px solid var(--rule);
+        }
+        .ed-results-item {
+          display: flex; flex-direction: column; gap: 12px;
+          padding: 28px 24px 30px 0;
+        }
+        .ed-results-item + .ed-results-item { padding-left: 24px; border-left: 1px solid var(--rule); }
+        .ed-results-metric {
+          font-size: clamp(40px, 4.6vw, 68px); font-weight: 600;
+          letter-spacing: -0.04em; line-height: 0.95; color: var(--ink-strong);
+        }
+        .ed-results-label {
+          font-size: 14.5px; line-height: 1.45; color: var(--ink-muted); max-width: 250px;
+        }
+        @media (max-width: 900px) {
+          .ed-results { padding-bottom: 40px; }
+          .ed-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .ed-results-item, .ed-results-item + .ed-results-item { padding: 22px 14px 24px 0; border-left: 0; }
+          .ed-results-item:nth-child(n+3) { border-top: 1px solid var(--rule); }
+        }
+      ` }} />
     </section>
   )
 }
@@ -205,7 +260,7 @@ export function LogoMarquee() {
           ))}
         </div>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-marquee-section { padding: 10px 0 40px; }
         .ed-marquee-mask {
           width: 100%;
@@ -226,7 +281,7 @@ export function LogoMarquee() {
           height: 34px; width: auto; object-fit: contain; display: block;
           filter: grayscale(100%); opacity: 0.7;
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -249,7 +304,7 @@ export function Gallery({ projects }) {
           All work <ArrowRight />
         </Link>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-gallery {
           list-style: none; margin: 0; padding: 0;
           display: grid;
@@ -273,13 +328,17 @@ export function Gallery({ projects }) {
           letter-spacing: -1.4px;
           color: var(--ink-strong);
         }
+        @media (min-width: 1100px) {
+          .ed-gallery > li:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+          .ed-gallery > li:last-child:nth-child(3n+1) .ed-tile-art { aspect-ratio: 4 / 1; }
+        }
         @media (max-width: 1099px) {
           .ed-gallery { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 699px) {
           .ed-gallery { grid-template-columns: 1fr; }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -298,7 +357,7 @@ export function BrandCredits({ logos }) {
         </ul>
         <hr className="ed-rule" />
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-credits { padding: 56px 0 0; background: var(--paper); }
         .ed-credits-heading {
           margin: 0 0 34px;
@@ -327,7 +386,7 @@ export function BrandCredits({ logos }) {
         @media (max-width: 480px) {
           .ed-credits-grid { grid-template-columns: repeat(2, 1fr); }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -362,7 +421,7 @@ export function RecentHighlights({ highlights }) {
           ))}
         </ul>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-highlights { padding: 56px 0 24px; }
         .ed-highlights-heading {
           margin: 0 0 8px;
@@ -400,7 +459,7 @@ export function RecentHighlights({ highlights }) {
           .ed-highlight-date { order: -1; }
           .ed-highlight-source { margin-top: 6px; }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }

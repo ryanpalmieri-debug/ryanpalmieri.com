@@ -54,7 +54,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-about { padding-top: 56px; padding-bottom: 32px; }
         .ed-about-kicker {
           margin: 0 0 32px;
@@ -106,7 +106,7 @@ export default function AboutPage() {
         @media (max-width: 820px) {
           .ed-about-row { grid-template-columns: 1fr; gap: 12px; padding: 26px 0; }
         }
-      `}</style>
+      ` }} />
     </main>
   )
 }

@@ -23,11 +23,18 @@ export const home = {
   disciplines: [
     'Marketing Leadership',
     'Brand Strategy',
+    'Go-to-Market',
     'Creative Direction',
-    'Content Production',
   ],
   location: 'Los Angeles',
   currentRole: 'Principal, independent brand & marketing practice',
+  status: 'Independent practice · Open to leadership roles and fractional CMO work',
+  results: [
+    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
+    { metric: '$150K+', label: 'Prizes awarded at Protocol Labs’ PL_Genesis hackathon' },
+    { metric: '800K+', label: 'YouTube views for Money Talks: New Era’s August release' },
+  ],
 }
 
 /**
@@ -81,10 +88,10 @@ export const featuredProjects = [
   {
     key: 'tesoro',
     title: 'Tesoro',
-    caption: 'Marketing & Brand Consultant, GTM',
+    caption: 'Brand Advisor',
     destinationMode: 'internal',
     slug: 'tesoro',
-    art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
+    art: { kind: 'image', src: '/work/tesoro-armada-tile.jpg', alt: 'The Tesoro wordmark in gold over a black flag and a gathering armada on a stormy sea' },
   },
   {
     key: 'money-talks',
@@ -304,7 +311,7 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'Tesoro',
     intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
-    role: 'Marketing & Brand Consultant, GTM',
+    role: 'Brand Advisor',
     scope: 'Marketing & Creative',
     hero: {
       kind: 'image',
@@ -312,7 +319,7 @@ export const caseStudies = {
       alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
-      'As marketing and brand consultant, I led go-to-market — coordinating creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
+      'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     sections: [
       {
         heading: 'Bringing the launch together',
@@ -424,24 +431,49 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Gaia',
-    intro: 'Building a brand and a marketing function around the people running an AI network.',
+    intro: 'Building Gaia’s brand and global marketing team as its network grew from 50,000 to more than 700,000 nodes in one year.',
     role: 'Global Head of Marketing',
-    scope: 'Brand & Marketing',
-    hero: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+    scope: 'Brand, Marketing & Community',
+    period: 'Aug 2024 – Jan 2026',
+    hero: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
     myRole:
-      'I led brand and global marketing at Gaia, shaping its positioning and building the marketing function around node operators.',
+      'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
+    stats: [
+      { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
+      { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
+      { metric: '111+', label: 'Ecosystem partners in Gaia’s integration campaign program' },
+    ],
     sections: [
       {
-        heading: 'Marketing around the community',
+        heading: 'The challenge',
         body:
-          'The work connected brand, communications, community, partnerships, and launches around the people operating the network.',
+          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once — the operators powering the network and the developers building on it — while giving a technical product a brand people wanted to be part of.',
+      },
+      {
+        heading: 'Building the team',
+        body:
+          'I built the marketing function around brand, content, PR, paid media, and partnerships, with regional community managers serving Gaia’s 160,000 Discord and 166,000 Telegram members. Results and recommendations went back to leadership so spend followed what was working.',
+      },
+      {
+        heading: 'The token launch',
+        body:
+          'I led marketing for Gaia’s token generation event, coordinating regional launch schedules, press outreach, ecosystem partners, and key opinion leaders so the launch landed across time zones and communities at once.',
+      },
+      {
+        heading: 'Partners and builders',
+        body:
+          'I planned campaigns with integration partners across an ecosystem of more than 111 partners, and led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
+      },
+      {
+        heading: 'In the room',
+        body:
+          'The brand carried into live events — a booth at TOKEN2049 and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
-      { src: '/work/gaia-token2049.png', alt: 'Gaia brand activation at TOKEN2049', caption: 'TOKEN2049 activation' },
+      { src: '/work/gaia-token2049.png', alt: 'Gaia booth at TOKEN2049 with an illuminated logo wall, hanging plants, and a Living Knowledge Systems display', caption: 'TOKEN2049 booth' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
-    result: { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
     nextSlug: 'tesoro',
     nextTitle: 'Tesoro',
   },
