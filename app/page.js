@@ -1,4 +1,5 @@
-import { HeroSplit, MetricsBand, LetsTalk, WorkColumns, LogoMarquee } from '../components/HomeSections'
+import { HeroSplit, MetricsBand, LetsTalk, LogoMarquee } from '../components/HomeSections'
+import WorkList from '../components/WorkList'
 import AboutSection from '../components/AboutSection'
 import { workColumns, site } from '../data/site'
 import { getHomeContent } from '../lib/content'
@@ -19,7 +20,7 @@ export default async function HomePage() {
       <MetricsBand results={home.results} />
       <LetsTalk status={home.status} email={site.email} />
       <LogoMarquee />
-      <WorkColumns projects={projects} columns={workColumns} />
+      <WorkList projects={projects} columns={workColumns} />
       <AboutSection />
     </main>
   )

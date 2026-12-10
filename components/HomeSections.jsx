@@ -27,6 +27,7 @@ export function HeroSplit({ home, highlights }) {
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
           <h1 className="ed-hero-tagline">{home.tagline}</h1>
+          {home.positioning && <p className="ed-hero-positioning">{home.positioning}</p>}
           <ul className="ed-hero-disciplines" role="list">
             {home.disciplines.map((d, i) => (
               <li key={d}>
@@ -88,6 +89,12 @@ export function HeroSplit({ home, highlights }) {
           line-height: 1.28;
           letter-spacing: -0.6px;
           color: var(--ink-strong);
+        }
+        .ed-hero-positioning {
+          margin: -12px 0 28px; max-width: 520px;
+          font-size: clamp(17px, 1.3vw, 19px); line-height: 1.5;
+          color: var(--ink); letter-spacing: -0.2px;
+          padding-left: 14px; border-left: 2px solid var(--ink-strong);
         }
         .ed-hero-disciplines {
           list-style: none; margin: 0 0 28px; padding: 0;

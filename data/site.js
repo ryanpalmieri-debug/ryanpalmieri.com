@@ -28,7 +28,9 @@ export const home = {
   ],
   location: 'Los Angeles',
   currentRole: 'Principal, independent brand & marketing practice',
-  status: 'Independent practice · Open to leadership roles and fractional CMO work',
+  positioning:
+    'Brand and go-to-market leader for AI and frontier-tech companies. Grew Gaia’s network from 50K to 700K+ nodes in a year.',
+  status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
