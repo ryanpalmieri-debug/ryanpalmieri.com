@@ -227,13 +227,13 @@ export default function LegacyCaseStudy({ p, slug }) {
         </div>
       </section>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @media (max-width: 900px) {
           .kanso-case-meta { grid-template-columns: 1fr 1fr !important; }
           .kanso-case-section { grid-template-columns: 1fr !important; gap: 24px !important; }
           .kanso-case-next-grid { grid-template-columns: 1fr !important; }
         }
-      `}</style>
+      ` }} />
     </main>
   )
 }

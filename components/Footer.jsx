@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
         <p className="ed-footer-wordmark" aria-hidden="true">Ryan Palmieri</p>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-footer { padding: 24px 0 72px; background: var(--paper); }
         .ed-footer-row {
           display: flex; justify-content: space-between; align-items: flex-start;
@@ -71,7 +71,7 @@ export default function Footer() {
           .ed-footer-links { align-items: flex-start; padding-top: 0; }
           .ed-footer-wordmark { margin-top: 48px; white-space: normal; }
         }
-      `}</style>
+      ` }} />
     </footer>
   )
 }

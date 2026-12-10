@@ -62,6 +62,12 @@ function CaseHeader({ cs }) {
           <span className="ed-case-meta-label">Scope</span>
           <span className="ed-case-meta-value">{cs.scope}</span>
         </div>
+        {cs.period && (
+          <div>
+            <span className="ed-case-meta-label">When</span>
+            <span className="ed-case-meta-value">{cs.period}</span>
+          </div>
+        )}
       </div>
     </section>
   )
@@ -129,6 +135,16 @@ function CaseBody({ cs }) {
         <h2 className="ed-case-row-label">My role</h2>
         <p className="ed-case-row-text">{cs.myRole}</p>
       </div>
+      {cs.stats && cs.stats.length > 0 && (
+        <ul className="ed-case-stats" role="list" aria-label="By the numbers">
+          {cs.stats.map((st) => (
+            <li key={st.label} className="ed-case-stat">
+              <span className="ed-case-stat-metric">{st.metric}</span>
+              <span className="ed-case-stat-label">{st.label}</span>
+            </li>
+          ))}
+        </ul>
+      )}
       {(cs.sections || []).map((s) => (
         <div className="ed-case-row" key={s.heading}>
           <h2 className="ed-case-row-label">{s.heading}</h2>
@@ -185,7 +201,7 @@ function CaseBody({ cs }) {
 
 function CaseStyles() {
   return (
-    <style>{`
+    <style dangerouslySetInnerHTML={{ __html: `
       .ed-case-head { padding-top: 48px; padding-bottom: 36px; }
       .ed-case-topline {
         display: flex; justify-content: space-between; align-items: baseline;
@@ -208,8 +224,27 @@ function CaseStyles() {
         color: var(--ink); font-weight: 400; letter-spacing: -0.3px;
       }
       .ed-case-meta {
-        display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
-        max-width: 760px;
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px;
+        max-width: 960px;
+      }
+      .ed-case-stats {
+        list-style: none; margin: 16px 0 28px; padding: 0;
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+      }
+      .ed-case-stat {
+        display: flex; flex-direction: column; gap: 10px;
+        padding: 26px 24px 26px 0;
+      }
+      .ed-case-stat + .ed-case-stat { padding-left: 24px; border-left: 1px solid var(--rule); }
+      .ed-case-stat-metric {
+        font-size: clamp(34px, 3.6vw, 52px); font-weight: 500;
+        letter-spacing: -1.5px; line-height: 1; color: var(--ink-strong);
+      }
+      .ed-case-stat-label { font-size: 14.5px; line-height: 1.45; color: var(--ink-muted); max-width: 260px; }
+      @media (max-width: 700px) {
+        .ed-case-stats { grid-template-columns: 1fr 1fr; }
+        .ed-case-stat, .ed-case-stat + .ed-case-stat { padding: 20px 12px 20px 0; border-left: 0; }
       }
       .ed-case-meta-label {
         display: block; font-family: var(--font-mono);
@@ -261,6 +296,8 @@ function CaseStyles() {
         margin: 36px 0 8px;
       }
       .ed-case-gallery-item { margin: 0; }
+      .ed-case-gallery-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      .ed-case-gallery-item:last-child:nth-child(odd) img { aspect-ratio: 16 / 7; }
       .ed-case-gallery-item img {
         width: 100%; aspect-ratio: 479 / 300; object-fit: cover; display: block;
         background: #111;
@@ -296,7 +333,7 @@ function CaseStyles() {
       @media (max-width: 520px) {
         .ed-case-meta { grid-template-columns: 1fr; gap: 18px; }
       }
-    `}</style>
+    ` }} />
   )
 }
 

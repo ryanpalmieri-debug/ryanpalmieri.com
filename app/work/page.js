@@ -56,7 +56,7 @@ export default async function WorkPage() {
         </ul>
       </section>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-work-grid {
           list-style: none; margin: 0; padding: 0;
           display: grid;
@@ -69,7 +69,7 @@ export default async function WorkPage() {
         @media (max-width: 699px) {
           .ed-work-grid { grid-template-columns: 1fr; }
         }
-      `}</style>
+      ` }} />
     </main>
   )
 }

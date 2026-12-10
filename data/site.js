@@ -8,7 +8,7 @@ export const site = {
   name: 'Ryan Palmieri',
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
-    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Fractional CMO at Quirq.",
+    "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   email: 'ryanpalmieri@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ryan-palmieri-715190213/',
   availability:
@@ -23,11 +23,18 @@ export const home = {
   disciplines: [
     'Marketing Leadership',
     'Brand Strategy',
+    'Go-to-Market',
     'Creative Direction',
-    'Content Production',
   ],
   location: 'Los Angeles',
-  currentRole: 'Fractional CMO at Quirq',
+  currentRole: 'Principal, independent brand & marketing practice',
+  status: 'Independent practice · Open to leadership roles and fractional CMO work',
+  results: [
+    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
+    { metric: '$150K+', label: 'Prizes awarded at Protocol Labs’ PL_Genesis hackathon' },
+    { metric: '800K+', label: 'YouTube views for Money Talks: New Era’s August release' },
+  ],
 }
 
 /**
@@ -41,15 +48,19 @@ export const featuredProjects = [
     caption: 'Fractional CMO',
     destinationMode: 'internal',
     slug: 'quirq',
-    art: { kind: 'quirq' },
+    art: {
+      kind: 'image',
+      src: '/work/quirq-prism.jpg',
+      alt: 'The quirq wordmark in white beside an iridescent glass ribbon refracting rainbow light on black',
+    },
   },
   {
     key: 'gaia',
     title: 'Gaia',
-    caption: 'Head of Marketing & Brand',
+    caption: 'Global Head of Marketing',
     destinationMode: 'internal',
     slug: 'gaia-brand-success-2025',
-    art: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+    art: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
   },
   {
     key: 'machinespeed',
@@ -77,10 +88,10 @@ export const featuredProjects = [
   {
     key: 'tesoro',
     title: 'Tesoro',
-    caption: 'Marketing & Brand Consultant, GTM',
+    caption: 'Brand Advisor',
     destinationMode: 'internal',
     slug: 'tesoro',
-    art: { kind: 'field', src: '/work/tesoro-coin.webp', alt: 'Gold Tesoro coin with a parrot wearing an eye patch', bg: '#F2DE8A', logoWidth: 'auto', logoHeight: '88%' },
+    art: { kind: 'image', src: '/work/tesoro-armada-tile.jpg', alt: 'The Tesoro wordmark in gold over a black flag and a gathering armada on a stormy sea' },
   },
   {
     key: 'money-talks',
@@ -103,7 +114,7 @@ export const featuredProjects = [
     title: 'APCIA',
     caption: 'Supervising Producer',
     destinationMode: 'static',
-    art: { kind: 'title', brand: 'APCIA', titleText: 'Protect You', bg: '#16263C' },
+    art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
     key: 'generosity-water',
@@ -126,16 +137,6 @@ export const featuredProjects = [
       position: 'center 42%',
     },
   },
-  {
-    key: 'prediction-machines',
-    title: 'Prediction Machines',
-    caption: 'Onchain prediction slates',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/prediction-machines',
-    externalLabel: 'Prediction Machines — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
-    art: { kind: 'title', brand: 'EVM Systems', titleText: 'Prediction Machines', bg: '#0e0e0e' },
-  },
 ]
 
 export const brandCredits = [
@@ -152,7 +153,7 @@ export const highlights = [
     date: 'December 2026',
     headline: 'Tesoro brings Streamex gold to Robinhood Chain',
     blurb:
-      'I lead launch marketing for Tesoro, which announced $TORO V2 — bringing Streamex gold to Robinhood Chain. The announcement ran on FT.com.',
+      'I advise Tesoro on brand and launch communications. It announced $TORO V2 — bringing Streamex gold to Robinhood Chain — on FT.com.',
     url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
     linkLabel: 'Read the FT announcement',
   },
@@ -160,7 +161,7 @@ export const highlights = [
     date: 'September 2026',
     headline: 'Quirq partners with Nirvana Labs',
     blurb:
-      'I lead marketing at Quirq as it works with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
+      'I led marketing at Quirq as it worked with Nirvana Labs on high-performance sandboxes for agent workloads — Quirq ran the benchmark featured in Nirvana’s recap.',
     url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
     linkLabel: 'Read Nirvana Labs’ recap',
   },
@@ -177,8 +178,8 @@ export const highlights = [
     headline: 'Quirq gets early access to OpenAI’s Agents API',
     blurb:
       'I led marketing at Quirq while our team worked with OpenAI to research how AI agents handle real workloads.',
-    url: 'https://www.linkedin.com/posts/quirqai_an-open-source-project-with-an-agent-maintaining-activity-7505267900761665538-GvZ4',
-    linkLabel: 'Watch Quirq’s demo',
+    url: 'https://x.com/quirq_ai/status/2098132401075663011',
+    linkLabel: 'Read the announcement',
   },
   {
     date: 'August 2026',
@@ -206,7 +207,7 @@ export const about = {
     {
       label: 'Brand & marketing',
       body:
-        'I help companies define their story and bring it to market. My experience includes leading Gaia’s brand and marketing function and serving as fractional CMO at Quirq.',
+        'I help companies define their story and bring it to market. My experience includes leading global marketing at Gaia and a term as Quirq’s fractional CMO.',
     },
     {
       label: 'Creative leadership',
@@ -221,7 +222,7 @@ export const about = {
   ],
   roles: [
     { org: 'Quirq', role: 'Fractional CMO' },
-    { org: 'Gaia', role: 'Head of Marketing & Brand' },
+    { org: 'Gaia', role: 'Global Head of Marketing' },
     { org: 'DevSpot', role: 'Marketing Consultant' },
     { org: 'Money Talks', role: 'Supervising Producer' },
   ],
@@ -240,7 +241,11 @@ export const caseStudies = {
     intro: 'Brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
-    hero: { kind: 'quirq' },
+    hero: {
+      kind: 'image',
+      src: '/work/quirq-topology.jpg',
+      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
+    },
     myRole:
       'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
@@ -248,6 +253,11 @@ export const caseStudies = {
         heading: 'Building the brand',
         body:
           'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+      },
+      {
+        heading: 'The image system',
+        body:
+          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images — people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
       },
       {
         heading: 'Working with OpenAI',
@@ -286,6 +296,12 @@ export const caseStudies = {
         linkLabel: 'Read the recap',
       },
     ],
+    gallery: [
+      { src: '/work/quirq-spaceman.jpg', alt: 'An astronaut reclines in an office chair at a retro terminal, smoke drifting from the helmet', caption: 'Campaign art — the editorial register' },
+      { src: '/work/quirq-desks.jpg', alt: 'A figure works at a CRT terminal in a dark room as a rainbow beam falls beside them', caption: 'Campaign art — the editorial register' },
+      { src: '/work/quirq-cubes.jpg', alt: 'Isometric open-air office cubes filled with plants, desks, and workers', caption: 'Campaign art' },
+      { src: '/work/quirq-library.jpg', alt: 'A reader sits among stacked books in a dark library as prismatic light scatters across the floor', caption: 'Campaign art' },
+    ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'gaia-brand-success-2025',
     nextTitle: 'Gaia',
@@ -294,23 +310,36 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Tesoro',
-    intro: 'Launch marketing for a new memecoin platform on Robinhood Chain.',
-    role: 'Marketing & Brand Consultant, GTM',
+    intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
+    role: 'Brand Advisor',
     scope: 'Marketing & Creative',
     hero: {
-      kind: 'field',
-      src: '/work/tesoro-coin.webp',
-      alt: 'Gold Tesoro coin with a parrot wearing an eye patch',
-      bg: '#F2DE8A',
+      kind: 'image',
+      src: '/work/tesoro-blackflag-armada.jpg',
+      alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
-      'As marketing and brand consultant, I led go-to-market — coordinating creative, distribution, and community for Tesoro’s launch on Robinhood Chain.',
+      'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     sections: [
       {
         heading: 'Bringing the launch together',
         body:
           'The work spanned creative assets, copy, distribution schedules, and coordination with vendors and community teams.',
       },
+      {
+        heading: 'The Black Flag brand',
+        body:
+          'Tesoro pairs the polish of a modern financial product with a world of its own — the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
+      },
+      {
+        heading: 'The treasury story',
+        body:
+          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex — announced on FT.com — points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
+      },
+    ],
+    gallery: [
+      { src: '/work/tesoro-streamex.webp', alt: 'Streamex x Tesoro partnership announcement over a close-up of an iron-banded treasure chest', caption: 'Streamex partnership announcement' },
+      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'The Black Flag — brand world' },
     ],
     coverage: [
       {
@@ -402,24 +431,49 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Gaia',
-    intro: 'Building a brand and a marketing function around the people running an AI network.',
-    role: 'Head of Marketing & Brand',
-    scope: 'Brand & Marketing',
-    hero: { kind: 'image', src: '/work/gaia-installation.png', alt: 'Gaia installation with illuminated logo wall at a conference booth' },
+    intro: 'Building Gaia’s brand and global marketing team as its network grew from 50,000 to more than 700,000 nodes in one year.',
+    role: 'Global Head of Marketing',
+    scope: 'Brand, Marketing & Community',
+    period: 'Aug 2024 – Jan 2026',
+    hero: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
     myRole:
-      'I led brand and global marketing at Gaia, shaping its positioning and building the marketing function around node operators.',
+      'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
+    stats: [
+      { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
+      { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
+      { metric: '111+', label: 'Ecosystem partners in Gaia’s integration campaign program' },
+    ],
     sections: [
       {
-        heading: 'Marketing around the community',
+        heading: 'The challenge',
         body:
-          'The work connected brand, communications, community, partnerships, and launches around the people operating the network.',
+          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once — the operators powering the network and the developers building on it — while giving a technical product a brand people wanted to be part of.',
+      },
+      {
+        heading: 'Building the team',
+        body:
+          'I built the marketing function around brand, content, PR, paid media, and partnerships, with regional community managers serving Gaia’s 160,000 Discord and 166,000 Telegram members. Results and recommendations went back to leadership so spend followed what was working.',
+      },
+      {
+        heading: 'The token launch',
+        body:
+          'I led marketing for Gaia’s token generation event, coordinating regional launch schedules, press outreach, ecosystem partners, and key opinion leaders so the launch landed across time zones and communities at once.',
+      },
+      {
+        heading: 'Partners and builders',
+        body:
+          'I planned campaigns with integration partners across an ecosystem of more than 111 partners, and led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
+      },
+      {
+        heading: 'In the room',
+        body:
+          'The brand carried into live events — a booth at TOKEN2049 and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
-      { src: '/work/gaia-token2049.png', alt: 'Gaia brand activation at TOKEN2049', caption: 'TOKEN2049 activation' },
+      { src: '/work/gaia-token2049.png', alt: 'Gaia booth at TOKEN2049 with an illuminated logo wall, hanging plants, and a Living Knowledge Systems display', caption: 'TOKEN2049 booth' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
-    result: { metric: '80K → 700K+', label: 'Active nodes during my tenure' },
     nextSlug: 'tesoro',
     nextTitle: 'Tesoro',
   },

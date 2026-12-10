@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import ProjectTile from './ProjectTile'
+import HeroName from './HeroName'
 
 function ArrowRight({ size = 12 }) {
   return (
@@ -21,17 +22,7 @@ export function HeroSplit({ home, highlights }) {
   return (
     <section className="ed-hero">
       <div className="ed-container">
-        <div className="ed-heroname" aria-hidden="true">
-          <p className="ed-heroname-line">Ryan</p>
-          <div className="ed-heroname-strip">
-            <img src="/work/quirq-hero-art.png" alt="" style={{ aspectRatio: '4 / 5' }} />
-            <img src="/work/gaia-token2049.png" alt="" style={{ aspectRatio: '16 / 11' }} />
-            <img src="/work/money-talks.jpg" alt="" style={{ aspectRatio: '16 / 10' }} />
-            <img src="/work/dc-visionnaires-cms.png" alt="" style={{ aspectRatio: '4 / 3' }} className="ed-heroname-opt" />
-            <img src="/work/gaia-installation.png" alt="" style={{ aspectRatio: '16 / 11' }} className="ed-heroname-opt" />
-          </div>
-          <p className="ed-heroname-line ed-heroname-line2">Palmieri</p>
-        </div>
+        <HeroName />
       </div>
       <div className="ed-container ed-hero-grid">
         <div className="ed-hero-left">
@@ -72,16 +63,17 @@ export function HeroSplit({ home, highlights }) {
       <div className="ed-container">
         <a href="mailto:ryanpalmieri@gmail.com" className="ed-talk-rule" aria-label="Let’s talk — email Ryan">
           <span className="ed-talk-label">Let’s talk</span>
+          {home.status && <span className="ed-talk-note">{home.status}</span>}
           <span className="ed-talk-line" aria-hidden="true" />
           <span className="ed-talk-arrow" aria-hidden="true">→</span>
         </a>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-hero { padding: 40px 0 56px; }
         .ed-heroname { margin: 0 0 52px; user-select: none; }
         .ed-heroname-line {
           margin: 0;
-          font-size: clamp(72px, 14.5vw, 210px);
+          font-size: clamp(72px, 14.5vw, 232px);
           font-weight: 700;
           letter-spacing: -0.05em;
           line-height: 0.88;
@@ -91,22 +83,6 @@ export function HeroSplit({ home, highlights }) {
           z-index: 1;
         }
         .ed-heroname-line2 { text-align: right; }
-        .ed-heroname-strip {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          position: relative;
-          z-index: 2;
-          margin: clamp(-34px, -2.6vw, -16px) 0;
-          padding-left: 14%;
-        }
-        .ed-heroname-strip img {
-          height: clamp(76px, 10.5vw, 158px);
-          width: auto;
-          object-fit: cover;
-          display: block;
-          background: #111;
-        }
         .ed-talk-rule {
           display: flex; align-items: center; gap: 20px;
           margin-top: 52px;
@@ -120,6 +96,9 @@ export function HeroSplit({ home, highlights }) {
           font-size: 12px; font-weight: 500;
           letter-spacing: 0.1em; text-transform: uppercase;
           white-space: nowrap;
+        }
+        .ed-talk-note {
+          font-size: 14px; color: var(--ink-muted); white-space: nowrap;
         }
         .ed-talk-line {
           flex: 1 1 auto; height: 1px; background: var(--rule-strong);
@@ -163,8 +142,10 @@ export function HeroSplit({ home, highlights }) {
           font-size: 15px; font-weight: 600;
         }
         .ed-hero-highlights-heading {
-          margin: 0 0 6px;
-          color: var(--ink-faint);
+          margin: 0 0 12px;
+          font-size: 15px;
+          font-weight: 600;
+          color: var(--ink-strong);
         }
         .ed-hero-highlights { list-style: none; margin: 0; padding: 0; }
         .ed-hero-highlight {
@@ -198,19 +179,63 @@ export function HeroSplit({ home, highlights }) {
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
           .ed-heroname { margin-bottom: 36px; }
           .ed-heroname-line { font-size: clamp(48px, 15.5vw, 72px); }
-          .ed-heroname-strip {
-            margin: clamp(-14px, -2vw, -8px) 0;
-            padding-left: 6%;
-            gap: 6px;
-          }
-          .ed-heroname-strip img { height: clamp(52px, 13vw, 76px); }
-          .ed-heroname-strip img.ed-heroname-opt { display: none; }
           .ed-talk-rule { margin-top: 36px; }
+          .ed-talk-note { display: none; }
         }
         @media (max-width: 420px) {
           .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
         }
-      `}</style>
+      ` }} />
+    </section>
+  )
+}
+
+export function ResultsBand({ results }) {
+  if (!results || results.length === 0) return null
+  return (
+    <section className="ed-results" aria-labelledby="results-heading">
+      <div className="ed-container">
+        <h2 id="results-heading" className="ed-results-heading">Selected results</h2>
+        <ul className="ed-results-grid" role="list">
+          {results.map((r) => (
+            <li key={r.label} className="ed-results-item">
+              <span className="ed-results-metric">{r.metric}</span>
+              <span className="ed-results-label">{r.label}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <style dangerouslySetInnerHTML={{ __html: `
+        .ed-results { padding: 8px 0 56px; }
+        .ed-results-heading {
+          margin: 0 0 14px;
+          font-size: 15px; font-weight: 600; color: var(--ink-strong);
+        }
+        .ed-results-grid {
+          list-style: none; margin: 0; padding: 0;
+          display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+          border-top: 1px solid var(--ink-strong);
+          border-bottom: 1px solid var(--rule);
+        }
+        .ed-results-item {
+          display: flex; flex-direction: column; gap: 12px;
+          padding: 28px 24px 30px 0;
+        }
+        .ed-results-item + .ed-results-item { padding-left: 24px; border-left: 1px solid var(--rule); }
+        .ed-results-metric {
+          font-size: clamp(40px, 4.6vw, 68px); font-weight: 600;
+          letter-spacing: -0.04em; line-height: 0.95; color: var(--ink-strong);
+        }
+        .ed-results-label {
+          font-size: 14.5px; line-height: 1.45; color: var(--ink-muted); max-width: 250px;
+        }
+        @media (max-width: 900px) {
+          .ed-results { padding-bottom: 40px; }
+          .ed-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .ed-results-item, .ed-results-item + .ed-results-item { padding: 22px 14px 24px 0; border-left: 0; }
+          .ed-results-item:nth-child(n+3) { border-top: 1px solid var(--rule); }
+        }
+      ` }} />
     </section>
   )
 }
@@ -235,7 +260,7 @@ export function LogoMarquee() {
           ))}
         </div>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-marquee-section { padding: 10px 0 40px; }
         .ed-marquee-mask {
           width: 100%;
@@ -256,7 +281,7 @@ export function LogoMarquee() {
           height: 34px; width: auto; object-fit: contain; display: block;
           filter: grayscale(100%); opacity: 0.7;
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -279,7 +304,7 @@ export function Gallery({ projects }) {
           All work <ArrowRight />
         </Link>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-gallery {
           list-style: none; margin: 0; padding: 0;
           display: grid;
@@ -303,13 +328,17 @@ export function Gallery({ projects }) {
           letter-spacing: -1.4px;
           color: var(--ink-strong);
         }
+        @media (min-width: 1100px) {
+          .ed-gallery > li:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+          .ed-gallery > li:last-child:nth-child(3n+1) .ed-tile-art { aspect-ratio: 4 / 1; }
+        }
         @media (max-width: 1099px) {
           .ed-gallery { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 699px) {
           .ed-gallery { grid-template-columns: 1fr; }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -328,7 +357,7 @@ export function BrandCredits({ logos }) {
         </ul>
         <hr className="ed-rule" />
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-credits { padding: 56px 0 0; background: var(--paper); }
         .ed-credits-heading {
           margin: 0 0 34px;
@@ -357,7 +386,7 @@ export function BrandCredits({ logos }) {
         @media (max-width: 480px) {
           .ed-credits-grid { grid-template-columns: repeat(2, 1fr); }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }
@@ -392,7 +421,7 @@ export function RecentHighlights({ highlights }) {
           ))}
         </ul>
       </div>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .ed-highlights { padding: 56px 0 24px; }
         .ed-highlights-heading {
           margin: 0 0 8px;
@@ -430,7 +459,7 @@ export function RecentHighlights({ highlights }) {
           .ed-highlight-date { order: -1; }
           .ed-highlight-source { margin-top: 6px; }
         }
-      `}</style>
+      ` }} />
     </section>
   )
 }

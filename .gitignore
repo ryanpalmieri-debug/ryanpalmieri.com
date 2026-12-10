@@ -16,3 +16,5 @@ data/cms-data.json
 
 # OS
 .DS_Store
+.*.log
+*.log
