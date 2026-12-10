@@ -35,7 +35,7 @@ export const home = {
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
     { metric: '$150K+', label: 'Prizes awarded at Protocol Labs’ PL_Genesis hackathon' },
-    { metric: '800K+', label: 'YouTube views for Money Talks: New Era’s August release' },
+    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
   ],
 }
 
@@ -47,7 +47,7 @@ export const featuredProjects = [
   {
     key: 'quirq',
     title: 'Quirq',
-    caption: 'Rebrand',
+    caption: 'Fractional CMO',
     destinationMode: 'internal',
     slug: 'quirq',
     art: {
@@ -67,7 +67,7 @@ export const featuredProjects = [
   {
     key: 'devspot',
     title: 'DevSpot / PL_Genesis Hackathon',
-    caption: 'Marketing Consultant',
+    caption: 'Brand & Growth Advisor',
     destinationMode: 'internal',
     slug: 'devspot',
     art: {
@@ -88,7 +88,7 @@ export const featuredProjects = [
   {
     key: 'money-talks',
     title: 'Money Talks',
-    caption: 'Supervising Producer',
+    caption: 'Producer',
     destinationMode: 'internal',
     slug: 'money-talks',
     art: { kind: 'image', src: '/work/money-talks.jpg', alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop' },
@@ -96,7 +96,7 @@ export const featuredProjects = [
   {
     key: 'dc-comics',
     title: 'DC Comics',
-    caption: 'Producer & Director',
+    caption: 'Creator & Showrunner',
     destinationMode: 'internal',
     slug: 'dc-visionnaires',
     art: { kind: 'image', src: '/work/dc-visionnaires-cms.png', alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode' },
@@ -104,14 +104,14 @@ export const featuredProjects = [
   {
     key: 'apcia',
     title: 'APCIA',
-    caption: 'Supervising Producer',
+    caption: 'Producer & Creative Director',
     destinationMode: 'static',
     art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
     key: 'generosity-water',
     title: 'Generosity Water',
-    caption: 'Campaign Director',
+    caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'generosity-water',
     art: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
@@ -119,7 +119,7 @@ export const featuredProjects = [
   {
     key: 'gaia-samsung',
     title: 'Gaia x Samsung',
-    caption: 'Marketing & Brand Strategist',
+    caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'gaia-samsung',
     art: {
@@ -152,7 +152,7 @@ export const featuredProjects = [
   {
     key: 'round-up',
     title: 'Round Up',
-    caption: 'Case study coming soon',
+    caption: 'Producer',
     destinationMode: 'internal',
     slug: 'round-up',
     art: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
@@ -205,7 +205,7 @@ export const highlights = [
     date: 'August 2026',
     headline: 'Money Talks: New Era returns on YouTube',
     blurb:
-      'I was the supervising producer on the Las Vegas reality series. Its August release has passed 800,000 views on YouTube.',
+      'I produced the Las Vegas reality series. Its first two episodes have passed 3 million combined views on YouTube.',
     url: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
     linkLabel: 'Watch on YouTube',
   },
@@ -243,8 +243,8 @@ export const about = {
   roles: [
     { org: 'Quirq', role: 'Fractional CMO' },
     { org: 'Gaia', role: 'Global Head of Marketing' },
-    { org: 'DevSpot', role: 'Marketing Consultant' },
-    { org: 'Money Talks', role: 'Supervising Producer' },
+    { org: 'DevSpot / Protocol Labs', role: 'Brand & Growth Advisor' },
+    { org: 'Money Talks', role: 'Producer' },
   ],
   resumeUrl: '/ryan-palmieri-resume.pdf',
 }
@@ -271,21 +271,22 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Quirq',
-    intro: 'Brand and marketing for AI agents that do real work.',
+    intro: 'Taking XO Builders to market as Quirq — brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
+    period: 'May – Oct 2026',
     hero: {
       kind: 'image',
       src: '/work/quirq-topology.jpg',
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
-      'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
       {
-        heading: 'Building the brand',
+        heading: 'From XO Builders to Quirq',
         body:
-          'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+          'The company began as XO Builders. I led its rebrand to Quirq — the positioning, messaging, and visual identity behind the new name — and wrote the launch playbook for partners introducing its AI agent infrastructure.',
       },
       {
         heading: 'The image system',
@@ -396,15 +397,15 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'DevSpot / PL_Genesis',
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
-    role: 'Marketing Consultant',
-    scope: 'Marketing',
+    role: 'Brand & Growth Advisor',
+    scope: 'Brand & Growth Marketing',
     hero: {
       kind: 'image',
       src: '/work/devspot-plgenesis.webp',
       alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
     },
     myRole:
-      'As marketing consultant to DevSpot, I oversaw marketing for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ global hackathon.',
+      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ flagship global hackathon — and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
     sections: [
       {
         heading: 'The hackathon',
@@ -440,7 +441,7 @@ export const caseStudies = {
     category: 'Production',
     title: 'Money Talks: New Era',
     intro: 'A returning reality series, released on YouTube.',
-    role: 'Supervising Producer',
+    role: 'Producer',
     scope: 'Television',
     hero: {
       kind: 'video',
@@ -449,12 +450,12 @@ export const caseStudies = {
       alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
-    myRole: 'I served as supervising producer on Money Talks: New Era.',
+    myRole: 'I produced Money Talks: New Era.',
     sections: [
       {
         heading: 'The series',
         body:
-          'The Las Vegas reality series returned in August 2026. Its release has passed 800,000 views on YouTube.',
+          'The Las Vegas reality series returned in 2026. Its first two episodes have passed 3 million combined views on YouTube.',
       },
     ],
     nextSlug: 'dc-visionnaires',
@@ -515,7 +516,7 @@ export const caseStudies = {
     category: 'Production',
     title: 'DC’s Visionnaires',
     intro: 'A branded content series about creators shaping the DC universe.',
-    role: 'Producer & Director',
+    role: 'Creator & Showrunner',
     scope: 'Branded content',
     hero: {
       kind: 'video',
@@ -524,7 +525,7 @@ export const caseStudies = {
       alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode',
       watchLabel: 'Watch the film',
     },
-    myRole: 'I produced and directed DC’s Visionnaires.',
+    myRole: 'I created DC’s Visionnaires and served as its showrunner.',
     sections: [
       {
         heading: 'The series',
@@ -561,8 +562,7 @@ export const caseStudies = {
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
 export const workColumns = [
-  { key: 'brand', heading: 'Brand', items: ['tesoro', 'quirq', 'nike-swim', 'gaia-samsung'] },
-  { key: 'marketing', heading: 'Marketing', items: ['gaia', 'quirq-openai', 'devspot', 'generosity-water'] },
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
   { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'round-up'] },
 ]
 
