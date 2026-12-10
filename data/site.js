@@ -547,11 +547,12 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'Generosity Water',
     intro: 'Brand and campaign positioning for Gaia’s partnership with Generosity Water.',
-    role: 'Campaign Director',
+    role: 'Global Head of Marketing, Gaia',
     scope: 'Brand & Campaigns',
+    period: '2025',
     hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
     myRole:
-      'I directed the campaign for Gaia and Generosity Water, shaping the story around water infrastructure and data.',
+      'As Gaia’s Global Head of Marketing, I directed the campaign for its 2025 partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
     sections: [
       {
         heading: 'From Water to Data',
