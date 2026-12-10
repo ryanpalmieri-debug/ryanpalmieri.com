@@ -499,9 +499,14 @@ export const caseStudies = {
           'I planned campaigns with integration partners across an ecosystem of more than 111 partners, and led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
       },
       {
+        heading: 'Beyond the screen',
+        body:
+          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure — the story we told as “AI for the world, not just the web.”',
+      },
+      {
         heading: 'In the room',
         body:
-          'The brand carried into live events — a booth at TOKEN2049 and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
+          'The brand carried into live events — a booth at TOKEN2049, Gaia’s keynote at Korea Blockchain Week, and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
