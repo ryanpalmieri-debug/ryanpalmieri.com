@@ -1,9 +1,4 @@
-import { about, site } from '../../data/site'
-
-export const metadata = {
-  title: 'About — Ryan Palmieri',
-  description: about.intro,
-}
+import { about, site } from '../data/site'
 
 function ExternalArrow({ size = 11 }) {
   return (
@@ -13,19 +8,27 @@ function ExternalArrow({ size = 11 }) {
   )
 }
 
-export default function AboutPage() {
+export default function AboutSection() {
   return (
-    <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
-      <section className="ed-container ed-about">
-        <p className="ed-about-kicker">About</p>
-        <h1 className="ed-about-heading">{about.heading}</h1>
-        <p className="ed-about-intro">{about.intro}</p>
+    <section id="about" className="ed-about" aria-labelledby="about-heading">
+      <div className="ed-container">
+        <hr className="ed-rule" />
+        <div className="ed-about-top">
+          <figure className="ed-about-photo">
+            <img src="/headshot.png" alt="Ryan Palmieri" loading="lazy" />
+          </figure>
+          <div>
+            <p className="ed-about-kicker">About</p>
+            <h2 id="about-heading" className="ed-about-heading">{about.heading}</h2>
+            <p className="ed-about-intro">{about.intro}</p>
+          </div>
+        </div>
 
         <hr className="ed-rule" />
 
         {about.sections.map((s) => (
           <div className="ed-about-row" key={s.label}>
-            <h2 className="ed-about-label">{s.label}</h2>
+            <h3 className="ed-about-label">{s.label}</h3>
             <p className="ed-about-text">{s.body}</p>
           </div>
         ))}
@@ -33,7 +36,7 @@ export default function AboutPage() {
         <hr className="ed-rule" />
 
         <div className="ed-about-row">
-          <h2 className="ed-about-label">Selected roles</h2>
+          <h3 className="ed-about-label">Selected roles</h3>
           <ul className="ed-about-roles" role="list">
             {about.roles.map((r) => (
               <li key={r.org} className="ed-about-role">
@@ -52,23 +55,34 @@ export default function AboutPage() {
             LinkedIn <ExternalArrow />
           </a>
         </div>
-      </section>
+      </div>
 
       <style dangerouslySetInnerHTML={{ __html: `
-        .ed-about { padding-top: 56px; padding-bottom: 32px; }
+        .ed-about { padding: 72px 0 16px; scroll-margin-top: 72px; }
+        .ed-about-top {
+          display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+          gap: 56px; align-items: end; padding: 48px 0 52px;
+        }
+        .ed-about-photo { margin: 0; overflow: hidden; background: #e9e9e9; }
+        .ed-about-photo img {
+          width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; display: block;
+          filter: grayscale(100%) contrast(1.05);
+          transition: filter 600ms ease, transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .ed-about-photo:hover img { filter: grayscale(0%); transform: scale(1.02); }
         .ed-about-kicker {
-          margin: 0 0 32px;
+          margin: 0 0 24px;
           font-family: var(--font-mono); font-size: 11px; font-weight: 500;
           letter-spacing: 0.08em; text-transform: uppercase;
           color: var(--ink-strong);
         }
         .ed-about-heading {
-          margin: 0 0 28px; max-width: 900px;
+          margin: 0 0 24px; max-width: 900px;
           font-size: clamp(36px, 4.6vw, 68px); font-weight: 600;
-          letter-spacing: -2px; line-height: 1.08; color: var(--ink-strong);
+          letter-spacing: -2px; line-height: 1.04; color: var(--ink-strong);
         }
         .ed-about-intro {
-          margin: 0 0 52px; max-width: 820px;
+          margin: 0; max-width: 760px;
           font-size: clamp(19px, 1.9vw, 24px); line-height: 1.5;
           color: var(--ink); letter-spacing: -0.3px;
         }
@@ -104,9 +118,14 @@ export default function AboutPage() {
         .ed-about-resume:hover, .ed-about-resume:focus-visible { background: var(--ink-soft); }
         .ed-about-linkedin { display: inline-flex; align-items: center; gap: 5px; font-size: 16px; font-weight: 500; }
         @media (max-width: 820px) {
+          .ed-about { padding-top: 48px; }
+          .ed-about-top { grid-template-columns: 1fr; gap: 28px; padding: 32px 0 36px; }
+          .ed-about-photo { max-width: 320px; }
           .ed-about-row { grid-template-columns: 1fr; gap: 12px; padding: 26px 0; }
         }
+        @media (hover: none) { .ed-about-photo img { filter: none; } }
+        @media (prefers-reduced-motion: reduce) { .ed-about-photo img { transition: none; } }
       ` }} />
-    </main>
+    </section>
   )
 }

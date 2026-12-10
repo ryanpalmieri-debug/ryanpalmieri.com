@@ -86,7 +86,7 @@ We realized that for AI to matter in the physical world, it must be trusted. We 
     category: 'Film & Production',
     client: 'Nike',
     year: '2023',
-    role: 'Director',
+    role: 'Producer',
     summary: 'High-performance athletic imagery and campaign work for Nike\'s swim division.',
     featured: false,
     thumbnail: '/work/nike-swim.png',

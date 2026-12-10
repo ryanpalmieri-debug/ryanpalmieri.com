@@ -47,7 +47,7 @@ export default async function WorkPage() {
       <section aria-labelledby="work-grid-heading">
         <h2 id="work-grid-heading" className="visually-hidden">All projects</h2>
         <ul className="ed-gallery ed-work-grid" role="list">
-          {featuredProjects.map((p) => (
+          {featuredProjects.filter((p, i, arr) => !p.slug || arr.findIndex((q) => q.slug === p.slug) === i).map((p) => (
             <li key={p.key}><ProjectTile project={p} /></li>
           ))}
           {archiveTiles.map((p) => (

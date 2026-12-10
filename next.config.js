@@ -6,6 +6,10 @@ const nextConfig = {
       'cdn.sanity.io',
     ],
   },
+  async redirects() {
+    // About now lives on the homepage.
+    return [{ source: '/about', destination: '/#about', permanent: true }]
+  },
 }
 
 module.exports = nextConfig

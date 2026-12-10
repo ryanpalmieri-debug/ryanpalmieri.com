@@ -35,7 +35,7 @@ export function HeroSplit({ home, highlights }) {
               </li>
             ))}
           </ul>
-          <Link href="/about" className="ed-link ed-hero-about">
+          <Link href="/#about" className="ed-link ed-hero-about">
             About &amp; résumé <ArrowRight />
           </Link>
         </div>
@@ -60,14 +60,6 @@ export function HeroSplit({ home, highlights }) {
           </ul>
         </div>
       </div>
-      <div className="ed-container">
-        <a href="mailto:ryanpalmieri@gmail.com" className="ed-talk-rule" aria-label="Let’s talk — email Ryan">
-          <span className="ed-talk-label">Let’s talk</span>
-          {home.status && <span className="ed-talk-note">{home.status}</span>}
-          <span className="ed-talk-line" aria-hidden="true" />
-          <span className="ed-talk-arrow" aria-hidden="true">→</span>
-        </a>
-      </div>
       <style dangerouslySetInnerHTML={{ __html: `
         .ed-hero { padding: 40px 0 56px; }
         .ed-heroname { margin: 0 0 52px; user-select: none; }
@@ -83,36 +75,6 @@ export function HeroSplit({ home, highlights }) {
           z-index: 1;
         }
         .ed-heroname-line2 { text-align: right; }
-        .ed-talk-rule {
-          display: flex; align-items: center; gap: 20px;
-          margin-top: 52px;
-          padding: 14px 0;
-          border-top: 1px solid var(--rule);
-          text-decoration: none;
-          color: var(--ink-strong);
-        }
-        .ed-talk-label {
-          font-family: var(--font-mono);
-          font-size: 12px; font-weight: 500;
-          letter-spacing: 0.1em; text-transform: uppercase;
-          white-space: nowrap;
-        }
-        .ed-talk-note {
-          font-size: 14px; color: var(--ink-muted); white-space: nowrap;
-        }
-        .ed-talk-line {
-          flex: 1 1 auto; height: 1px; background: var(--rule-strong);
-          transform-origin: left center;
-          transition: background 300ms ease;
-        }
-        .ed-talk-arrow {
-          font-size: 20px; line-height: 1;
-          transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .ed-talk-rule:hover .ed-talk-line,
-        .ed-talk-rule:focus-visible .ed-talk-line { background: var(--ink-strong); }
-        .ed-talk-rule:hover .ed-talk-arrow,
-        .ed-talk-rule:focus-visible .ed-talk-arrow { transform: translateX(8px); }
         .ed-hero-grid {
           display: grid;
           grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -143,14 +105,14 @@ export function HeroSplit({ home, highlights }) {
         }
         .ed-hero-highlights-heading {
           margin: 0 0 12px;
-          font-size: 15px;
+          font-size: 17px;
           font-weight: 600;
           color: var(--ink-strong);
         }
         .ed-hero-highlights { list-style: none; margin: 0; padding: 0; }
         .ed-hero-highlight {
           display: grid;
-          grid-template-columns: 118px 1fr;
+          grid-template-columns: 136px 1fr;
           gap: 18px;
           align-items: baseline;
           padding: 13px 0;
@@ -159,14 +121,14 @@ export function HeroSplit({ home, highlights }) {
         .ed-hero-highlight:last-child { border-bottom: 0; }
         .ed-hero-highlight-date {
           font-family: var(--font-mono);
-          font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em;
+          font-size: 12px; font-weight: 500; letter-spacing: 0.06em;
           text-transform: uppercase;
           color: var(--ink-muted); white-space: nowrap;
           position: relative; top: -1px;
         }
         .ed-hero-highlight-link {
           display: inline-flex; align-items: center; gap: 6px;
-          font-size: 16.5px; font-weight: 500; letter-spacing: -0.2px;
+          font-size: 19px; font-weight: 500; letter-spacing: -0.3px;
           color: var(--ink-strong); text-decoration: none;
         }
         .ed-hero-highlight-link:hover, .ed-hero-highlight-link:focus-visible {
@@ -179,8 +141,6 @@ export function HeroSplit({ home, highlights }) {
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
           .ed-heroname { margin-bottom: 36px; }
           .ed-heroname-line { font-size: clamp(48px, 15.5vw, 72px); }
-          .ed-talk-rule { margin-top: 36px; }
-          .ed-talk-note { display: none; }
         }
         @media (max-width: 420px) {
           .ed-hero-highlight { grid-template-columns: 1fr; gap: 3px; padding: 11px 0; }
@@ -190,12 +150,12 @@ export function HeroSplit({ home, highlights }) {
   )
 }
 
-export function ResultsBand({ results }) {
+export function MetricsBand({ results }) {
   if (!results || results.length === 0) return null
   return (
     <section className="ed-results" aria-labelledby="results-heading">
       <div className="ed-container">
-        <h2 id="results-heading" className="ed-results-heading">Selected results</h2>
+        <h2 id="results-heading" className="ed-results-heading">Latest success metrics</h2>
         <ul className="ed-results-grid" role="list">
           {results.map((r) => (
             <li key={r.label} className="ed-results-item">
@@ -206,7 +166,7 @@ export function ResultsBand({ results }) {
         </ul>
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
-        .ed-results { padding: 8px 0 56px; }
+        .ed-results { padding: 8px 0 24px; }
         .ed-results-heading {
           margin: 0 0 14px;
           font-size: 15px; font-weight: 600; color: var(--ink-strong);
@@ -215,25 +175,27 @@ export function ResultsBand({ results }) {
           list-style: none; margin: 0; padding: 0;
           display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
           border-top: 1px solid var(--ink-strong);
-          border-bottom: 1px solid var(--rule);
         }
         .ed-results-item {
-          display: flex; flex-direction: column; gap: 12px;
-          padding: 28px 24px 30px 0;
+          display: flex; flex-direction: column; gap: 8px;
+          padding: 20px 20px 22px;
+          border-bottom: 1px solid var(--rule);
+          border-left: 1px solid var(--rule);
         }
-        .ed-results-item + .ed-results-item { padding-left: 24px; border-left: 1px solid var(--rule); }
+        .ed-results-item:nth-child(4n+1) { border-left: 0; padding-left: 0; }
         .ed-results-metric {
-          font-size: clamp(40px, 4.6vw, 68px); font-weight: 600;
-          letter-spacing: -0.04em; line-height: 0.95; color: var(--ink-strong);
+          font-size: clamp(28px, 2.7vw, 40px); font-weight: 600;
+          letter-spacing: -0.035em; line-height: 1; color: var(--ink-strong);
         }
         .ed-results-label {
-          font-size: 14.5px; line-height: 1.45; color: var(--ink-muted); max-width: 250px;
+          font-size: 13.5px; line-height: 1.4; color: var(--ink-muted); max-width: 240px;
         }
         @media (max-width: 900px) {
           .ed-results { padding-bottom: 40px; }
           .ed-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-          .ed-results-item, .ed-results-item + .ed-results-item { padding: 22px 14px 24px 0; border-left: 0; }
-          .ed-results-item:nth-child(n+3) { border-top: 1px solid var(--rule); }
+          .ed-results-item { padding: 18px 14px 20px; border-left: 1px solid var(--rule); }
+          .ed-results-item:nth-child(4n+1) { padding-left: 14px; border-left: 1px solid var(--rule); }
+          .ed-results-item:nth-child(odd) { border-left: 0; padding-left: 0; }
         }
       ` }} />
     </section>
@@ -286,57 +248,147 @@ export function LogoMarquee() {
   )
 }
 
-export function Gallery({ projects }) {
+export function LetsTalk({ status, email }) {
   return (
-    <section aria-labelledby="selected-work-heading">
+    <section className="ed-talk" aria-labelledby="talk-heading">
       <div className="ed-container">
-        <h2 id="selected-work-heading" className="ed-selected-heading">Selected work</h2>
-      </div>
-      <ul className="ed-gallery" role="list">
-        {projects.map((p) => (
-          <li key={p.key} data-reveal>
-            <ProjectTile project={p} />
-          </li>
-        ))}
-      </ul>
-      <div className="ed-container ed-allwork-row">
-        <Link href="/work" className="ed-link ed-allwork">
-          All work <ArrowRight />
-        </Link>
+        <a href={`mailto:${email}`} className="ed-talk-link" aria-label="Let’s talk — email Ryan">
+          <h2 id="talk-heading" className="ed-talk-big">Let’s talk</h2>
+          <span className="ed-talk-arrow" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none"><path d="M1 7H13M13 7L8 2M13 7L8 12" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </span>
+        </a>
+        <div className="ed-talk-meta">
+          {status && (
+            <p className="ed-talk-status"><span className="ed-talk-dot" aria-hidden="true" />{status}</p>
+          )}
+          <a href={`mailto:${email}`} className="ed-link ed-talk-email">{email}</a>
+        </div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
-        .ed-gallery {
-          list-style: none; margin: 0; padding: 0;
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
-          gap: 2px;
-          width: 100%;
-          background: var(--paper);
+        .ed-talk { padding: 40px 0 56px; }
+        .ed-talk-link {
+          display: flex; align-items: center; justify-content: space-between; gap: 24px;
+          padding: 18px 0 22px;
+          border-top: 1px solid var(--ink-strong);
+          border-bottom: 1px solid var(--rule);
+          color: var(--ink-strong); text-decoration: none;
+          position: relative;
         }
-        .ed-allwork-row {
-          display: flex; justify-content: flex-end;
-          padding-top: 28px; padding-bottom: 8px;
+        .ed-talk-link::after {
+          content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%;
+          background: var(--ink-strong); transform: scaleX(0); transform-origin: left center;
+          transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
         }
-        .ed-allwork {
-          display: inline-flex; align-items: center; gap: 7px;
-          font-size: 16px; font-weight: 600;
+        .ed-talk-link:hover::after, .ed-talk-link:focus-visible::after { transform: scaleX(1); }
+        .ed-talk-big {
+          margin: 0;
+          font-size: clamp(56px, 9.5vw, 156px); font-weight: 700;
+          letter-spacing: -0.055em; line-height: 0.92;
         }
+        .ed-talk-arrow {
+          flex: 0 0 auto; width: clamp(40px, 6vw, 96px); height: clamp(40px, 6vw, 96px);
+          transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .ed-talk-arrow svg { width: 100%; height: 100%; display: block; }
+        .ed-talk-link:hover .ed-talk-arrow, .ed-talk-link:focus-visible .ed-talk-arrow { transform: translateX(14px) rotate(-45deg); }
+        .ed-talk-meta {
+          display: flex; justify-content: space-between; align-items: baseline;
+          gap: 16px 32px; flex-wrap: wrap; padding-top: 16px;
+        }
+        .ed-talk-status {
+          margin: 0; display: inline-flex; align-items: center; gap: 10px;
+          font-size: 17px; color: var(--ink-strong);
+        }
+        .ed-talk-dot {
+          width: 9px; height: 9px; border-radius: 50%; background: var(--ink-strong);
+          animation: ed-talk-pulse 2.4s ease-in-out infinite;
+        }
+        @keyframes ed-talk-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+        .ed-talk-email { font-size: 17px; font-weight: 500; }
+        @media (prefers-reduced-motion: reduce) {
+          .ed-talk-dot { animation: none; }
+          .ed-talk-arrow, .ed-talk-link::after { transition: none; }
+        }
+      ` }} />
+    </section>
+  )
+}
+
+export function WorkColumns({ projects, columns }) {
+  const byKey = Object.fromEntries(projects.map((p) => [p.key, p]))
+  return (
+    <section className="ed-work" aria-labelledby="selected-work-heading">
+      <div className="ed-container">
+        <h2 id="selected-work-heading" className="ed-selected-heading">Selected work</h2>
+        <div className="ed-work-cols">
+          {columns.map((col, ci) => (
+            <section key={col.key} className="ed-work-col" aria-labelledby={`work-col-${col.key}`}>
+              <h3 id={`work-col-${col.key}`} className="ed-work-col-heading">
+                <span className="ed-work-col-num" aria-hidden="true">{String(ci + 1).padStart(2, '0')}</span>
+                {col.heading}
+              </h3>
+              <ul className="ed-work-col-list" role="list">
+                {col.items.map((k) => byKey[k] && (
+                  <li key={k} data-reveal>
+                    <ProjectTile project={byKey[k]} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+        <div className="ed-allwork-row">
+          <Link href="/work" className="ed-allwork-btn">
+            All work <ArrowRight size={16} />
+          </Link>
+        </div>
+      </div>
+      <style dangerouslySetInnerHTML={{ __html: `
+        .ed-work { padding: 24px 0 8px; }
         .ed-selected-heading {
-          margin: 8px 0 28px;
-          font-size: clamp(30px, 3.6vw, 50px);
-          font-weight: 600;
-          letter-spacing: -1.4px;
+          margin: 8px 0 40px; text-align: center;
+          font-size: clamp(36px, 4.4vw, 64px);
+          font-weight: 600; letter-spacing: -1.8px;
           color: var(--ink-strong);
         }
-        @media (min-width: 1100px) {
-          .ed-gallery > li:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
-          .ed-gallery > li:last-child:nth-child(3n+1) .ed-tile-art { aspect-ratio: 4 / 1; }
+        .ed-work-cols {
+          display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 0 28px; align-items: start;
         }
-        @media (max-width: 1099px) {
-          .ed-gallery { grid-template-columns: repeat(2, 1fr); }
+        .ed-work-col-heading {
+          display: flex; align-items: baseline; gap: 12px;
+          margin: 0 0 16px; padding: 0 0 12px;
+          border-bottom: 1px solid var(--ink-strong);
+          font-size: clamp(22px, 2vw, 28px); font-weight: 600; letter-spacing: -0.6px;
+          color: var(--ink-strong);
         }
-        @media (max-width: 699px) {
-          .ed-gallery { grid-template-columns: 1fr; }
+        .ed-work-col-num {
+          font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+          letter-spacing: 0.08em; color: var(--ink-muted);
+        }
+        .ed-work-col-list {
+          list-style: none; margin: 0; padding: 0;
+          display: grid; gap: 22px;
+        }
+        .ed-allwork-row {
+          display: flex; justify-content: center;
+          padding: 48px 0 16px;
+        }
+        .ed-allwork-btn {
+          display: inline-flex; align-items: center; gap: 12px;
+          padding: 18px 34px;
+          border: 1px solid var(--ink-strong);
+          color: var(--ink-strong); text-decoration: none;
+          font-size: 19px; font-weight: 600; letter-spacing: -0.2px;
+          transition: background 250ms ease, color 250ms ease;
+        }
+        .ed-allwork-btn svg { transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1); }
+        .ed-allwork-btn:hover, .ed-allwork-btn:focus-visible { background: var(--ink-strong); color: var(--paper); }
+        .ed-allwork-btn:hover svg, .ed-allwork-btn:focus-visible svg { transform: translateX(5px); }
+        @media (max-width: 900px) {
+          .ed-work-cols { grid-template-columns: 1fr; gap: 48px; }
+          .ed-selected-heading { margin-bottom: 28px; }
         }
       ` }} />
     </section>

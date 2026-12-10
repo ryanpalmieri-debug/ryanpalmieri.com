@@ -45,7 +45,7 @@ export const featuredProjects = [
   {
     key: 'quirq',
     title: 'Quirq',
-    caption: 'Fractional CMO',
+    caption: 'Rebrand',
     destinationMode: 'internal',
     slug: 'quirq',
     art: {
@@ -63,18 +63,8 @@ export const featuredProjects = [
     art: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
   },
   {
-    key: 'machinespeed',
-    title: 'MachineSpeed',
-    caption: 'AI agent deployment',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/machinespeed',
-    externalLabel: 'MachineSpeed — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
-    art: { kind: 'image', src: '/work/machinespeed-board.png', alt: 'MachineSpeed product workflow board showing agent task columns', position: 'center top' },
-  },
-  {
     key: 'devspot',
-    title: 'DevSpot / PL_Genesis Frontiers of Collaboration Hackathon',
+    title: 'DevSpot / PL_Genesis Hackathon',
     caption: 'Marketing Consultant',
     destinationMode: 'internal',
     slug: 'devspot',
@@ -136,6 +126,34 @@ export const featuredProjects = [
       alt: 'Three Samsung phones running the Gaia AI assistant, showing staking, chat, and model selection screens',
       position: 'center 42%',
     },
+  },
+  {
+    key: 'quirq-openai',
+    title: 'Quirq × OpenAI',
+    caption: 'Marketing strategy',
+    destinationMode: 'internal',
+    slug: 'quirq',
+    art: {
+      kind: 'image',
+      src: '/work/quirq-topology.jpg',
+      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
+    },
+  },
+  {
+    key: 'nike-swim',
+    title: 'Nike Swim',
+    caption: 'Producer',
+    destinationMode: 'internal',
+    slug: 'nike-swim',
+    art: { kind: 'image', src: '/work/nike-swim.png', alt: 'Two smiling swimmers in Nike swimsuits in front of a blue poolside wall' },
+  },
+  {
+    key: 'round-up',
+    title: 'Round Up',
+    caption: 'Case study coming soon',
+    destinationMode: 'internal',
+    slug: 'round-up',
+    art: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
   },
 ]
 
@@ -234,6 +252,19 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'round-up': {
+    layout: 'brand',
+    placeholder: true,
+    category: 'Content',
+    title: 'Round Up',
+    intro: 'Full case study coming soon.',
+    role: 'Details coming soon',
+    scope: 'Content',
+    hero: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
+    myRole: 'Project details, credits, and stills for Round Up are on the way.',
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
   'quirq': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -526,7 +557,14 @@ export const caseStudies = {
 }
 
 /** Slugs of archive entries already represented by a featured tile. */
-export const featuredSlugs = featuredProjects.filter((p) => p.slug).map((p) => p.slug)
+/** Homepage work section: three columns, four tiles each, by project key. */
+export const workColumns = [
+  { key: 'brand', heading: 'Brand', items: ['tesoro', 'quirq', 'nike-swim', 'gaia-samsung'] },
+  { key: 'marketing', heading: 'Marketing', items: ['gaia', 'quirq-openai', 'devspot', 'generosity-water'] },
+  { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'round-up'] },
+]
+
+export const featuredSlugs = [...new Set(featuredProjects.filter((p) => p.slug).map((p) => p.slug))]
 
 /** 4K Protocol is excluded from all featured surfaces and recommendations. */
 export const excludedFromFeatured = ['4k-protocol']

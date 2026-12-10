@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 const LINKS = [
   { href: '/work', label: 'Work', match: '/work' },
   { href: '/#highlights', label: 'Highlights', match: null },
-  { href: '/about', label: 'About', match: '/about' },
+  { href: '/#about', label: 'About', match: null },
 ]
 
 export default function Nav() {
@@ -51,7 +51,7 @@ export default function Nav() {
           <button onClick={() => setOpen(false)} aria-label="Close menu" className="ed-mobile-close">Close</button>
           <Link href="/work" onClick={() => setOpen(false)} className="ed-mobile-link">Work</Link>
           <Link href="/#highlights" onClick={() => setOpen(false)} className="ed-mobile-link">Highlights</Link>
-          <Link href="/about" onClick={() => setOpen(false)} className="ed-mobile-link">About</Link>
+          <Link href="/#about" onClick={() => setOpen(false)} className="ed-mobile-link">About</Link>
           <a href="mailto:ryanpalmieri@gmail.com" onClick={() => setOpen(false)} className="ed-mobile-link">Contact</a>
         </div>
       )}
