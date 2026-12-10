@@ -29,7 +29,7 @@ export const home = {
   location: 'Los Angeles',
   currentRole: 'Principal, independent brand & marketing practice',
   positioning:
-    'Brand and go-to-market leader for AI and frontier-tech companies. Grew Gaia’s network from 50K to 700K+ nodes in a year.',
+    'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
