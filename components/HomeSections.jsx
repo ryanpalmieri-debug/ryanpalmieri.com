@@ -242,12 +242,12 @@ export function LogoMarquee() {
           white-space: nowrap; width: max-content;
         }
         .ed-marquee-cell {
-          height: 34px;
+          height: 37px;
           display: inline-flex; align-items: center; justify-content: center;
           flex-shrink: 0;
         }
         .ed-marquee-cell img {
-          height: 34px; width: auto; object-fit: contain; display: block;
+          height: 37px; width: auto; object-fit: contain; display: block;
           filter: grayscale(100%); opacity: 0.7;
         }
       ` }} />
@@ -269,11 +269,10 @@ export function LetsTalk({ status, email }) {
           {status && (
             <p className="ed-talk-status"><span className="ed-talk-dot" aria-hidden="true" />{status}</p>
           )}
-          <a href={`mailto:${email}`} className="ed-link ed-talk-email">{email}</a>
         </div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
-        .ed-talk { padding: 40px 0 56px; }
+        .ed-talk { padding: 32px 0 8px; }
         .ed-talk-link {
           display: flex; align-items: center; justify-content: space-between; gap: 24px;
           padding: 18px 0 22px;

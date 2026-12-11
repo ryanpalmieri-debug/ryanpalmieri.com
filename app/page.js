@@ -18,9 +18,9 @@ export default async function HomePage() {
     <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
       <HeroSplit home={home} highlights={highlights} />
       <MetricsBand results={home.results} />
-      <LetsTalk status={home.status} email={site.email} />
       <LogoMarquee />
       <WorkList projects={projects} columns={workColumns} />
+      <LetsTalk status={home.status} email={site.email} />
       <AboutSection />
     </main>
   )

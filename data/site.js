@@ -234,19 +234,14 @@ export const about = {
     'I’m Ryan Palmieri, a brand and marketing leader based in Los Angeles. My work spans company positioning, marketing leadership, television, and commercials.',
   sections: [
     {
-      label: 'Brand & marketing',
+      label: 'Brand & Marketing',
       body:
-        'I help companies define their story and bring it to market. My experience includes leading global marketing at Gaia and a term as Quirq’s fractional CMO.',
+        'I help frontier tech companies define their story and bring it to market. My experience includes leading global teams for established companies and startups.',
     },
     {
-      label: 'Creative leadership',
+      label: 'Creative Leadership & Production',
       body:
-        'My production background includes Money Talks, DC’s Visionnaires, and commercial campaigns — including producing and directing DC’s Visionnaires, a branded content series for DC. That experience shapes how I lead creative work and bring teams together.',
-    },
-    {
-      label: 'EVM Systems',
-      body:
-        'I work with EVM Systems, a venture studio for the agent economy. Through that studio I’ve led brand and marketing for four of its projects: Quirq, Gaia, MachineSpeed, and Tesoro.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas — leading crews of more than 30 and managing production budgets up to $500,000. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
