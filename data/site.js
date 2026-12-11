@@ -406,12 +406,6 @@ export const caseStudies = {
         linkLabel: 'Read the recap',
       },
     ],
-    gallery: [
-      { src: '/work/quirq-spaceman.jpg', alt: 'An astronaut reclines in an office chair at a retro terminal, smoke drifting from the helmet', caption: 'Campaign art — the editorial register' },
-      { src: '/work/quirq-desks.jpg', alt: 'A figure works at a CRT terminal in a dark room as a rainbow beam falls beside them', caption: 'Campaign art — the editorial register' },
-      { src: '/work/quirq-cubes.jpg', alt: 'Isometric open-air office cubes filled with plants, desks, and workers', caption: 'Campaign art' },
-      { src: '/work/quirq-library.jpg', alt: 'A reader sits among stacked books in a dark library as prismatic light scatters across the floor', caption: 'Campaign art' },
-    ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'gaia-brand-success-2025',
     nextTitle: 'Gaia',
