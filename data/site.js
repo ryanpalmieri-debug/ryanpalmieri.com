@@ -295,7 +295,7 @@ export const about = {
     {
       label: 'Creative Leadership & Production',
       body:
-        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas — leading crews of more than 30 and managing production budgets up to $500,000. I take creative work from brief through launch, and I’m a member of the Television Academy.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas, leading crews of more than 30. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
@@ -405,12 +405,6 @@ export const caseStudies = {
         url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
         linkLabel: 'Read the recap',
       },
-    ],
-    gallery: [
-      { src: '/work/quirq-spaceman.jpg', alt: 'An astronaut reclines in an office chair at a retro terminal, smoke drifting from the helmet', caption: 'Campaign art — the editorial register' },
-      { src: '/work/quirq-desks.jpg', alt: 'A figure works at a CRT terminal in a dark room as a rainbow beam falls beside them', caption: 'Campaign art — the editorial register' },
-      { src: '/work/quirq-cubes.jpg', alt: 'Isometric open-air office cubes filled with plants, desks, and workers', caption: 'Campaign art' },
-      { src: '/work/quirq-library.jpg', alt: 'A reader sits among stacked books in a dark library as prismatic light scatters across the floor', caption: 'Campaign art' },
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'gaia-brand-success-2025',

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import ProofCards from './ProofCards'
 import ProjectTile from './ProjectTile'
 import HeroName from './HeroName'
+import CountUp from './CountUp'
 
 function ArrowRight({ size = 12 }) {
   return (
@@ -170,9 +171,9 @@ export function MetricsBand({ results }) {
       <div className="ed-container">
         <h2 id="results-heading" className="ed-results-heading">Latest success metrics</h2>
         <ul className="ed-results-grid" role="list">
-          {results.map((r) => (
+          {results.map((r, i) => (
             <li key={r.label} className="ed-results-item">
-              <span className="ed-results-metric">{r.metric}</span>
+              <CountUp value={r.metric} className="ed-results-metric" delay={(i % 4) * 90} />
               <span className="ed-results-label">{r.label}</span>
             </li>
           ))}
@@ -199,6 +200,7 @@ export function MetricsBand({ results }) {
         .ed-results-metric {
           font-size: clamp(28px, 2.7vw, 40px); font-weight: 600;
           letter-spacing: -0.035em; line-height: 1; color: var(--ink-strong);
+          font-variant-numeric: tabular-nums;
         }
         .ed-results-label {
           font-size: 13.5px; line-height: 1.4; color: var(--ink-muted); max-width: 240px;
