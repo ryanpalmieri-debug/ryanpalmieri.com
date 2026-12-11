@@ -33,8 +33,12 @@ export const home = {
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
+    { metric: '10', label: 'Marketers on the global team I built at Gaia, across the US, Europe, and Asia' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '$150K+', label: 'Prizes awarded at Protocol Labs’ PL_Genesis hackathon' },
+    { metric: '2,500', label: 'Tesoro community members in its first week, all organic' },
+    { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
+    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
     { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
   ],
 }
@@ -426,6 +430,11 @@ export const caseStudies = {
     },
     myRole:
       'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
+    stats: [
+      { metric: '0 → 2,500', label: 'Community members in the first week, all organic' },
+      { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
+      { metric: '3.8%', label: 'Engagement rate on X over the same period' },
+    ],
     sections: [
       {
         heading: 'Bringing the launch together',
@@ -471,6 +480,7 @@ export const caseStudies = {
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
     role: 'Brand & Growth Advisor',
     scope: 'Brand & Growth Marketing',
+    period: 'Nov 2025 – Apr 2026',
     hero: {
       kind: 'image',
       src: '/work/devspot-plgenesis.webp',
@@ -490,7 +500,18 @@ export const caseStudies = {
           'Builders from more than 70 countries created 880 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
       },
     ],
+    stats: [
+      { metric: '2,477', label: 'Builders registered' },
+      { metric: '572', label: 'Projects submitted' },
+      { metric: '$155K+', label: 'Prize pool' },
+    ],
     coverage: [
+      {
+        label: 'DevSpot Builder Ecosystem Report, H1 2026',
+        note: 'DevSpot’s published figures for PL_Genesis: Frontiers — registrations, submissions, and prize pool.',
+        url: 'https://devspot.app/report/h1-2026',
+        linkLabel: 'Read the report',
+      },
       {
         label: 'PL_Genesis in Blockworks',
         note: 'The hackathon features in Blockworks’ State of Filecoin report.',
@@ -504,7 +525,6 @@ export const caseStudies = {
         linkLabel: 'Visit plgenesis.com',
       },
     ],
-    result: { metric: '$150K+', label: 'Awarded across 22 challenges' },
     nextSlug: 'money-talks',
     nextTitle: 'Money Talks',
   },
@@ -546,8 +566,9 @@ export const caseStudies = {
       'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
     stats: [
       { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
+      { metric: '10', label: 'Marketers on the global team I built, across the US, Europe, and Asia' },
       { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
-      { metric: '111+', label: 'Ecosystem partners in Gaia’s integration campaign program' },
+      { metric: '111+', label: 'Partnerships and integrations in one year' },
     ],
     sections: [
       {
