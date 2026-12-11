@@ -177,6 +177,56 @@ export const brandCredits = [
   { name: 'MoonPay', src: '/logos/moonpay.png', alt: 'MoonPay' },
 ]
 
+export const proofCards = [
+  {
+    key: 'tesoro',
+    kicker: 'Financial Times · Dec 2026',
+    title: 'Tesoro brings Streamex gold to Robinhood Chain',
+    foot: 'Brand advisor',
+    image: '/work/tesoro-blackflag.jpg',
+    href: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+    label: 'Tesoro brings Streamex gold to Robinhood Chain — read the FT announcement',
+  },
+  {
+    key: 'quirq',
+    kicker: 'Sep 2026 · Launch',
+    title: 'Quirq gets early access to OpenAI’s Agents API',
+    foot: 'Fractional CMO',
+    image: '/work/quirq-prism.jpg',
+    href: 'https://x.com/quirq_ai/status/2098132401075663011',
+    label: 'Quirq gets early access to OpenAI’s Agents API — read the announcement',
+  },
+  {
+    key: 'gaia',
+    kicker: 'Gaia · Network nodes',
+    metric: '50K → 700K+',
+    foot: 'In one year · Case study',
+    image: '/work/gaia-brand.webp',
+    href: '/work/gaia-brand-success-2025',
+    internal: true,
+    label: 'Gaia’s network grew from 50K to 700K+ nodes in one year — read the case study',
+  },
+  {
+    key: 'money',
+    kind: 'video',
+    kicker: 'YouTube · Money Talks',
+    metric: '3M+ views',
+    foot: 'Episodes 1 & 2',
+    image: '/work/money-talks.jpg',
+    href: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+    label: 'Money Talks: New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
+  },
+  {
+    key: 'plg',
+    kicker: 'Protocol Labs · PL_Genesis',
+    metric: '$150K+',
+    foot: 'In prizes · Blockworks',
+    image: '/work/devspot-plgenesis.webp',
+    href: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+    label: 'PL_Genesis hackathon awarded $150K+ in prizes — read the Blockworks report',
+  },
+]
+
 export const highlights = [
   {
     date: 'December 2026',

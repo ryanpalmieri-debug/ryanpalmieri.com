@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import ProofCards from './ProofCards'
 import ProjectTile from './ProjectTile'
 import HeroName from './HeroName'
 
@@ -18,7 +19,7 @@ function ExternalArrow({ size = 11 }) {
   )
 }
 
-export function HeroSplit({ home, highlights }) {
+export function HeroSplit({ home, highlights, cards }) {
   return (
     <section className="ed-hero">
       <div className="ed-container">
@@ -41,6 +42,9 @@ export function HeroSplit({ home, highlights }) {
           </Link>
         </div>
 
+        {cards ? (
+          <div className="ed-hero-right"><ProofCards cards={cards} /></div>
+        ) : (
         <div className="ed-hero-right" id="highlights">
           <h2 className="ed-hero-highlights-heading ed-mono">Recent Highlights</h2>
           <ul className="ed-hero-highlights" role="list">
@@ -60,6 +64,7 @@ export function HeroSplit({ home, highlights }) {
             ))}
           </ul>
         </div>
+        )}
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
         .ed-hero { padding: 40px 0 56px; }
@@ -143,7 +148,8 @@ export function HeroSplit({ home, highlights }) {
         }
         @media (max-width: 900px) {
           .ed-hero { padding: 28px 0 40px; }
-          .ed-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+          .ed-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+          .ed-hero-right { min-width: 0; }
           .ed-hero-disciplines li { font-size: 18px; }
           .ed-hero-tagline { font-size: clamp(23px, 6vw, 28px); }
           .ed-heroname { margin-bottom: 36px; }
@@ -257,7 +263,7 @@ export function LogoMarquee() {
 
 export function LetsTalk({ status, email }) {
   return (
-    <section className="ed-talk" aria-labelledby="talk-heading">
+    <section className="ed-talk" id="lets-talk" aria-labelledby="talk-heading">
       <div className="ed-container">
         <a href={`mailto:${email}`} className="ed-talk-link" aria-label="Let’s talk — email Ryan">
           <h2 id="talk-heading" className="ed-talk-big">Let’s talk</h2>
