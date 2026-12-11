@@ -32,7 +32,7 @@ export const home = {
     'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
-    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '+1,300%', label: 'Gaia network growth in one year, from 50K to 700K+ nodes' },
     { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
     { metric: '4,000', label: 'Tesoro community members in its first week, all organic' },
