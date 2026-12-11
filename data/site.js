@@ -34,7 +34,7 @@ export const home = {
   results: [
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
     { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
-    { metric: '10', label: 'Marketers on the global team I built at Gaia, across the US, Europe, and Asia' },
+    { metric: '30+', label: 'Crew members I’ve led on national campaigns for Nike and Adidas' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
     { metric: '2,500', label: 'Tesoro community members in its first week, all organic' },
     { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
@@ -561,7 +561,7 @@ export const caseStudies = {
       'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
     stats: [
       { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
-      { metric: '10', label: 'Marketers on the global team I built, across the US, Europe, and Asia' },
+      { metric: '5 mo.', label: 'From Creative Director to Global Head of Marketing' },
       { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
       { metric: '111+', label: 'Partnerships and integrations in one year' },
     ],
