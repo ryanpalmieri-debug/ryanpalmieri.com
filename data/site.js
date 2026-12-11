@@ -223,11 +223,12 @@ export const proofCards = [
   {
     key: 'plg',
     kicker: 'Protocol Labs · PL_Genesis',
-    metric: '$150K+',
-    foot: 'In prizes · Blockworks',
+    metric: '$155K+',
+    foot: 'Prize pool · Case study',
     image: '/work/devspot-plgenesis.webp',
-    href: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
-    label: 'PL_Genesis hackathon awarded $150K+ in prizes — read the Blockworks report',
+    href: '/work/devspot',
+    internal: true,
+    label: 'PL_Genesis hackathon: $155K+ prize pool — read the case study',
   },
 ]
 
