@@ -336,7 +336,7 @@ export const caseStudies = {
     category: 'Content',
     title: 'Round Up',
     intro: 'Full case study coming soon.',
-    role: 'Details coming soon',
+    role: 'Producer',
     scope: 'Content',
     hero: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
     myRole: 'Project details, credits, and stills for Round Up are on the way.',
@@ -502,7 +502,7 @@ export const caseStudies = {
     ],
     stats: [
       { metric: '2,477', label: 'Builders registered' },
-      { metric: '572', label: 'Projects submitted' },
+      { metric: '70+', label: 'Countries represented' },
       { metric: '$155K+', label: 'Prize pool' },
     ],
     coverage: [

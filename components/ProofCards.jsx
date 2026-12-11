@@ -150,13 +150,17 @@ export default function ProofCards({ cards }) {
         .pc--plg .pc-shade { background: linear-gradient(180deg, rgba(0,0,12,0.7) 0%, rgba(0,0,12,0.45) 50%, rgba(0,0,12,0.88) 100%); }
 
         @media (max-width: 900px) {
-          .pc-grid {
-            display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
-            gap: 10px; padding-bottom: 6px; margin-right: calc(-1 * var(--ed-pad));
-            padding-right: var(--ed-pad); scrollbar-width: none;
-          }
-          .pc-grid::-webkit-scrollbar { display: none; }
-          .pc-cell { flex: 0 0 74vw; max-width: 340px; height: 250px; scroll-snap-align: start; }
+          .pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: auto; gap: 10px; }
+          .pc-cell-1, .pc-cell-2, .pc-cell-5 { grid-column: 1 / -1; grid-row: auto; }
+          .pc-cell-3, .pc-cell-4 { grid-column: auto; grid-row: auto; }
+          .pc-cell-1 { height: 220px; }
+          .pc-cell-2 { height: 200px; }
+          .pc-cell-3, .pc-cell-4 { height: 170px; }
+          .pc-cell-5 { height: 150px; }
+          .pc-title { font-size: 21px; max-width: 20ch; }
+          .pc-metric { font-size: 26px; }
+          .pc--quirq .pc-bg { left: auto; right: 0; width: 58%; object-position: 100% 50%; }
+          .pc--quirq .pc-shade { background: linear-gradient(90deg, rgba(0,0,0,1) 40%, rgba(0,0,0,0.35) 70%, rgba(0,0,0,0.5) 100%); }
         }
         @media (prefers-reduced-motion: reduce) {
           .pc-cell { animation: none; }
