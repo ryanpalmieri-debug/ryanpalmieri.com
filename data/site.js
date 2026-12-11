@@ -104,7 +104,7 @@ export const featuredProjects = [
   {
     key: 'apcia',
     title: 'APCIA',
-    caption: 'Producer & Creative Director',
+    caption: 'Creative',
     destinationMode: 'static',
     art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
@@ -245,10 +245,10 @@ export const about = {
     },
   ],
   roles: [
+    { org: 'Tesoro', role: 'Brand Advisor' },
     { org: 'Quirq', role: 'Fractional CMO' },
-    { org: 'Gaia', role: 'Global Head of Marketing' },
     { org: 'DevSpot / Protocol Labs', role: 'Brand & Growth Advisor' },
-    { org: 'Money Talks', role: 'Producer' },
+    { org: 'Gaia', role: 'Global Head of Marketing' },
   ],
   resumeUrl: '/ryan-palmieri-resume.pdf',
 }

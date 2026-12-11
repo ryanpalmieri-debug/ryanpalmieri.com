@@ -36,7 +36,7 @@ export default function AboutSection() {
         <hr className="ed-rule" />
 
         <div className="ed-about-row">
-          <h3 className="ed-about-label">Selected roles</h3>
+          <h3 className="ed-about-label">Recent roles</h3>
           <ul className="ed-about-roles" role="list">
             {about.roles.map((r) => (
               <li key={r.org} className="ed-about-role">
