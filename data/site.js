@@ -35,7 +35,7 @@ export const home = {
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
     { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '2,500', label: 'Tesoro community members in its first week, all organic' },
+    { metric: '4,000', label: 'Tesoro community members in its first week, all organic' },
     { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
     { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
     { metric: '70+', label: 'Countries represented among PL_Genesis builders, who shipped 880 projects' },
@@ -426,7 +426,7 @@ export const caseStudies = {
     myRole:
       'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     stats: [
-      { metric: '0 → 2,500', label: 'Community members in the first week, all organic' },
+      { metric: '0 → 4,000', label: 'Community members in the first week, all organic' },
       { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
       { metric: '3.8%', label: 'Engagement rate on X over the same period' },
     ],
