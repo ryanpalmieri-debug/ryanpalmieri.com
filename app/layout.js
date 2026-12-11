@@ -3,7 +3,7 @@ import Nav from '../components/Nav'
 import Footer from '../components/Footer'
 import ScrollProgress from '../components/ScrollProgress'
 import RevealObserver from '../components/RevealObserver'
-import { Analytics } from '@vercel/analytics/react'
+import GoogleAnalytics from '../components/GoogleAnalytics'
 
 export const metadata = {
   metadataBase: new URL('https://www.ryanpalmieri.com'),
@@ -59,7 +59,7 @@ export default function RootLayout({ children }) {
           {children}
         </div>
         <Footer />
-        <Analytics />
+        <GoogleAnalytics />
       </body>
     </html>
   )

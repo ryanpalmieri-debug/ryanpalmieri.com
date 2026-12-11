@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 const LINKS = [
   { href: '/work', label: 'Work', match: '/work' },
   { href: '/#highlights', label: 'Highlights', match: null },
-  { href: '/about', label: 'About', match: '/about' },
+  { href: '/#about', label: 'About', match: null },
 ]
 
 export default function Nav() {
@@ -19,6 +19,12 @@ export default function Nav() {
         <div className="ed-header-inner">
           <Link href="/" aria-label="Ryan Palmieri — Home" className="ed-brand">
             <span className="ed-brand-name">Ryan Palmieri</span>
+          </Link>
+
+          <Link href="/#lets-talk" className="ed-status" aria-label="Open to CMO and fractional roles — let’s talk">
+            <span className="ed-status-dot" aria-hidden="true" />
+            <span className="ed-status-long">Open to CMO &amp; fractional roles</span>
+            <span className="ed-status-short" aria-hidden="true">Open to roles</span>
           </Link>
 
           <nav aria-label="Primary" className="ed-nav-desktop">
@@ -51,7 +57,7 @@ export default function Nav() {
           <button onClick={() => setOpen(false)} aria-label="Close menu" className="ed-mobile-close">Close</button>
           <Link href="/work" onClick={() => setOpen(false)} className="ed-mobile-link">Work</Link>
           <Link href="/#highlights" onClick={() => setOpen(false)} className="ed-mobile-link">Highlights</Link>
-          <Link href="/about" onClick={() => setOpen(false)} className="ed-mobile-link">About</Link>
+          <Link href="/#about" onClick={() => setOpen(false)} className="ed-mobile-link">About</Link>
           <a href="mailto:ryanpalmieri@gmail.com" onClick={() => setOpen(false)} className="ed-mobile-link">Contact</a>
         </div>
       )}
@@ -81,6 +87,33 @@ export default function Nav() {
           white-space: nowrap;
         }
         .ed-nav-desktop { display: flex; align-items: center; gap: 28px; }
+        .ed-status {
+          display: inline-flex; align-items: center; gap: 9px;
+          font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+          letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
+          color: var(--ink-strong); text-decoration: none;
+          padding: 6px 11px 6px 10px; border: 1px solid var(--rule); border-radius: 999px;
+          transition: border-color 250ms ease, background 250ms ease;
+        }
+        .ed-status:hover, .ed-status:focus-visible { border-color: var(--ink-strong); }
+        .ed-status-dot {
+          width: 7px; height: 7px; border-radius: 50%; background: #1f9d55; flex: 0 0 auto;
+          box-shadow: 0 0 0 0 rgba(31,157,85,0.5); animation: ed-status-pulse 2.4s ease-out infinite;
+        }
+        @keyframes ed-status-pulse {
+          0% { box-shadow: 0 0 0 0 rgba(31,157,85,0.45); }
+          70% { box-shadow: 0 0 0 7px rgba(31,157,85,0); }
+          100% { box-shadow: 0 0 0 0 rgba(31,157,85,0); }
+        }
+        .ed-status-short { display: none; }
+        @media (max-width: 1100px) {
+          .ed-status-long { display: none; }
+          .ed-status-short { display: inline; }
+        }
+        @media (max-width: 420px) {
+          .ed-status { padding: 5px 9px; font-size: 10px; letter-spacing: 0.06em; }
+        }
+        @media (prefers-reduced-motion: reduce) { .ed-status-dot { animation: none; } }
         .ed-nav-right { margin-left: auto; }
         .ed-nav-link {
           position: relative;
@@ -123,6 +156,8 @@ export default function Nav() {
           .ed-nav-desktop { display: none; }
           .ed-nav-mobile-btn { display: block; }
           .ed-brand-name { font-size: 16px; }
+          .ed-header-inner { gap: 14px; }
+          .ed-brand { margin-right: 0; }
         }
       ` }} />
     </>

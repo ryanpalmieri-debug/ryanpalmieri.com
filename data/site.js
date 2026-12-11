@@ -28,12 +28,18 @@ export const home = {
   ],
   location: 'Los Angeles',
   currentRole: 'Principal, independent brand & marketing practice',
-  status: 'Independent practice · Open to leadership roles and fractional CMO work',
+  positioning:
+    'Brand and go-to-market leader for AI and frontier-tech companies.',
+  status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
     { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
+    { metric: '10', label: 'Marketers on the global team I built at Gaia, across the US, Europe, and Asia' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '$150K+', label: 'Prizes awarded at Protocol Labs’ PL_Genesis hackathon' },
-    { metric: '800K+', label: 'YouTube views for Money Talks: New Era’s August release' },
+    { metric: '2,500', label: 'Tesoro community members in its first week, all organic' },
+    { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
+    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
+    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
   ],
 }
 
@@ -63,19 +69,9 @@ export const featuredProjects = [
     art: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
   },
   {
-    key: 'machinespeed',
-    title: 'MachineSpeed',
-    caption: 'AI agent deployment',
-    destinationMode: 'external',
-    externalUrl: 'https://evmsystems.ai/portfolio/machinespeed',
-    externalLabel: 'MachineSpeed — EVM Systems project (opens in a new tab)',
-    externalCue: 'EVM Systems',
-    art: { kind: 'image', src: '/work/machinespeed-board.png', alt: 'MachineSpeed product workflow board showing agent task columns', position: 'center top' },
-  },
-  {
     key: 'devspot',
-    title: 'DevSpot / PL_Genesis Frontiers of Collaboration Hackathon',
-    caption: 'Marketing Consultant',
+    title: 'DevSpot / PL_Genesis Hackathon',
+    caption: 'Brand & Growth Advisor',
     destinationMode: 'internal',
     slug: 'devspot',
     art: {
@@ -96,7 +92,7 @@ export const featuredProjects = [
   {
     key: 'money-talks',
     title: 'Money Talks',
-    caption: 'Supervising Producer',
+    caption: 'Producer',
     destinationMode: 'internal',
     slug: 'money-talks',
     art: { kind: 'image', src: '/work/money-talks.jpg', alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop' },
@@ -104,7 +100,7 @@ export const featuredProjects = [
   {
     key: 'dc-comics',
     title: 'DC Comics',
-    caption: 'Producer & Director',
+    caption: 'Creator & Showrunner',
     destinationMode: 'internal',
     slug: 'dc-visionnaires',
     art: { kind: 'image', src: '/work/dc-visionnaires-cms.png', alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode' },
@@ -112,14 +108,14 @@ export const featuredProjects = [
   {
     key: 'apcia',
     title: 'APCIA',
-    caption: 'Supervising Producer',
+    caption: 'Creative',
     destinationMode: 'static',
     art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
     key: 'generosity-water',
     title: 'Generosity Water',
-    caption: 'Campaign Director',
+    caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'generosity-water',
     art: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
@@ -127,7 +123,7 @@ export const featuredProjects = [
   {
     key: 'gaia-samsung',
     title: 'Gaia x Samsung',
-    caption: 'Marketing & Brand Strategist',
+    caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'gaia-samsung',
     art: {
@@ -136,6 +132,43 @@ export const featuredProjects = [
       alt: 'Three Samsung phones running the Gaia AI assistant, showing staking, chat, and model selection screens',
       position: 'center 42%',
     },
+  },
+  {
+    key: 'quirq-openai',
+    title: 'Quirq × OpenAI',
+    caption: 'Marketing strategy',
+    destinationMode: 'internal',
+    slug: 'quirq',
+    anchor: 'working-with-openai',
+    art: {
+      kind: 'image',
+      src: '/work/quirq-topology.jpg',
+      alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
+    },
+  },
+  {
+    key: 'revup-america',
+    title: 'RevUp America',
+    caption: 'Creative',
+    destinationMode: 'internal',
+    slug: 'revup-america',
+    art: { kind: 'image', src: '/work/revup-america.jpg', alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset' },
+  },
+  {
+    key: 'nike-swim',
+    title: 'Nike Swim',
+    caption: 'Producer',
+    destinationMode: 'internal',
+    slug: 'nike-swim',
+    art: { kind: 'image', src: '/work/nike-swim.png', alt: 'Two smiling swimmers in Nike swimsuits in front of a blue poolside wall' },
+  },
+  {
+    key: 'round-up',
+    title: 'Round Up',
+    caption: 'Producer',
+    destinationMode: 'internal',
+    slug: 'round-up',
+    art: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
   },
 ]
 
@@ -146,6 +179,56 @@ export const brandCredits = [
   { name: 'EVM Systems', src: '/logos/evm.png', alt: 'EVM Systems' },
   { name: 'Linea', src: '/logos/linea.png', alt: 'Linea' },
   { name: 'MoonPay', src: '/logos/moonpay.png', alt: 'MoonPay' },
+]
+
+export const proofCards = [
+  {
+    key: 'tesoro',
+    kicker: 'Financial Times · Dec 2026',
+    title: 'Tesoro brings Streamex gold to Robinhood Chain',
+    foot: 'Brand advisor',
+    image: '/work/tesoro-blackflag.jpg',
+    href: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
+    label: 'Tesoro brings Streamex gold to Robinhood Chain — read the FT announcement',
+  },
+  {
+    key: 'quirq',
+    kicker: 'Sep 2026 · Launch',
+    title: 'Quirq gets early access to OpenAI’s Agents API',
+    foot: 'Fractional CMO',
+    image: '/work/quirq-prism.jpg',
+    href: 'https://x.com/quirq_ai/status/2098132401075663011',
+    label: 'Quirq gets early access to OpenAI’s Agents API — read the announcement',
+  },
+  {
+    key: 'gaia',
+    kicker: 'Gaia · Network nodes',
+    metric: '50K → 700K+',
+    foot: 'In one year · Case study',
+    image: '/work/gaia-brand.webp',
+    href: '/work/gaia-brand-success-2025',
+    internal: true,
+    label: 'Gaia’s network grew from 50K to 700K+ nodes in one year — read the case study',
+  },
+  {
+    key: 'money',
+    kind: 'video',
+    kicker: 'YouTube · Money Talks',
+    metric: '3M+ views',
+    foot: 'Episodes 1 & 2',
+    image: '/work/money-talks.jpg',
+    href: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
+    label: 'Money Talks: New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
+  },
+  {
+    key: 'plg',
+    kicker: 'Protocol Labs · PL_Genesis',
+    metric: '$150K+',
+    foot: 'In prizes · Blockworks',
+    image: '/work/devspot-plgenesis.webp',
+    href: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
+    label: 'PL_Genesis hackathon awarded $150K+ in prizes — read the Blockworks report',
+  },
 ]
 
 export const highlights = [
@@ -185,7 +268,7 @@ export const highlights = [
     date: 'August 2026',
     headline: 'Money Talks: New Era returns on YouTube',
     blurb:
-      'I was the supervising producer on the Las Vegas reality series. Its August release has passed 800,000 views on YouTube.',
+      'I produced the Las Vegas reality series. Its first two episodes have passed 3 million combined views on YouTube.',
     url: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
     linkLabel: 'Watch on YouTube',
   },
@@ -205,26 +288,21 @@ export const about = {
     'I’m Ryan Palmieri, a brand and marketing leader based in Los Angeles. My work spans company positioning, marketing leadership, television, and commercials.',
   sections: [
     {
-      label: 'Brand & marketing',
+      label: 'Brand & Marketing',
       body:
-        'I help companies define their story and bring it to market. My experience includes leading global marketing at Gaia and a term as Quirq’s fractional CMO.',
+        'I help frontier tech companies define their story and bring it to market. My experience includes leading global teams for established companies and startups.',
     },
     {
-      label: 'Creative leadership',
+      label: 'Creative Leadership & Production',
       body:
-        'My production background includes Money Talks, DC’s Visionnaires, and commercial campaigns — including producing and directing DC’s Visionnaires, a branded content series for DC. That experience shapes how I lead creative work and bring teams together.',
-    },
-    {
-      label: 'EVM Systems',
-      body:
-        'I work with EVM Systems, a venture studio for the agent economy. Through that studio I’ve led brand and marketing for four of its projects: Quirq, Gaia, MachineSpeed, and Tesoro.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas — leading crews of more than 30 and managing production budgets up to $500,000. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
+    { org: 'Tesoro', role: 'Brand Advisor' },
     { org: 'Quirq', role: 'Fractional CMO' },
+    { org: 'DevSpot / Protocol Labs', role: 'Brand & Growth Advisor' },
     { org: 'Gaia', role: 'Global Head of Marketing' },
-    { org: 'DevSpot', role: 'Marketing Consultant' },
-    { org: 'Money Talks', role: 'Supervising Producer' },
   ],
   resumeUrl: '/ryan-palmieri-resume.pdf',
 }
@@ -234,25 +312,57 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'revup-america': {
+    layout: 'production',
+    category: 'Content',
+    title: 'RevUp America',
+    intro: 'A content spot for RevUp America.',
+    role: 'Creative',
+    scope: 'Content',
+    period: '2025',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://www.youtube.com/watch?v=Rf1P2oiGbh4',
+      poster: '/work/revup-america.jpg',
+      alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset',
+      watchLabel: 'Watch the spot on YouTube',
+    },
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
+  'round-up': {
+    layout: 'brand',
+    placeholder: true,
+    category: 'Content',
+    title: 'Round Up',
+    intro: 'Full case study coming soon.',
+    role: 'Producer',
+    scope: 'Content',
+    hero: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
+    myRole: 'Project details, credits, and stills for Round Up are on the way.',
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
   'quirq': {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Quirq',
-    intro: 'Brand and marketing for AI agents that do real work.',
+    intro: 'Taking XO Builders to market as Quirq — brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
+    period: 'May – Oct 2026',
     hero: {
       kind: 'image',
       src: '/work/quirq-topology.jpg',
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
-      'As fractional CMO, I led Quirq’s rebrand, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
       {
-        heading: 'Building the brand',
+        heading: 'From XO Builders to Quirq',
         body:
-          'My work brought positioning, messaging, and marketing leadership together as the company developed its public identity.',
+          'The company began as XO Builders. I led its rebrand to Quirq — the positioning, messaging, and visual identity behind the new name — and wrote the launch playbook for partners introducing its AI agent infrastructure.',
       },
       {
         heading: 'The image system',
@@ -320,6 +430,11 @@ export const caseStudies = {
     },
     myRole:
       'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
+    stats: [
+      { metric: '0 → 2,500', label: 'Community members in the first week, all organic' },
+      { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
+      { metric: '3.8%', label: 'Engagement rate on X over the same period' },
+    ],
     sections: [
       {
         heading: 'Bringing the launch together',
@@ -363,15 +478,16 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'DevSpot / PL_Genesis',
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
-    role: 'Marketing Consultant',
-    scope: 'Marketing',
+    role: 'Brand & Growth Advisor',
+    scope: 'Brand & Growth Marketing',
+    period: 'Nov 2025 – Apr 2026',
     hero: {
       kind: 'image',
       src: '/work/devspot-plgenesis.webp',
       alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
     },
     myRole:
-      'As marketing consultant to DevSpot, I oversaw marketing for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ global hackathon.',
+      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ flagship global hackathon — and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
     sections: [
       {
         heading: 'The hackathon',
@@ -384,7 +500,18 @@ export const caseStudies = {
           'Builders from more than 70 countries created 880 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
       },
     ],
+    stats: [
+      { metric: '2,477', label: 'Builders registered' },
+      { metric: '70+', label: 'Countries represented' },
+      { metric: '$155K+', label: 'Prize pool' },
+    ],
     coverage: [
+      {
+        label: 'DevSpot Builder Ecosystem Report, H1 2026',
+        note: 'DevSpot’s published figures for PL_Genesis: Frontiers — registrations, submissions, and prize pool.',
+        url: 'https://devspot.app/report/h1-2026',
+        linkLabel: 'Read the report',
+      },
       {
         label: 'PL_Genesis in Blockworks',
         note: 'The hackathon features in Blockworks’ State of Filecoin report.',
@@ -398,7 +525,6 @@ export const caseStudies = {
         linkLabel: 'Visit plgenesis.com',
       },
     ],
-    result: { metric: '$150K+', label: 'Awarded across 22 challenges' },
     nextSlug: 'money-talks',
     nextTitle: 'Money Talks',
   },
@@ -407,7 +533,7 @@ export const caseStudies = {
     category: 'Production',
     title: 'Money Talks: New Era',
     intro: 'A returning reality series, released on YouTube.',
-    role: 'Supervising Producer',
+    role: 'Producer',
     scope: 'Television',
     hero: {
       kind: 'video',
@@ -416,12 +542,12 @@ export const caseStudies = {
       alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
-    myRole: 'I served as supervising producer on Money Talks: New Era.',
+    myRole: 'I produced Money Talks: New Era.',
     sections: [
       {
         heading: 'The series',
         body:
-          'The Las Vegas reality series returned in August 2026. Its release has passed 800,000 views on YouTube.',
+          'The Las Vegas reality series returned in 2026. Its first two episodes have passed 3 million combined views on YouTube.',
       },
     ],
     nextSlug: 'dc-visionnaires',
@@ -440,8 +566,9 @@ export const caseStudies = {
       'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
     stats: [
       { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
+      { metric: '10', label: 'Marketers on the global team I built, across the US, Europe, and Asia' },
       { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
-      { metric: '111+', label: 'Ecosystem partners in Gaia’s integration campaign program' },
+      { metric: '111+', label: 'Partnerships and integrations in one year' },
     ],
     sections: [
       {
@@ -465,9 +592,14 @@ export const caseStudies = {
           'I planned campaigns with integration partners across an ecosystem of more than 111 partners, and led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
       },
       {
+        heading: 'Beyond the screen',
+        body:
+          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure — the story we told as “AI for the world, not just the web.”',
+      },
+      {
         heading: 'In the room',
         body:
-          'The brand carried into live events — a booth at TOKEN2049 and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
+          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored — managing the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
@@ -482,7 +614,7 @@ export const caseStudies = {
     category: 'Production',
     title: 'DC’s Visionnaires',
     intro: 'A branded content series about creators shaping the DC universe.',
-    role: 'Producer & Director',
+    role: 'Creator & Showrunner',
     scope: 'Branded content',
     hero: {
       kind: 'video',
@@ -491,7 +623,7 @@ export const caseStudies = {
       alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode',
       watchLabel: 'Watch the film',
     },
-    myRole: 'I produced and directed DC’s Visionnaires.',
+    myRole: 'I created DC’s Visionnaires and served as its showrunner.',
     sections: [
       {
         heading: 'The series',
@@ -508,11 +640,12 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'Generosity Water',
     intro: 'Brand and campaign positioning for Gaia’s partnership with Generosity Water.',
-    role: 'Campaign Director',
+    role: 'Global Head of Marketing, Gaia',
     scope: 'Brand & Campaigns',
+    period: '2025',
     hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
     myRole:
-      'I directed the campaign for Gaia and Generosity Water, shaping the story around water infrastructure and data.',
+      'As Gaia’s Global Head of Marketing, I directed the campaign for its 2025 partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
     sections: [
       {
         heading: 'From Water to Data',
@@ -526,7 +659,13 @@ export const caseStudies = {
 }
 
 /** Slugs of archive entries already represented by a featured tile. */
-export const featuredSlugs = featuredProjects.filter((p) => p.slug).map((p) => p.slug)
+/** Homepage work section: three columns, four tiles each, by project key. */
+export const workColumns = [
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
+  { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'revup-america', 'round-up'] },
+]
+
+export const featuredSlugs = [...new Set(featuredProjects.filter((p) => p.slug).map((p) => p.slug))]
 
 /** 4K Protocol is excluded from all featured surfaces and recommendations. */
 export const excludedFromFeatured = ['4k-protocol']

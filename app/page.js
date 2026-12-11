@@ -1,4 +1,7 @@
-import { HeroSplit, ResultsBand, Gallery, LogoMarquee } from '../components/HomeSections'
+import { HeroSplit, MetricsBand, LetsTalk, LogoMarquee } from '../components/HomeSections'
+import WorkList from '../components/WorkList'
+import AboutSection from '../components/AboutSection'
+import { workColumns, site, proofCards } from '../data/site'
 import { getHomeContent } from '../lib/content'
 
 export const revalidate = 10
@@ -13,10 +16,12 @@ export default async function HomePage() {
   const { home, projects, highlights } = await getHomeContent()
   return (
     <main style={{ width: '100%', backgroundColor: 'var(--paper)' }}>
-      <HeroSplit home={home} highlights={highlights} />
-      <ResultsBand results={home.results} />
+      <HeroSplit home={home} highlights={highlights} cards={proofCards} />
+      <MetricsBand results={home.results} />
       <LogoMarquee />
-      <Gallery projects={projects} />
+      <WorkList projects={projects} columns={workColumns} />
+      <LetsTalk status={home.status} email={site.email} />
+      <AboutSection />
     </main>
   )
 }

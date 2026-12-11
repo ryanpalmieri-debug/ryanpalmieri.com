@@ -5,7 +5,7 @@ const BASE = 'https://www.ryanpalmieri.com'
 
 export default function sitemap() {
   const seen = new Set()
-  const workPages = [...Object.keys(caseStudies), ...staticWorks.map((w) => w.slug)]
+  const workPages = [...Object.keys(caseStudies).filter((k) => !caseStudies[k].placeholder), ...staticWorks.map((w) => w.slug)]
     .filter((slug) => {
       if (seen.has(slug)) return false
       seen.add(slug)
@@ -20,7 +20,6 @@ export default function sitemap() {
   return [
     { url: BASE, changeFrequency: 'weekly', priority: 1 },
     { url: `${BASE}/work`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${BASE}/about`, changeFrequency: 'monthly', priority: 0.8 },
     ...workPages,
   ]
 }

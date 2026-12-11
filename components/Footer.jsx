@@ -1,32 +1,8 @@
-import { site } from '../data/site'
-
-function ExternalArrow({ size = 12 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 12 12" fill="none" aria-hidden="true">
-      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  )
-}
-
 export default function Footer() {
   return (
     <footer id="contact" className="ed-footer">
       <div className="ed-container">
         <hr className="ed-rule" />
-        <div className="ed-footer-row">
-          <div>
-            <h2 className="ed-footer-heading">Let’s talk.</h2>
-            <p className="ed-footer-availability">{site.availability}</p>
-          </div>
-          <div className="ed-footer-links">
-            <a href={`mailto:${site.email}`} className="ed-link ed-footer-email">
-              {site.email} <ExternalArrow />
-            </a>
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="ed-link ed-footer-li">
-              LinkedIn <ExternalArrow size={10} />
-            </a>
-          </div>
-        </div>
         <p className="ed-footer-wordmark" aria-hidden="true">Ryan Palmieri</p>
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
@@ -57,7 +33,7 @@ export default function Footer() {
           font-size: 15px;
         }
         .ed-footer-wordmark {
-          margin: 72px 0 0;
+          margin: 40px 0 0;
           font-size: clamp(56px, 11.5vw, 168px);
           font-weight: 700;
           letter-spacing: -0.04em;
