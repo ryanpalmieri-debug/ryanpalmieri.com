@@ -44,7 +44,7 @@ function Row({ p, idx, onEnter, onLeave }) {
   }
   if (p.destinationMode === 'internal') {
     return (
-      <Link href={`/work/${p.slug}`} className="ed-wl-row" aria-label={`${p.title} — ${p.caption}`} {...handlers}>
+      <Link href={`/work/${p.slug}${p.anchor ? `#${p.anchor}` : ''}`} className="ed-wl-row" aria-label={`${p.title} — ${p.caption}`} {...handlers}>
         <RowInner p={p} />
       </Link>
     )

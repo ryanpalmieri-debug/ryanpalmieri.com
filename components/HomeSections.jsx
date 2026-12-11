@@ -290,7 +290,7 @@ export function LetsTalk({ status, email }) {
         .ed-talk-link:hover::after, .ed-talk-link:focus-visible::after { transform: scaleX(1); }
         .ed-talk-big {
           margin: 0;
-          font-size: clamp(56px, 9.5vw, 156px); font-weight: 700;
+          font-size: clamp(42px, 7.1vw, 117px); font-weight: 700;
           letter-spacing: -0.055em; line-height: 0.92;
         }
         .ed-talk-arrow {

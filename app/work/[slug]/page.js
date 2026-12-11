@@ -131,10 +131,12 @@ function CaseHero({ hero, title, fullBleed }) {
 function CaseBody({ cs }) {
   return (
     <section className="ed-container ed-case-body">
-      <div className="ed-case-row">
-        <h2 className="ed-case-row-label">My role</h2>
-        <p className="ed-case-row-text">{cs.myRole}</p>
-      </div>
+      {cs.myRole && (
+        <div className="ed-case-row">
+          <h2 className="ed-case-row-label">My role</h2>
+          <p className="ed-case-row-text">{cs.myRole}</p>
+        </div>
+      )}
       {cs.stats && cs.stats.length > 0 && (
         <ul className="ed-case-stats" role="list" aria-label="By the numbers">
           {cs.stats.map((st) => (
@@ -146,7 +148,7 @@ function CaseBody({ cs }) {
         </ul>
       )}
       {(cs.sections || []).map((s) => (
-        <div className="ed-case-row" key={s.heading}>
+        <div className="ed-case-row" key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>
           <h2 className="ed-case-row-label">{s.heading}</h2>
           <p className="ed-case-row-text">{s.body}</p>
         </div>
@@ -261,6 +263,7 @@ function CaseStyles() {
       .ed-case-watch { display: flex; justify-content: flex-end; padding-top: 12px; font-size: 15px; }
       .ed-case-watch a { display: inline-flex; align-items: center; gap: 5px; font-weight: 500; }
       .ed-case-body { padding-top: 56px; padding-bottom: 48px; }
+      .ed-case-row { scroll-margin-top: 110px; }
       .ed-case-row {
         display: grid; grid-template-columns: 280px 1fr; gap: 24px 48px;
         padding: 20px 0;

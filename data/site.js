@@ -135,11 +135,20 @@ export const featuredProjects = [
     caption: 'Marketing strategy',
     destinationMode: 'internal',
     slug: 'quirq',
+    anchor: 'working-with-openai',
     art: {
       kind: 'image',
       src: '/work/quirq-topology.jpg',
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
+  },
+  {
+    key: 'revup-america',
+    title: 'RevUp America',
+    caption: 'Creative',
+    destinationMode: 'internal',
+    slug: 'revup-america',
+    art: { kind: 'image', src: '/work/revup-america.jpg', alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset' },
   },
   {
     key: 'nike-swim',
@@ -254,6 +263,24 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'revup-america': {
+    layout: 'production',
+    category: 'Content',
+    title: 'RevUp America',
+    intro: 'A content spot for RevUp America.',
+    role: 'Creative',
+    scope: 'Content',
+    period: '2025',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://www.youtube.com/watch?v=Rf1P2oiGbh4',
+      poster: '/work/revup-america.jpg',
+      alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset',
+      watchLabel: 'Watch the spot on YouTube',
+    },
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
   'round-up': {
     layout: 'brand',
     placeholder: true,
@@ -506,7 +533,7 @@ export const caseStudies = {
       {
         heading: 'In the room',
         body:
-          'The brand carried into live events — a booth at TOKEN2049, Gaia’s keynote at Korea Blockchain Week, and Gaia’s Builder Day — where node operators, developers, and partners met the team in person.',
+          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored — managing the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
@@ -568,8 +595,8 @@ export const caseStudies = {
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
 export const workColumns = [
-  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
-  { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'round-up'] },
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
+  { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'revup-america', 'round-up'] },
 ]
 
 export const featuredSlugs = [...new Set(featuredProjects.filter((p) => p.slug).map((p) => p.slug))]
