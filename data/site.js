@@ -295,7 +295,7 @@ export const about = {
     {
       label: 'Creative Leadership & Production',
       body:
-        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas — leading crews of more than 30 and managing production budgets up to $500,000. I take creative work from brief through launch, and I’m a member of the Television Academy.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas, leading crews of more than 30. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
