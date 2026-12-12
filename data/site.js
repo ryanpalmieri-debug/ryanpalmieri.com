@@ -109,7 +109,8 @@ export const featuredProjects = [
     key: 'apcia',
     title: 'APCIA',
     caption: 'Creative',
-    destinationMode: 'static',
+    destinationMode: 'internal',
+    slug: 'apcia',
     art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
@@ -360,8 +361,8 @@ export const caseStudies = {
       alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset',
       watchLabel: 'Watch the spot on YouTube',
     },
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextSlug: 'round-up',
+    nextTitle: 'Round Up',
   },
   'round-up': {
     layout: 'brand',
@@ -373,8 +374,8 @@ export const caseStudies = {
     scope: 'Content',
     hero: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
     myRole: 'Project details, credits, and stills for Round Up are on the way.',
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
   },
   'quirq': {
     layout: 'brand',
@@ -443,10 +444,22 @@ export const caseStudies = {
         url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
         linkLabel: 'Read the recap',
       },
+      {
+        label: 'Claude and Antigravity agents build side by side on MagicPath',
+        note: 'MagicPath shared Quirq’s July demo with its audience.',
+        url: 'https://x.com/MagicPathAI/status/2080785405155143970',
+        linkLabel: 'See the post on X',
+      },
+      {
+        label: 'One-click MagicPath installer on Quirq',
+        note: 'MagicPath amplified the August launch alongside Quirq’s Codex sandbox template.',
+        url: 'https://x.com/MagicPathAI/status/2087827137961119768',
+        linkLabel: 'See the post on X',
+      },
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
-    nextSlug: 'gaia-brand-success-2025',
-    nextTitle: 'Gaia',
+    nextSlug: 'tesoro',
+    nextTitle: 'Tesoro',
   },
   'tesoro': {
     layout: 'brand',
@@ -557,8 +570,13 @@ export const caseStudies = {
         linkLabel: 'Visit plgenesis.com',
       },
     ],
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/devspot-plg-banner.webp', alt: 'Frontiers of Collaboration hackathon key art: $150,000+ in prizes, December 10, 2025 to March 31, 2026, over icy mountains under a glowing ring' },
+      { src: '/work/devspot-plg-moon.webp', alt: 'Campaign still: an astronaut leans back with hands behind the helmet on the lunar surface, looking toward Earth' },
+    ],
+    nextSlug: 'gaia-samsung',
+    nextTitle: 'Gaia × Samsung',
   },
   'money-talks': {
     layout: 'production',
@@ -582,8 +600,8 @@ export const caseStudies = {
           'The Las Vegas reality series returned in 2026. Its first two episodes have passed 3 million combined views on YouTube.',
       },
     ],
-    nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextSlug: 'apcia',
+    nextTitle: 'APCIA — Moments',
   },
   'gaia-brand-success-2025': {
     layout: 'brand',
@@ -638,16 +656,16 @@ export const caseStudies = {
       { src: '/work/gaia-token2049.png', alt: 'Gaia booth at TOKEN2049 with an illuminated logo wall, hanging plants, and a Living Knowledge Systems display', caption: 'TOKEN2049 booth' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
-    nextSlug: 'tesoro',
-    nextTitle: 'Tesoro',
+    nextSlug: 'quirq',
+    nextTitle: 'Quirq',
   },
   'dc-visionnaires': {
     layout: 'production',
     category: 'Production',
     title: 'DC’s Visionnaires',
-    intro: 'A branded content series about creators shaping the DC universe.',
+    intro: 'A documentary series about the artists behind DC Comics.',
     role: 'Creator & Showrunner',
-    scope: 'Branded content',
+    scope: 'Documentary series',
     hero: {
       kind: 'video',
       videoUrl: 'https://vimeo.com/431995868',
@@ -655,38 +673,161 @@ export const caseStudies = {
       alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode',
       watchLabel: 'Watch the film',
     },
-    myRole: 'I created DC’s Visionnaires and served as its showrunner.',
+    myRole:
+      'I created DC’s Visionnaires, a documentary series that explores the artists behind DC Comics, and served as its showrunner.',
     sections: [
       {
         heading: 'The series',
         body:
-          'The episode follows artist Jorge Jiménez, from his early ambitions to his work illustrating some of DC’s most recognizable characters.',
+          'Visionnaires goes behind the page with the people who draw DC’s heroes: where they come from, how they work, and what it took to get there. The first film premiered on DC Universe, DC’s streaming service.',
+      },
+      {
+        heading: 'Jorge Jiménez',
+        body:
+          'The nearly hour-long film follows Jorge Jiménez, the Spanish artist known for his work on Batman, from a remote village in Spain to drawing some of DC’s most recognizable characters. It covers his early struggles, his process at the drawing table, and his wish to draw his childhood hero, Superman, with interviews with his collaborators and friends.',
+      },
+      {
+        heading: 'On location',
+        body:
+          'We filmed in southern Spain, in the Granada region where Jiménez grew up, so the places that shaped him are part of the story.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'DC Universe to debut Visionnaires: Featuring Jorge Jiménez',
+        note: 'DC’s announcement of the premiere on DC Universe.',
+        url: 'https://www.dc.com/blog/2020/06/18/dc-universe-to-debut-visionnaires-featuring-jorge-jimenez',
+        linkLabel: 'Read on DC.com',
+      },
+      {
+        label: 'Batman artist Jorge Jiménez takes the spotlight',
+        note: 'GamesRadar on the documentary’s release.',
+        url: 'https://www.gamesradar.com/batman-artist-jorge-jimenez-will-take-the-spotlight-in-a-dc-universe-documentary',
+        linkLabel: 'Read on GamesRadar',
+      },
+    ],
+    nextSlug: 'revup-america',
+    nextTitle: 'RevUp America',
+  },
+  'generosity-water': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Generosity Water',
+    intro: 'Bringing Gaia’s verifiable AI into real-world water infrastructure through a partnership with Generosity™.',
+    role: 'Global Head of Marketing, Gaia',
+    scope: 'Partnership & Campaign',
+    period: 'Oct 2025',
+    hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
+    myRole:
+      'As Gaia’s Global Head of Marketing, I directed the campaign for its partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
+    sections: [
+      {
+        heading: 'The partner',
+        body:
+          'Generosity™ is a Los Angeles water company that began with a give-back model: bottle sales funded clean-water projects in Haiti, Uganda, Ghana, and Peru’s Amazon region. It ran plastic-free refill stations at the 2022 FIFA World Cup in Qatar, then grew into a water-intelligence company with connected home filtration, refill stations, and sensors.',
+      },
+      {
+        heading: 'The partnership',
+        body:
+          'Generosity integrated Gaia’s verifiable AI infrastructure into its Water Intelligence Operating System (WIOS), a data framework that connects smart hydration devices, refill stations, and environmental sensors to measure water quality, run predictive analytics, and deliver personalized insights. Running on Gaia keeps that data verifiable and private, owned by the people who create it rather than locked in a corporate cloud.',
+      },
+      {
+        heading: 'From water to data',
+        body:
+          'The campaign positioned the partnership as proof that AI can serve physical infrastructure, not just software. WIOS is built to bring together residential, environmental, and industrial data so utilities can measure water safety and predict quality issues, and it extends to Generosity’s Safe Water Hubs: schools and community centers powered by solar and atmospheric water generation.',
+      },
+    ],
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/generosity-field-test.webp', alt: 'A worker in a blue hard hat holds up two bottles side by side, one of cloudy water and one of clear water' },
+      { src: '/work/generosity-well.webp', alt: 'A girl pumps water at a community well surrounded by yellow jerry cans' },
+      { src: '/work/generosity-bottles.webp', alt: 'Five Generosity water bottles lined up against a teal wall' },
+      { src: '/work/generosity-wtr-hub.webp', alt: 'Generosity Home WTR HUB under-sink filtration unit with its smart faucet and alkaline filter cartridge' },
+    ],
+    coverage: [
+      {
+        label: 'Gaia × Generosity™ partner to power the future of intelligent hydration',
+        note: 'The partnership announcement, October 2025.',
+        url: 'https://generositywater.com/press-and-media/gaia-x-generosity-partner-to-power-the-future-of-intelligent-hydration',
+        linkLabel: 'Read the announcement',
+      },
+      {
+        label: 'Generosity Water',
+        note: 'Generosity’s water-intelligence products and funded projects.',
+        url: 'https://generositywater.com',
+        linkLabel: 'Visit generositywater.com',
+      },
+    ],
+    nextSlug: 'nike-swim',
+    nextTitle: 'Nike Swim',
+  },
+  'gaia-samsung': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Gaia × Samsung',
+    intro: 'Launching the Gaia AI Phone, a Samsung Galaxy S25 Edge that runs AI entirely on the device.',
+    role: 'Global Head of Marketing, Gaia',
+    scope: 'Product Launch',
+    period: 'Sep 2025',
+    hero: { kind: 'image', src: '/work/gaia-samsung-hero.webp', alt: 'Three phones running the Gaia AI assistant, showing staking, chat, and model selection screens' },
+    myRole:
+      'As Gaia’s Global Head of Marketing, I led the launch of the Gaia AI Phone, recasting on-device AI as a story about ownership, with the phone itself as the message.',
+    sections: [
+      {
+        heading: 'The product',
+        body:
+          'The Gaia AI Phone is built on Samsung’s Galaxy S25 Edge. AI runs locally through the Gaia AI Platform, so personal data stays on the device instead of going to remote servers, and each phone runs as a full Gaia network node that earns rewards for serving inference.',
+      },
+      {
+        heading: 'The story',
+        body:
+          'Most phone AI lives in someone else’s cloud. We positioned Gaia’s as AI you own: your agents belong to you, not a platform. The launch called it the world’s first smartphone designed for complete AI sovereignty.',
+      },
+      {
+        heading: 'The launch',
+        body:
+          'The phone launched in September 2025 as a controlled release of 1,000 units for early adopters in Korea and Hong Kong, with a live demo of on-device inference and network operations at Korea Blockchain Week. Launch partners EdenLayer, Roam, and Umy added AI gaming, eSIM data, and travel perks.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Gaia launches AI phone that runs entirely on-device',
+        note: 'The launch announcement, September 2, 2025.',
+        url: 'https://www.globenewswire.com/news-release/2025/09/02/3142653/0/en/gaia-launches-ai-phone-that-runs-entirely-on-device.html',
+        linkLabel: 'Read on GlobeNewswire',
+      },
+      {
+        label: 'Gaia launches AI phone that runs entirely on-device',
+        note: 'AiThority’s coverage of the launch.',
+        url: 'https://aithority.com/machine-learning/gaia-launches-ai-phone-that-runs-entirely-on-device/',
+        linkLabel: 'Read on AiThority',
+      },
+      {
+        label: 'A phone that puts AI in your hands, not the cloud',
+        note: 'Community coverage of the Galaxy S25 Edge Gaia Edition on Binance Square.',
+        url: 'https://www.binance.com/en-AE/square/post/30566673747282',
+        linkLabel: 'Read on Binance Square',
       },
     ],
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
   },
-  // generosity-water closes the loop back to quirq below
-  'generosity-water': {
-    layout: 'brand',
-    category: 'Brand & Marketing',
-    title: 'Generosity Water',
-    intro: 'Brand and campaign positioning for Gaia’s partnership with Generosity Water.',
-    role: 'Global Head of Marketing, Gaia',
-    scope: 'Brand & Campaigns',
-    period: '2025',
-    hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
-    myRole:
-      'As Gaia’s Global Head of Marketing, I directed the campaign for its 2025 partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
-    sections: [
-      {
-        heading: 'From Water to Data',
-        body:
-          'The campaign connected Generosity’s water infrastructure with Gaia’s AI network, framing a story about trusted data from the physical world.',
-      },
-    ],
-    nextSlug: 'quirq',
-    nextTitle: 'Quirq',
+  'apcia': {
+    layout: 'production',
+    category: 'Commercial',
+    title: 'APCIA — Moments',
+    intro: 'A 60-second spot for the American Property Casualty Insurance Association, set in the aftermath of a disaster.',
+    role: 'Creative',
+    scope: 'Commercial',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://vimeo.com/1254720732/88d64400a6',
+      poster: '/work/apcia-still.webp',
+      alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster',
+      watchLabel: 'Watch “Moments” on Vimeo',
+    },
+    nextSlug: 'dc-visionnaires',
+    nextTitle: 'DC’s Visionnaires',
   },
 }
 
