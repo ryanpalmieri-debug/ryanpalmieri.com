@@ -679,7 +679,7 @@ export const caseStudies = {
       {
         heading: 'The series',
         body:
-          'Visionnaires goes behind the page with the people who draw DC’s heroes: where they come from, how they work, and what it took to get there. The first film premiered on DC Universe, DC’s streaming service.',
+          'Visionnaires goes behind the page with the people who draw DC’s heroes: where they come from, how they work, and what it took to get there. The Jorge Jiménez film premiered on DC Universe, DC’s streaming service; the rest of the series was cancelled because of the pandemic.',
       },
       {
         heading: 'Jorge Jiménez',
@@ -771,7 +771,7 @@ export const caseStudies = {
     period: 'Sep 2025',
     hero: { kind: 'image', src: '/work/gaia-samsung-hero.webp', alt: 'Three phones running the Gaia AI assistant, showing staking, chat, and model selection screens' },
     myRole:
-      'As Gaia’s Global Head of Marketing, I led the launch of the Gaia AI Phone, recasting on-device AI as a story about ownership, with the phone itself as the message.',
+      'As Gaia’s Global Head of Marketing, I led the global marketing strategy for the Gaia AI Phone launch, recasting on-device AI as a story about ownership, with the phone itself as the message.',
     sections: [
       {
         heading: 'The product',
@@ -802,12 +802,6 @@ export const caseStudies = {
         url: 'https://aithority.com/machine-learning/gaia-launches-ai-phone-that-runs-entirely-on-device/',
         linkLabel: 'Read on AiThority',
       },
-      {
-        label: 'A phone that puts AI in your hands, not the cloud',
-        note: 'Community coverage of the Galaxy S25 Edge Gaia Edition on Binance Square.',
-        url: 'https://www.binance.com/en-AE/square/post/30566673747282',
-        linkLabel: 'Read on Binance Square',
-      },
     ],
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
@@ -826,6 +820,13 @@ export const caseStudies = {
       alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster',
       watchLabel: 'Watch “Moments” on Vimeo',
     },
+    sections: [
+      {
+        heading: 'The client',
+        body:
+          'The American Property Casualty Insurance Association (APCIA) is the primary national trade association for home, auto, and business insurers in the U.S. Its members include more than 1,200 insurance companies, and it works to protect a competitive private insurance market for consumers and insurers.',
+      },
+    ],
     nextSlug: 'dc-visionnaires',
     nextTitle: 'DC’s Visionnaires',
   },
