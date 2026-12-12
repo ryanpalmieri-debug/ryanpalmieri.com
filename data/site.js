@@ -160,7 +160,7 @@ export const featuredProjects = [
     caption: 'Producer',
     destinationMode: 'internal',
     slug: 'nike-swim',
-    art: { kind: 'image', src: '/work/nike-swim.png', alt: 'Two smiling swimmers in Nike swimsuits in front of a blue poolside wall' },
+    art: { kind: 'image', src: '/work/nike-swim-01.webp', alt: 'Two women in Nike swimwear lying together at the edge of a turquoise pool' },
   },
   {
     key: 'round-up',
@@ -296,7 +296,7 @@ export const about = {
     {
       label: 'Creative Leadership & Production',
       body:
-        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas, leading crews of more than 30. I take creative work from brief through launch, and I’m a member of the Television Academy.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
@@ -313,6 +313,38 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'nike-swim': {
+    layout: 'production',
+    category: 'Campaign',
+    title: 'Nike Swim',
+    intro: 'A Nike swimwear campaign cast with a real group of friends, shot poolside.',
+    role: 'Producer',
+    scope: 'Campaign production',
+    hero: { kind: 'image', src: '/work/nike-swim-01.webp', alt: 'Overhead shot of two women in Nike swimwear, one in a blue sports top and one in an orange Nike one-piece, lying together at the curved edge of a turquoise pool' },
+    myRole:
+      'I produced the campaign end to end: budget, crew, locations, talent, and contracts, from pre-production through delivery to Nike.',
+    sections: [
+      {
+        heading: 'The idea',
+        body:
+          'The cast is a real friendship group, including a queer couple, so the closeness in every frame is genuine. The campaign tells a story of inclusivity and empowerment through joy and connection, while meeting Nike’s brand standards.',
+      },
+      {
+        heading: 'The shoot',
+        body:
+          'A summer product shot in winter temperatures. The images balance wide, color-blocked frames built around the pool with close portraits, keeping the work grounded but aspirational.',
+      },
+    ],
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/nike-swim-02.webp', alt: 'Two friends laughing, one hugging the other from behind, in neon-green and pink Nike swimwear against a bright blue wall' },
+      { src: '/work/nike-swim-04.webp', alt: 'Two friends tilt their heads back laughing, in blue and pink Nike swim tops under a blue overhang' },
+      { src: '/work/nike-swim-03.webp', alt: 'Portrait of a woman in a neon-green Nike one-piece against blue wooden siding' },
+      { src: '/work/nike-swim-05.webp', alt: 'A woman in a black Nike logo-print one-piece lies along the pool edge, arms over her head' },
+    ],
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
   'revup-america': {
     layout: 'production',
     category: 'Content',

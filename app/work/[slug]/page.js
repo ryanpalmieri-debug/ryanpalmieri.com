@@ -173,7 +173,7 @@ function CaseBody({ cs }) {
         </div>
       )}
       {cs.gallery && cs.gallery.length > 0 && (
-        <div className="ed-case-gallery">
+        <div className={`ed-case-gallery${cs.galleryLayout === 'natural' ? ' ed-case-gallery--natural' : ''}`}>
           {cs.gallery.map((g) => (
             <figure key={g.src} className="ed-case-gallery-item">
               <img src={g.src} alt={g.alt} loading="lazy" />
@@ -299,6 +299,10 @@ function CaseStyles() {
         margin: 36px 0 8px;
       }
       .ed-case-gallery-item { margin: 0; }
+      .ed-case-gallery--natural { display: block; columns: 2; column-gap: 12px; }
+      .ed-case-gallery--natural .ed-case-gallery-item { break-inside: avoid; margin-bottom: 12px; }
+      .ed-case-gallery--natural .ed-case-gallery-item img,
+      .ed-case-gallery--natural .ed-case-gallery-item:last-child:nth-child(odd) img { aspect-ratio: auto; height: auto; }
       .ed-case-gallery-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
       .ed-case-gallery-item:last-child:nth-child(odd) img { aspect-ratio: 16 / 7; }
       .ed-case-gallery-item img {
@@ -312,6 +316,7 @@ function CaseStyles() {
       }
       @media (max-width: 700px) {
         .ed-case-gallery { grid-template-columns: 1fr; }
+        .ed-case-gallery--natural { columns: 1; }
       }
       .ed-case-result { padding: 28px 0 8px; }
       .ed-case-metric {
