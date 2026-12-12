@@ -32,13 +32,13 @@ export const home = {
     'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
-    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year' },
+    { metric: '+1,300%', label: 'Gaia network growth in one year, from 50K to 700K+ nodes' },
     { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
-    { metric: '10', label: 'Marketers on the global team I built at Gaia, across the US, Europe, and Asia' },
     { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '2,500', label: 'Tesoro community members in its first week, all organic' },
+    { metric: '4,000', label: 'Tesoro community members in its first week, all organic' },
     { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
     { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
+    { metric: '70+', label: 'Countries represented among PL_Genesis builders, who shipped 880 projects' },
     { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
   ],
 }
@@ -109,7 +109,8 @@ export const featuredProjects = [
     key: 'apcia',
     title: 'APCIA',
     caption: 'Creative',
-    destinationMode: 'static',
+    destinationMode: 'internal',
+    slug: 'apcia',
     art: { kind: 'image', src: '/work/apcia-still.webp', alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster' },
   },
   {
@@ -160,7 +161,7 @@ export const featuredProjects = [
     caption: 'Producer',
     destinationMode: 'internal',
     slug: 'nike-swim',
-    art: { kind: 'image', src: '/work/nike-swim.png', alt: 'Two smiling swimmers in Nike swimsuits in front of a blue poolside wall' },
+    art: { kind: 'image', src: '/work/nike-swim-01.webp', alt: 'Two women in Nike swimwear lying together at the edge of a turquoise pool' },
   },
   {
     key: 'round-up',
@@ -296,7 +297,7 @@ export const about = {
     {
       label: 'Creative Leadership & Production',
       body:
-        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas, leading crews of more than 30. I take creative work from brief through launch, and I’m a member of the Television Academy.',
+        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas. I take creative work from brief through launch, and I’m a member of the Television Academy.',
     },
   ],
   roles: [
@@ -313,6 +314,38 @@ export const about = {
  * layout: 'brand' (Brand & Marketing) | 'production'
  */
 export const caseStudies = {
+  'nike-swim': {
+    layout: 'production',
+    category: 'Campaign',
+    title: 'Nike Swim',
+    intro: 'A Nike swimwear campaign cast with a real group of friends, shot poolside.',
+    role: 'Producer',
+    scope: 'Campaign production',
+    hero: { kind: 'image', src: '/work/nike-swim-01.webp', alt: 'Overhead shot of two women in Nike swimwear, one in a blue sports top and one in an orange Nike one-piece, lying together at the curved edge of a turquoise pool' },
+    myRole:
+      'I produced the campaign end to end: budget, crew, locations, talent, and contracts, from pre-production through delivery to Nike.',
+    sections: [
+      {
+        heading: 'The idea',
+        body:
+          'The cast is a real friendship group, including a queer couple, so the closeness in every frame is genuine. The campaign tells a story of inclusivity and empowerment through joy and connection, while meeting Nike’s brand standards.',
+      },
+      {
+        heading: 'The shoot',
+        body:
+          'A summer product shot in winter temperatures. The images balance wide, color-blocked frames built around the pool with close portraits, keeping the work grounded but aspirational.',
+      },
+    ],
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/nike-swim-02.webp', alt: 'Two friends laughing, one hugging the other from behind, in neon-green and pink Nike swimwear against a bright blue wall' },
+      { src: '/work/nike-swim-04.webp', alt: 'Two friends tilt their heads back laughing, in blue and pink Nike swim tops under a blue overhang' },
+      { src: '/work/nike-swim-03.webp', alt: 'Portrait of a woman in a neon-green Nike one-piece against blue wooden siding' },
+      { src: '/work/nike-swim-05.webp', alt: 'A woman in a black Nike logo-print one-piece lies along the pool edge, arms over her head' },
+    ],
+    nextSlug: 'money-talks',
+    nextTitle: 'Money Talks',
+  },
   'revup-america': {
     layout: 'production',
     category: 'Content',
@@ -328,8 +361,8 @@ export const caseStudies = {
       alt: 'A girl on her father’s shoulders hangs an American flag from a house at sunset',
       watchLabel: 'Watch the spot on YouTube',
     },
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextSlug: 'round-up',
+    nextTitle: 'Round Up',
   },
   'round-up': {
     layout: 'brand',
@@ -341,8 +374,8 @@ export const caseStudies = {
     scope: 'Content',
     hero: { kind: 'image', src: '/work/round-up.webp', alt: 'Two landscapers in work uniforms talk on a lunch break, sitting on coolers on a suburban lawn' },
     myRole: 'Project details, credits, and stills for Round Up are on the way.',
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
   },
   'quirq': {
     layout: 'brand',
@@ -380,6 +413,11 @@ export const caseStudies = {
         body:
           'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
       },
+      {
+        heading: 'Partner integrations',
+        body:
+          'I led co-marketing for two Quirq integrations with MagicPath, the AI design canvas. In July, a live demo gave a Claude agent and an Antigravity agent the same brief on one MagicPath board and let them build side by side. In August, Quirq shipped a one-click MagicPath installer alongside a new template for running OpenAI Codex agents in a sandbox. MagicPath amplified both launches to its own audience.',
+      },
     ],
     coverage: [
       {
@@ -406,10 +444,22 @@ export const caseStudies = {
         url: 'https://nirvanalabs.io/blog/nirvana-labs-august-2026-recap',
         linkLabel: 'Read the recap',
       },
+      {
+        label: 'Claude and Antigravity agents build side by side on MagicPath',
+        note: 'MagicPath shared Quirq’s July demo with its audience.',
+        url: 'https://x.com/MagicPathAI/status/2080785405155143970',
+        linkLabel: 'See the post on X',
+      },
+      {
+        label: 'One-click MagicPath installer on Quirq',
+        note: 'MagicPath amplified the August launch alongside Quirq’s Codex sandbox template.',
+        url: 'https://x.com/MagicPathAI/status/2087827137961119768',
+        linkLabel: 'See the post on X',
+      },
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
-    nextSlug: 'gaia-brand-success-2025',
-    nextTitle: 'Gaia',
+    nextSlug: 'tesoro',
+    nextTitle: 'Tesoro',
   },
   'tesoro': {
     layout: 'brand',
@@ -426,7 +476,7 @@ export const caseStudies = {
     myRole:
       'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     stats: [
-      { metric: '0 → 2,500', label: 'Community members in the first week, all organic' },
+      { metric: '0 → 4,000', label: 'Community members in the first week, all organic' },
       { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
       { metric: '3.8%', label: 'Engagement rate on X over the same period' },
     ],
@@ -520,8 +570,13 @@ export const caseStudies = {
         linkLabel: 'Visit plgenesis.com',
       },
     ],
-    nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/devspot-plg-banner.webp', alt: 'Frontiers of Collaboration hackathon key art: $150,000+ in prizes, December 10, 2025 to March 31, 2026, over icy mountains under a glowing ring' },
+      { src: '/work/devspot-plg-moon.webp', alt: 'Campaign still: an astronaut leans back with hands behind the helmet on the lunar surface, looking toward Earth' },
+    ],
+    nextSlug: 'gaia-samsung',
+    nextTitle: 'Gaia × Samsung',
   },
   'money-talks': {
     layout: 'production',
@@ -537,16 +592,16 @@ export const caseStudies = {
       alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
-    myRole: 'I produced Money Talks: New Era.',
+    myRole: 'Producer',
     sections: [
       {
         heading: 'The series',
         body:
-          'The Las Vegas reality series returned in 2026. Its first two episodes have passed 3 million combined views on YouTube.',
+          'Money Talks: New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
       },
     ],
-    nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextSlug: 'apcia',
+    nextTitle: 'APCIA — Moments',
   },
   'gaia-brand-success-2025': {
     layout: 'brand',
@@ -561,7 +616,7 @@ export const caseStudies = {
       'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
     stats: [
       { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
-      { metric: '10', label: 'Marketers on the global team I built, across the US, Europe, and Asia' },
+      { metric: '5 mo.', label: 'From Creative Director to Global Head of Marketing' },
       { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
       { metric: '111+', label: 'Partnerships and integrations in one year' },
     ],
@@ -601,16 +656,16 @@ export const caseStudies = {
       { src: '/work/gaia-token2049.png', alt: 'Gaia booth at TOKEN2049 with an illuminated logo wall, hanging plants, and a Living Knowledge Systems display', caption: 'TOKEN2049 booth' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
-    nextSlug: 'tesoro',
-    nextTitle: 'Tesoro',
+    nextSlug: 'quirq',
+    nextTitle: 'Quirq',
   },
   'dc-visionnaires': {
     layout: 'production',
     category: 'Production',
     title: 'DC’s Visionnaires',
-    intro: 'A branded content series about creators shaping the DC universe.',
+    intro: 'A documentary series about the artists behind DC Comics.',
     role: 'Creator & Showrunner',
-    scope: 'Branded content',
+    scope: 'Documentary series',
     hero: {
       kind: 'video',
       videoUrl: 'https://vimeo.com/431995868',
@@ -618,38 +673,162 @@ export const caseStudies = {
       alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode',
       watchLabel: 'Watch the film',
     },
-    myRole: 'I created DC’s Visionnaires and served as its showrunner.',
+    myRole:
+      'I created DC’s Visionnaires, a documentary series that explores the artists behind DC Comics, and served as its showrunner.',
     sections: [
       {
         heading: 'The series',
         body:
-          'The episode follows artist Jorge Jiménez, from his early ambitions to his work illustrating some of DC’s most recognizable characters.',
+          'Visionnaires goes behind the page with the people who draw DC’s heroes: where they come from, how they work, and what it took to get there. The Jorge Jiménez film premiered on DC Universe, DC’s streaming service; the rest of the series was cancelled because of the pandemic.',
+      },
+      {
+        heading: 'Jorge Jiménez',
+        body:
+          'The nearly hour-long film follows Jorge Jiménez, the Spanish artist known for his work on Batman, from a remote village in Spain to drawing some of DC’s most recognizable characters. It covers his early struggles, his process at the drawing table, and his wish to draw his childhood hero, Superman, with interviews with his collaborators and friends.',
+      },
+      {
+        heading: 'On location',
+        body:
+          'We filmed in southern Spain, in the Granada region where Jiménez grew up, so the places that shaped him are part of the story.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'DC Universe to debut Visionnaires: Featuring Jorge Jiménez',
+        note: 'DC’s announcement of the premiere on DC Universe.',
+        url: 'https://www.dc.com/blog/2020/06/18/dc-universe-to-debut-visionnaires-featuring-jorge-jimenez',
+        linkLabel: 'Read on DC.com',
+      },
+      {
+        label: 'Batman artist Jorge Jiménez takes the spotlight',
+        note: 'GamesRadar on the documentary’s release.',
+        url: 'https://www.gamesradar.com/batman-artist-jorge-jimenez-will-take-the-spotlight-in-a-dc-universe-documentary',
+        linkLabel: 'Read on GamesRadar',
+      },
+    ],
+    nextSlug: 'revup-america',
+    nextTitle: 'RevUp America',
+  },
+  'generosity-water': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Generosity Water',
+    intro: 'Bringing Gaia’s verifiable AI into real-world water infrastructure through a partnership with Generosity™.',
+    role: 'Global Head of Marketing, Gaia',
+    scope: 'Partnership & Campaign',
+    period: 'Oct 2025',
+    hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
+    myRole:
+      'As Gaia’s Global Head of Marketing, I directed the campaign for its partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
+    sections: [
+      {
+        heading: 'The partner',
+        body:
+          'Generosity™ is a Los Angeles water company that began with a give-back model: bottle sales funded clean-water projects in Haiti, Uganda, Ghana, and Peru’s Amazon region. It ran plastic-free refill stations at the 2022 FIFA World Cup in Qatar, then grew into a water-intelligence company with connected home filtration, refill stations, and sensors.',
+      },
+      {
+        heading: 'The partnership',
+        body:
+          'Generosity integrated Gaia’s verifiable AI infrastructure into its Water Intelligence Operating System (WIOS), a data framework that connects smart hydration devices, refill stations, and environmental sensors to measure water quality, run predictive analytics, and deliver personalized insights. Running on Gaia keeps that data verifiable and private, owned by the people who create it rather than locked in a corporate cloud.',
+      },
+      {
+        heading: 'From water to data',
+        body:
+          'The campaign positioned the partnership as proof that AI can serve physical infrastructure, not just software. WIOS is built to bring together residential, environmental, and industrial data so utilities can measure water safety and predict quality issues, and it extends to Generosity’s Safe Water Hubs: schools and community centers powered by solar and atmospheric water generation.',
+      },
+    ],
+    galleryLayout: 'natural',
+    gallery: [
+      { src: '/work/generosity-field-test.webp', alt: 'A worker in a blue hard hat holds up two bottles side by side, one of cloudy water and one of clear water' },
+      { src: '/work/generosity-well.webp', alt: 'A girl pumps water at a community well surrounded by yellow jerry cans' },
+      { src: '/work/generosity-bottles.webp', alt: 'Five Generosity water bottles lined up against a teal wall' },
+      { src: '/work/generosity-wtr-hub.webp', alt: 'Generosity Home WTR HUB under-sink filtration unit with its smart faucet and alkaline filter cartridge' },
+    ],
+    coverage: [
+      {
+        label: 'Gaia × Generosity™ partner to power the future of intelligent hydration',
+        note: 'The partnership announcement, October 2025.',
+        url: 'https://generositywater.com/press-and-media/gaia-x-generosity-partner-to-power-the-future-of-intelligent-hydration',
+        linkLabel: 'Read the announcement',
+      },
+      {
+        label: 'Generosity Water',
+        note: 'Generosity’s water-intelligence products and funded projects.',
+        url: 'https://generositywater.com',
+        linkLabel: 'Visit generositywater.com',
+      },
+    ],
+    nextSlug: 'nike-swim',
+    nextTitle: 'Nike Swim',
+  },
+  'gaia-samsung': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: 'Gaia × Samsung',
+    intro: 'Launching the Gaia AI Phone, a Samsung Galaxy S25 Edge that runs AI entirely on the device.',
+    role: 'Global Head of Marketing, Gaia',
+    scope: 'Product Launch',
+    period: 'Sep 2025',
+    hero: { kind: 'image', src: '/work/gaia-samsung-hero.webp', alt: 'Three phones running the Gaia AI assistant, showing staking, chat, and model selection screens' },
+    myRole:
+      'As Gaia’s Global Head of Marketing, I led the global marketing strategy for the Gaia AI Phone launch, recasting on-device AI as a story about ownership, with the phone itself as the message.',
+    sections: [
+      {
+        heading: 'The product',
+        body:
+          'The Gaia AI Phone is built on Samsung’s Galaxy S25 Edge. AI runs locally through the Gaia AI Platform, so personal data stays on the device instead of going to remote servers, and each phone runs as a full Gaia network node that earns rewards for serving inference.',
+      },
+      {
+        heading: 'The story',
+        body:
+          'Most phone AI lives in someone else’s cloud. We positioned Gaia’s as AI you own: your agents belong to you, not a platform. The launch called it the world’s first smartphone designed for complete AI sovereignty.',
+      },
+      {
+        heading: 'The launch',
+        body:
+          'The phone launched in September 2025 as a controlled release of 1,000 units for early adopters in Korea and Hong Kong, with a live demo of on-device inference and network operations at Korea Blockchain Week. Launch partners EdenLayer, Roam, and Umy added AI gaming, eSIM data, and travel perks.',
+      },
+    ],
+    coverage: [
+      {
+        label: 'Gaia launches AI phone that runs entirely on-device',
+        note: 'The launch announcement, September 2, 2025.',
+        url: 'https://www.globenewswire.com/news-release/2025/09/02/3142653/0/en/gaia-launches-ai-phone-that-runs-entirely-on-device.html',
+        linkLabel: 'Read on GlobeNewswire',
+      },
+      {
+        label: 'Gaia launches AI phone that runs entirely on-device',
+        note: 'AiThority’s coverage of the launch.',
+        url: 'https://aithority.com/machine-learning/gaia-launches-ai-phone-that-runs-entirely-on-device/',
+        linkLabel: 'Read on AiThority',
       },
     ],
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
   },
-  // generosity-water closes the loop back to quirq below
-  'generosity-water': {
-    layout: 'brand',
-    category: 'Brand & Marketing',
-    title: 'Generosity Water',
-    intro: 'Brand and campaign positioning for Gaia’s partnership with Generosity Water.',
-    role: 'Global Head of Marketing, Gaia',
-    scope: 'Brand & Campaigns',
-    period: '2025',
-    hero: { kind: 'image', src: '/work/generosity-water-cms.jpg', alt: 'Gaia and Generosity Water emblems side by side over a dark water texture' },
-    myRole:
-      'As Gaia’s Global Head of Marketing, I directed the campaign for its 2025 partnership with Generosity™, shaping the story around water infrastructure and data — “AI for the world, not just the web.”',
+  'apcia': {
+    layout: 'production',
+    category: 'Commercial',
+    title: 'APCIA — Moments',
+    intro: 'A 60-second spot for the American Property Casualty Insurance Association, set in the aftermath of a disaster.',
+    role: 'Creative',
+    scope: 'Commercial',
+    hero: {
+      kind: 'video',
+      videoUrl: 'https://vimeo.com/1254720732/88d64400a6',
+      poster: '/work/apcia-still.webp',
+      alt: 'A man with a clipboard speaks with a woman in overalls in front of a debris field after a disaster',
+      watchLabel: 'Watch “Moments” on Vimeo',
+    },
     sections: [
       {
-        heading: 'From Water to Data',
+        heading: 'The client',
         body:
-          'The campaign connected Generosity’s water infrastructure with Gaia’s AI network, framing a story about trusted data from the physical world.',
+          'The American Property Casualty Insurance Association (APCIA) is the primary national trade association for home, auto, and business insurers in the U.S. Its members include more than 1,200 insurance companies, and it works to protect a competitive private insurance market for consumers and insurers.',
       },
     ],
-    nextSlug: 'quirq',
-    nextTitle: 'Quirq',
+    nextSlug: 'dc-visionnaires',
+    nextTitle: 'DC’s Visionnaires',
   },
 }
 
