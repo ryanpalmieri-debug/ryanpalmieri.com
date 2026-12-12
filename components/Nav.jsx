@@ -21,12 +21,6 @@ export default function Nav() {
             <span className="ed-brand-name">Ryan Palmieri</span>
           </Link>
 
-          <Link href="/#lets-talk" className="ed-status" aria-label="Open to CMO and fractional roles — let’s talk">
-            <span className="ed-status-dot" aria-hidden="true" />
-            <span className="ed-status-long">Open to CMO &amp; fractional roles</span>
-            <span className="ed-status-short" aria-hidden="true">Open to roles</span>
-          </Link>
-
           <nav aria-label="Primary" className="ed-nav-desktop">
             {LINKS.map((l) => {
               const active = l.match && (pathname === l.match || pathname?.startsWith(l.match + '/'))
@@ -87,33 +81,6 @@ export default function Nav() {
           white-space: nowrap;
         }
         .ed-nav-desktop { display: flex; align-items: center; gap: 28px; }
-        .ed-status {
-          display: inline-flex; align-items: center; gap: 9px;
-          font-family: var(--font-mono); font-size: 11px; font-weight: 500;
-          letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
-          color: var(--ink-strong); text-decoration: none;
-          padding: 6px 11px 6px 10px; border: 1px solid var(--rule); border-radius: 999px;
-          transition: border-color 250ms ease, background 250ms ease;
-        }
-        .ed-status:hover, .ed-status:focus-visible { border-color: var(--ink-strong); }
-        .ed-status-dot {
-          width: 7px; height: 7px; border-radius: 50%; background: #1f9d55; flex: 0 0 auto;
-          box-shadow: 0 0 0 0 rgba(31,157,85,0.5); animation: ed-status-pulse 2.4s ease-out infinite;
-        }
-        @keyframes ed-status-pulse {
-          0% { box-shadow: 0 0 0 0 rgba(31,157,85,0.45); }
-          70% { box-shadow: 0 0 0 7px rgba(31,157,85,0); }
-          100% { box-shadow: 0 0 0 0 rgba(31,157,85,0); }
-        }
-        .ed-status-short { display: none; }
-        @media (max-width: 1100px) {
-          .ed-status-long { display: none; }
-          .ed-status-short { display: inline; }
-        }
-        @media (max-width: 420px) {
-          .ed-status { padding: 5px 9px; font-size: 10px; letter-spacing: 0.06em; }
-        }
-        @media (prefers-reduced-motion: reduce) { .ed-status-dot { animation: none; } }
         .ed-nav-right { margin-left: auto; }
         .ed-nav-link {
           position: relative;
