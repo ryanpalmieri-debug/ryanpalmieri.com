@@ -592,12 +592,12 @@ export const caseStudies = {
       alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
-    myRole: 'I produced Money Talks: New Era.',
+    myRole: 'Producer',
     sections: [
       {
         heading: 'The series',
         body:
-          'The Las Vegas reality series returned in 2026. Its first two episodes have passed 3 million combined views on YouTube.',
+          'Money Talks: New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
       },
     ],
     nextSlug: 'apcia',
