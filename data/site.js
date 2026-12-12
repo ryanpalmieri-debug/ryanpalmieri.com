@@ -412,6 +412,11 @@ export const caseStudies = {
         body:
           'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
       },
+      {
+        heading: 'Partner integrations',
+        body:
+          'I led co-marketing for two Quirq integrations with MagicPath, the AI design canvas. In July, a live demo gave a Claude agent and an Antigravity agent the same brief on one MagicPath board and let them build side by side. In August, Quirq shipped a one-click MagicPath installer alongside a new template for running OpenAI Codex agents in a sandbox. MagicPath amplified both launches to its own audience.',
+      },
     ],
     coverage: [
       {
