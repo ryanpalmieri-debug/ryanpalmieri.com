@@ -56,7 +56,7 @@ function CaseHeader({ cs }) {
         <span className="ed-case-category">{cs.category}</span>
       </div>
       <h1 className="ed-case-title">{cs.title}</h1>
-      <p className="ed-case-intro">{cs.intro}</p>
+      {cs.intro && <p className="ed-case-intro">{cs.intro}</p>}
       <div className="ed-case-meta">
         <div>
           <span className="ed-case-meta-label">Role</span>

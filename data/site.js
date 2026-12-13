@@ -369,7 +369,6 @@ export const caseStudies = {
     layout: 'production',
     category: 'Commercial',
     title: 'Round Up',
-    intro: 'A 60-second spot set on a landscaping crew’s lunch break.',
     role: 'Producer',
     scope: 'Commercial',
     hero: {
