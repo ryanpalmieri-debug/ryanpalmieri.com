@@ -8,6 +8,7 @@ export const revalidate = 10
 export const metadata = {
   title: 'Work — Ryan Palmieri',
   description: 'Brand, marketing, television, and commercial work by Ryan Palmieri.',
+  alternates: { canonical: '/work' },
 }
 
 async function getArchiveWorks() {

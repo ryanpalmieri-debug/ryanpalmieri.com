@@ -266,7 +266,7 @@ export function LogoMarquee() {
   )
 }
 
-export function LetsTalk({ status, email }) {
+export function LetsTalk({ status, email, calendly }) {
   return (
     <section className="ed-talk" id="lets-talk" aria-labelledby="talk-heading">
       <div className="ed-container">
@@ -280,6 +280,12 @@ export function LetsTalk({ status, email }) {
           {status && (
             <p className="ed-talk-status"><span className="ed-talk-dot" aria-hidden="true" />{status}</p>
           )}
+          <p className="ed-talk-actions">
+            {calendly && (
+              <a href={calendly} target="_blank" rel="noopener noreferrer" className="ed-link ed-talk-book">Book a 30-minute call ↗</a>
+            )}
+            <a href={`mailto:${email}`} className="ed-link ed-talk-email">{email}</a>
+          </p>
         </div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
@@ -322,7 +328,8 @@ export function LetsTalk({ status, email }) {
           animation: ed-talk-pulse 2.4s ease-in-out infinite;
         }
         @keyframes ed-talk-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-        .ed-talk-email { font-size: 17px; font-weight: 500; }
+        .ed-talk-actions { margin: 0; display: flex; gap: 12px 28px; flex-wrap: wrap; align-items: baseline; }
+        .ed-talk-book, .ed-talk-email { font-size: 17px; font-weight: 500; }
         @media (prefers-reduced-motion: reduce) {
           .ed-talk-dot { animation: none; }
           .ed-talk-arrow, .ed-talk-link::after { transition: none; }

@@ -30,10 +30,14 @@ export async function generateMetadata({ params }) {
     return {
       title: `${cs.title} — Ryan Palmieri`,
       description: cs.intro,
+      alternates: { canonical: `/work/${params.slug}` },
     }
   }
   const w = staticWorks.find((x) => x.slug === params.slug)
-  return { title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri' }
+  return {
+    title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri',
+    alternates: { canonical: `/work/${params.slug}` },
+  }
 }
 
 function ExternalArrow({ size = 11 }) {
@@ -52,7 +56,7 @@ function CaseHeader({ cs }) {
         <span className="ed-case-category">{cs.category}</span>
       </div>
       <h1 className="ed-case-title">{cs.title}</h1>
-      <p className="ed-case-intro">{cs.intro}</p>
+      {cs.intro && <p className="ed-case-intro">{cs.intro}</p>}
       <div className="ed-case-meta">
         <div>
           <span className="ed-case-meta-label">Role</span>

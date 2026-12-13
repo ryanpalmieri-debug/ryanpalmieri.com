@@ -1,6 +1,6 @@
 import { site } from '../../data/site'
 
-export const metadata = { title: 'Contact — Ryan Palmieri' }
+export const metadata = { title: 'Contact — Ryan Palmieri', alternates: { canonical: '/contact' } }
 
 export default function ContactPage() {
   return (
@@ -14,9 +14,14 @@ export default function ContactPage() {
         <p style={{ margin: '0 0 28px', maxWidth: 640, fontSize: 19, lineHeight: 1.6, color: 'var(--ink)' }}>
           {site.availability}
         </p>
-        <a href={`mailto:${site.email}`} className="ed-link" style={{ fontSize: 20, fontWeight: 500 }}>
-          {site.email}
-        </a>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 36px', alignItems: 'baseline' }}>
+          <a href={site.calendly} target="_blank" rel="noopener noreferrer" className="ed-link" style={{ fontSize: 20, fontWeight: 500 }}>
+            Book a 30-minute call ↗
+          </a>
+          <a href={`mailto:${site.email}`} className="ed-link" style={{ fontSize: 20, fontWeight: 500 }}>
+            {site.email}
+          </a>
+        </div>
       </section>
     </main>
   )

@@ -4,6 +4,21 @@ import Footer from '../components/Footer'
 import ScrollProgress from '../components/ScrollProgress'
 import RevealObserver from '../components/RevealObserver'
 import GoogleAnalytics from '../components/GoogleAnalytics'
+import { site, home } from '../data/site'
+
+// Tells search engines who the site is about (name, title, location, profiles).
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: site.name,
+  url: 'https://www.ryanpalmieri.com',
+  image: 'https://www.ryanpalmieri.com/headshot.png',
+  jobTitle: 'Brand & Marketing Leader',
+  description: home.positioning,
+  knowsAbout: home.disciplines,
+  address: { '@type': 'PostalAddress', addressLocality: 'Los Angeles', addressRegion: 'CA', addressCountry: 'US' },
+  sameAs: [site.linkedin],
+}
 
 export const metadata = {
   metadataBase: new URL('https://www.ryanpalmieri.com'),
@@ -12,8 +27,10 @@ export const metadata = {
     "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   icons: {
     icon: [
+      { url: '/favicon.ico', sizes: '16x16 32x32 48x48' },
       { url: '/icon.png', type: 'image/png', sizes: '64x64' },
     ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
   },
   openGraph: {
     title: 'Ryan Palmieri — Brand & Marketing Leader',
@@ -52,6 +69,10 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ScrollProgress />
         <RevealObserver />
         <Nav />
