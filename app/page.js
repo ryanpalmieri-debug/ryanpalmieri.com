@@ -10,6 +10,7 @@ export const metadata = {
   title: 'Ryan Palmieri — Brand & Marketing Leader',
   description:
     'Storyteller building brands and marketing engines for the machine age. Marketing leadership, brand strategy, go-to-market, and creative direction. Los Angeles · Former Global Head of Marketing at Gaia.',
+  alternates: { canonical: '/' },
 }
 
 export default async function HomePage() {
@@ -20,7 +21,7 @@ export default async function HomePage() {
       <MetricsBand results={home.results} />
       <LogoMarquee />
       <WorkList projects={projects} columns={workColumns} />
-      <LetsTalk status={home.status} email={site.email} />
+      <LetsTalk status={home.status} email={site.email} calendly={site.calendly} />
       <AboutSection />
     </main>
   )

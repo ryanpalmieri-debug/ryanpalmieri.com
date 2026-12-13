@@ -12,6 +12,7 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_ID || ''
  *  - contact_click   (any mailto link: Let's talk, Contact, status pill)
  *  - resume_download (the résumé PDF)
  *  - linkedin_click  (LinkedIn profile)
+ *  - book_call_click (Calendly booking link)
  * Page views, scroll depth and other outbound clicks come from GA4's enhanced measurement.
  */
 export default function GoogleAnalytics() {
@@ -27,6 +28,8 @@ export default function GoogleAnalytics() {
         window.gtag('event', 'contact_click', { link_location: location })
       } else if (href.endsWith('.pdf')) {
         window.gtag('event', 'resume_download', { link_location: location })
+      } else if (href.includes('calendly.com')) {
+        window.gtag('event', 'book_call_click', { link_location: location })
       } else if (href.includes('linkedin.com')) {
         window.gtag('event', 'linkedin_click', { link_location: location })
       }

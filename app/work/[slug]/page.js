@@ -30,10 +30,14 @@ export async function generateMetadata({ params }) {
     return {
       title: `${cs.title} — Ryan Palmieri`,
       description: cs.intro,
+      alternates: { canonical: `/work/${params.slug}` },
     }
   }
   const w = staticWorks.find((x) => x.slug === params.slug)
-  return { title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri' }
+  return {
+    title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri',
+    alternates: { canonical: `/work/${params.slug}` },
+  }
 }
 
 function ExternalArrow({ size = 11 }) {
