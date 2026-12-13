@@ -218,10 +218,12 @@ export function MetricsBand({ results }) {
 }
 
 const MARQUEE_LOGOS = [
-  'sony.png', 'nike.png', 'OKX.png', 'ens.png', 'fc.png', 'io.png',
-  'evm.png', 'linea.png', 'PL.png', 'DS.png', 'XO.png', 'gen.png',
-  'gaia.png', 'intuition.png', 'recall.png', 'kettle.png', 'FXPX.png',
-  'syn.png', 'moonpay.png', '9dcc.png',
+  'nike.png', 'sony.png', 'dc.png', 'wb.png', 'adidas.png', 'samsung.png',
+  'openai.png', 'apcia.png', 'OKX.png', 'base.png', 'PL.png', 'fc.png',
+  'storacha.png', 'DS.png', 'lit.png', 'gaia.png', 'gen.png', 'tesoro.png',
+  'XO.png', 'magicpath.png', 'nirvana.png', 'vana.png', 'collabland.png', 'ens.png',
+  'io.png', 'evm.png', 'linea.png', 'moonpay.png', 'intuition.png', 'recall.png',
+  'kettle.png', 'FXPX.png', 'syn.png', '9dcc.png',
 ]
 
 export function LogoMarquee() {
@@ -246,6 +248,7 @@ export function LogoMarquee() {
           mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
         }
         .ed-marquee-track {
+          animation-duration: 54s;
           display: flex; align-items: center; gap: 64px;
           white-space: nowrap; width: max-content;
         }
