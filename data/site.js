@@ -811,12 +811,12 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: '4K Protocol',
-    intro: 'Brand and go-to-market for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
-    role: 'Director of Brand Marketing & Creative',
-    scope: 'Brand & Go-to-Market',
+    intro: 'I led marketing and brand for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
+    role: 'Director of Brand Marketing & GTM',
+    scope: 'Marketing, Brand & Go-to-Market',
     hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
     myRole:
-      'I wrote 4K’s positioning and messaging, built its visual system, and directed the creative and sales materials for collectors, brands and institutions.',
+      'I ran marketing and brand at 4K. I set the strategy, owned positioning and go-to-market, led the rebrand, and ran the campaigns and sales story that took 4K to collectors, brands and institutions.',
     sections: [
       {
         heading: 'The situation',
@@ -831,11 +831,12 @@ export const caseStudies = {
       {
         heading: 'What I did',
         items: [
-          'Wrote the positioning and messaging.',
-          'Built the visual system in Figma: the blue and white identity used across the 2023 decks and product screens.',
-          'Designed a campaign framework that explained token ownership to people who had never held a crypto wallet.',
-          'Directed creative for two audiences: collectors and institutions.',
-          'Built the sales decks that walked brands and institutional buyers through custody, ownership and redemption.',
+          'Set the marketing and brand strategy, and the go-to-market plan for three audiences: collectors, brands and institutions.',
+          'Owned positioning and messaging, and moved the company from protocol language to the asset and the vault.',
+          'Led the rebrand from the dark, protocol-first 2022 look to the blue and white identity used across the 2023 decks, product and channels.',
+          'Ran launches and campaigns, including the framework that explained token ownership to people who had never held a crypto wallet.',
+          'Built the sales story and decks the company used with brands and institutional buyers, covering custody, ownership and redemption.',
+          'Led the marketing team and creative partners, and set priorities across brand, content, social and partnerships.',
         ],
       },
       {
