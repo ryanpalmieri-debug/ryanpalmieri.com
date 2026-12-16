@@ -1,5 +1,5 @@
 import ProjectTile from '../../components/ProjectTile'
-import { featuredProjects, featuredSlugs } from '../../data/site'
+import { featuredProjects, featuredSlugs, caseStudies } from '../../data/site'
 import { works as staticWorks } from '../../data/works'
 import { client } from '../../lib/sanity/client'
 import { worksQuery } from '../../lib/sanity/queries'
@@ -26,10 +26,10 @@ export default async function WorkPage() {
   const archiveTiles = archive.map((w) => ({
     key: w.slug,
     title: w.title,
-    caption: w.role || w.category || w.client || '',
+    caption: caseStudies[w.slug]?.role || w.role || w.category || w.client || '',
     destinationMode: 'internal',
     slug: w.slug,
-    art: { kind: 'image', src: w.thumbnail, alt: w.title },
+    art: caseStudies[w.slug]?.tile || { kind: 'image', src: w.thumbnail, alt: w.title },
   }))
 
   return (

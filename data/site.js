@@ -814,6 +814,7 @@ export const caseStudies = {
     intro: 'I led marketing and brand for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
     role: 'Director of Brand Marketing & GTM',
     scope: 'Marketing, Brand & Go-to-Market',
+    tile: { kind: 'field', src: '/work/4k-logo.webp', bg: '#0E36FF', logoWidth: 'auto', logoHeight: '62%', alt: '4K logo' },
     hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
     myRole:
       'I led marketing and brand at 4K. I owned the strategy, positioning, go-to-market and rebrand, and led the team and partners who took it to market.',
