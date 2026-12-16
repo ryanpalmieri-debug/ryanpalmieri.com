@@ -816,33 +816,57 @@ export const caseStudies = {
     scope: 'Marketing, Brand & Go-to-Market',
     hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
     myRole:
-      'I ran marketing and brand at 4K. I set the strategy, owned positioning and go-to-market, led the rebrand, and ran the campaigns and sales story that took 4K to collectors, brands and institutions.',
+      'I led marketing and brand at 4K. I owned the strategy, positioning, go-to-market and rebrand, and led the team and partners who took it to market.',
+    stats: [
+      { metric: '$5M → $10M+', label: 'Assets held in the 4K vault, July 2022 to March 2023, per company decks' },
+      { metric: '1:1', label: 'Every NFT backed by a real item in an insured vault, redeemable at any time' },
+      { metric: '3', label: 'Audiences in one go-to-market plan: collectors, brands and institutions' },
+    ],
     sections: [
       {
-        heading: 'The situation',
+        heading: 'The challenge',
         body:
-          '4K turned physical collectibles into NFTs. Each token was backed one-to-one by an item in an insured vault, and the holder could redeem it for the real thing at any time. Our 2022 materials led with how the protocol worked: guardians, oracles, validators and token mechanics. The people we needed to win, collectors, brands and institutions, cared about what they were buying, not how it worked.',
+          '4K turned physical collectibles into NFTs. Each token was backed one-to-one by an item in an insured vault, and the holder could redeem it for the real thing at any time. It was a new kind of ownership, and the company was explaining it the hard way: the 2022 materials led with guardians, oracles, validators and token mechanics. The people 4K needed to win were collectors, brands and institutions. They cared about what they were buying, not how the protocol worked.',
       },
       {
-        heading: 'The decision',
+        heading: 'The insight',
         body:
-          'I started with one question: what would make someone buy a watch they have never held? The answer was certainty. The item is what it claims to be, its history can be checked, and you can redeem it whenever you want. So we led with the asset and the vault, and moved the protocol language behind them.',
+          'I started with one question: what would make someone buy a watch they have never held? The answer was certainty. The item is real, its history can be checked, it is insured, and you can take it home whenever you want. Every message had to earn that certainty.',
       },
       {
-        heading: 'What I did',
+        heading: 'The strategy',
+        body:
+          'We stopped selling the protocol and started selling the asset. The item, the vault and the right to redeem came first, and the technology became the proof instead of the pitch. Each audience got its own reason to care:',
         items: [
-          'Set the marketing and brand strategy, and the go-to-market plan for three audiences: collectors, brands and institutions.',
-          'Owned positioning and messaging, and moved the company from protocol language to the asset and the vault.',
-          'Led the rebrand from the dark, protocol-first 2022 look to the blue and white identity used across the 2023 decks, product and channels.',
-          'Ran launches and campaigns, including the framework that explained token ownership to people who had never held a crypto wallet.',
-          'Built the sales story and decks the company used with brands and institutional buyers, covering custody, ownership and redemption.',
-          'Led the marketing team and creative partners, and set priorities across brand, content, social and partnerships.',
+          'Collectors: own a grail without storing it, and trade it in seconds.',
+          'Brands: turn a product drop into a digital title that follows every item.',
+          'Institutions: hold and borrow against real assets with clear custody.',
         ],
       },
       {
-        heading: 'What changed',
+        heading: 'The rebrand',
         body:
-          'Assets in 4K’s Delaware vault passed $10 million by March 2023, up from more than $5 million in July 2022, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. For 9dcc’s first drop, 4K minted an NFT for every physical shirt and held the shirts in the vault. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade.',
+          'I led the move from the dark, space-themed 2022 look to a clean blue and white identity under the line “All The World’s Assets On-Chain.” The new system put the item at the center of every screen and slide, and carried across the product, the channels and every deck the company used in 2023.',
+      },
+      {
+        heading: 'Going to market',
+        body:
+          'Most buyers had never held a crypto wallet, so the campaigns explained ownership in plain steps: send in the item, the vault checks and insures it, and you get the NFT. Launches like 9dcc’s first drop showed it working, with an NFT minted for every physical shirt and the shirts held in the vault.',
+      },
+      {
+        heading: 'Selling to brands and institutions',
+        body:
+          'I built the sales story and decks the company used with brands and institutional buyers. They walked a buyer through custody, ownership and redemption, and used real cases like 9dcc and Uniswap’s Unisocks to show what tokenized merch could do.',
+      },
+      {
+        heading: 'Leading the team',
+        body:
+          'I led the marketing team and creative partners, set priorities across brand, content, social and partnerships, and kept one message from the sales decks to the product screens.',
+      },
+      {
+        heading: 'The results',
+        body:
+          'Assets in 4K’s Delaware vault grew from more than $5 million in July 2022 to more than $10 million by March 2023, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade.',
       },
     ],
     gallery: [
