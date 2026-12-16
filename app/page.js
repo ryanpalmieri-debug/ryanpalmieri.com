@@ -1,7 +1,8 @@
 import { HeroSplit, MetricsBand, LetsTalk, LogoMarquee } from '../components/HomeSections'
 import WorkList from '../components/WorkList'
 import AboutSection from '../components/AboutSection'
-import { workColumns, site, proofCards } from '../data/site'
+import Quotes from '../components/Quotes'
+import { workColumns, site, proofCards, quotes } from '../data/site'
 import { getHomeContent } from '../lib/content'
 
 export const revalidate = 10
@@ -21,8 +22,9 @@ export default async function HomePage() {
       <MetricsBand results={home.results} />
       <LogoMarquee />
       <WorkList projects={projects} columns={workColumns} />
-      <LetsTalk status={home.status} email={site.email} calendly={site.calendly} />
+      <Quotes quotes={quotes} />
       <AboutSection />
+      <LetsTalk status={home.status} email={site.email} calendly={site.calendly} />
     </main>
   )
 }

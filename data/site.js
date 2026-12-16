@@ -33,14 +33,11 @@ export const home = {
     'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
-    { metric: '+1,300%', label: 'Gaia network growth in one year, from 50K to 700K+ nodes' },
-    { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
-    { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '4,000', label: 'Tesoro community members in its first week, all organic' },
-    { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
-    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
-    { metric: '70+', label: 'Countries represented among PL_Genesis builders, who shipped 880 projects' },
-    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
+    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year, while I led global marketing', href: '/work/gaia-brand-success-2025' },
+    { metric: '111+', label: 'Gaia partnerships and integrations in one year', href: '/work/gaia-brand-success-2025' },
+    { metric: '4,000', label: 'Tesoro community members in its first week, all organic', href: '/work/tesoro' },
+    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report', href: '/work/devspot' },
+    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2', href: '/work/money-talks' },
   ],
 }
 
@@ -385,7 +382,7 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Quirq',
-    intro: 'Taking XO Builders to market as Quirq — brand and marketing for AI agents that do real work.',
+    intro: 'Taking XO Builders to market as Quirq: brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
     period: 'May – Oct 2026',
@@ -395,27 +392,27 @@ export const caseStudies = {
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
-      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI, including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
       {
         heading: 'From XO Builders to Quirq',
         body:
-          'The company began as XO Builders. I led its rebrand to Quirq — the positioning, messaging, and visual identity behind the new name — and wrote the launch playbook for partners introducing its AI agent infrastructure.',
+          'The company began as XO Builders. I led its rebrand to Quirq, including the positioning, messaging, and visual identity behind the new name, and wrote the launch playbook for partners introducing its AI agent infrastructure.',
       },
       {
         heading: 'The image system',
         body:
-          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images — people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
+          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images of people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
       },
       {
         heading: 'Working with OpenAI',
         body:
-          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API — testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
+          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API, testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
       },
       {
         heading: 'The announcement',
         body:
-          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
+          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated. That work feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
       },
       {
         heading: 'Partner integrations',
@@ -478,7 +475,7 @@ export const caseStudies = {
       alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
-      'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
+      'As brand advisor, I developed Tesoro’s brand identity and launch communications, coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     stats: [
       { metric: '0 → 4,000', label: 'Community members in the first week, all organic' },
       { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
@@ -493,17 +490,17 @@ export const caseStudies = {
       {
         heading: 'The Black Flag brand',
         body:
-          'Tesoro pairs the polish of a modern financial product with a world of its own — the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
+          'Tesoro pairs the polish of a modern financial product with a world of its own: the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
       },
       {
         heading: 'The treasury story',
         body:
-          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex — announced on FT.com — points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
+          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex, announced on FT.com, points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
       },
     ],
     gallery: [
       { src: '/work/tesoro-streamex.webp', alt: 'Streamex x Tesoro partnership announcement over a close-up of an iron-banded treasure chest', caption: 'Streamex partnership announcement' },
-      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'The Black Flag — brand world' },
+      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'Brand world: the Black Flag' },
     ],
     coverage: [
       {
@@ -536,12 +533,12 @@ export const caseStudies = {
       alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
     },
     myRole:
-      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ flagship global hackathon — and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
+      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration, Protocol Labs’ flagship global hackathon, and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
     sections: [
       {
         heading: 'The hackathon',
         body:
-          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers — Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology — with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
+          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers (Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology), with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
       },
       {
         heading: 'The field',
@@ -557,7 +554,7 @@ export const caseStudies = {
     coverage: [
       {
         label: 'DevSpot Builder Ecosystem Report, H1 2026',
-        note: 'DevSpot’s published figures for PL_Genesis: Frontiers — registrations, submissions, and prize pool.',
+        note: 'Registrations, submissions, and prize pool for PL_Genesis: Frontiers, as published by DevSpot.',
         url: 'https://devspot.app/report/h1-2026',
         linkLabel: 'Read the report',
       },
@@ -628,7 +625,7 @@ export const caseStudies = {
       {
         heading: 'The challenge',
         body:
-          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once — the operators powering the network and the developers building on it — while giving a technical product a brand people wanted to be part of.',
+          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once, the operators powering the network and the developers building on it, while giving a technical product a brand people wanted to be part of.',
       },
       {
         heading: 'Building the team',
@@ -648,12 +645,12 @@ export const caseStudies = {
       {
         heading: 'Beyond the screen',
         body:
-          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure — the story we told as “AI for the world, not just the web.”',
+          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure. We told that story as “AI for the world, not just the web.”',
       },
       {
         heading: 'In the room',
         body:
-          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored — managing the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
+          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored. I managed the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
@@ -835,6 +832,13 @@ export const caseStudies = {
     nextTitle: 'DC’s Visionnaires',
   },
 }
+
+/**
+ * Testimonials for the home page. Hidden while empty. Exact words only, approved
+ * by the person quoted: { text, name, title, company, href? }
+ * A case study can also take a single `quote` in the same shape.
+ */
+export const quotes = []
 
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
