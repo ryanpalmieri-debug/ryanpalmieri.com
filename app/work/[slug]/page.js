@@ -157,7 +157,14 @@ function CaseBody({ cs }) {
       {(cs.sections || []).map((s) => (
         <div className="ed-case-row" key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>
           <h2 className="ed-case-row-label">{s.heading}</h2>
-          <p className="ed-case-row-text">{s.body}</p>
+          <div>
+            {s.body && <p className="ed-case-row-text">{s.body}</p>}
+            {s.items && s.items.length > 0 && (
+              <ul className="ed-case-row-list">
+                {s.items.map((it) => <li key={it}>{it}</li>)}
+              </ul>
+            )}
+          </div>
         </div>
       ))}
       {cs.coverage && cs.coverage.length > 0 && (
@@ -284,6 +291,14 @@ function CaseStyles() {
         margin: 0; max-width: 680px;
         font-size: 19px; line-height: 1.55; color: var(--ink);
       }
+      .ed-case-row-text + .ed-case-row-list { margin-top: 14px; }
+      .ed-case-row-list {
+        margin: 0; padding: 0 0 0 1.1em; max-width: 680px;
+        font-size: 19px; line-height: 1.55; color: var(--ink);
+        display: grid; gap: 8px; list-style: disc outside;
+      }
+      .ed-case-row-list li { display: list-item; padding-left: 4px; }
+      .ed-case-row-list li::marker { color: var(--ink-muted); }
       .ed-case-coverage { padding-top: 28px; margin-top: 10px; }
       .ed-case-coverage-label {
         font-family: var(--font-mono); font-size: 11px; font-weight: 500;

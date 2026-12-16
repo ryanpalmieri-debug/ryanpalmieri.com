@@ -807,6 +807,68 @@ export const caseStudies = {
     nextSlug: 'generosity-water',
     nextTitle: 'Generosity Water',
   },
+  '4k-protocol': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: '4K Protocol',
+    intro: 'Brand and go-to-market for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
+    role: 'Director of Brand Marketing & Creative',
+    scope: 'Brand & Go-to-Market',
+    hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
+    myRole:
+      'I wrote 4K’s positioning and messaging, built its visual system, and directed the creative and sales materials for collectors, brands and institutions.',
+    sections: [
+      {
+        heading: 'The situation',
+        body:
+          '4K turned physical collectibles into NFTs. Each token was backed one-to-one by an item in an insured vault, and the holder could redeem it for the real thing at any time. Our 2022 materials led with how the protocol worked: guardians, oracles, validators and token mechanics. The people we needed to win, collectors, brands and institutions, cared about what they were buying, not how it worked.',
+      },
+      {
+        heading: 'The decision',
+        body:
+          'I started with one question: what would make someone buy a watch they have never held? The answer was certainty. The item is what it claims to be, its history can be checked, and you can redeem it whenever you want. So we led with the asset and the vault, and moved the protocol language behind them.',
+      },
+      {
+        heading: 'What I did',
+        items: [
+          'Wrote the positioning and messaging.',
+          'Built the visual system in Figma: the blue and white identity used across the 2023 decks and product screens.',
+          'Designed a campaign framework that explained token ownership to people who had never held a crypto wallet.',
+          'Directed creative for two audiences: collectors and institutions.',
+          'Built the sales decks that walked brands and institutional buyers through custody, ownership and redemption.',
+        ],
+      },
+      {
+        heading: 'What changed',
+        body:
+          'Assets in 4K’s Delaware vault passed $10 million by March 2023, up from more than $5 million in July 2022, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. For 9dcc’s first drop, 4K minted an NFT for every physical shirt and held the shirts in the vault. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade.',
+      },
+    ],
+    gallery: [
+      { src: '/work/4k-inside-nft.webp', alt: 'Deck slide titled Inside a 4K NFT, showing a Rolex Daytona Meteorite listing with its token ID, guardian, insured value and fees', caption: 'Inside a 4K NFT: the token as a digital title for one watch' },
+      { src: '/work/4k-alpha-vault.webp', alt: 'Deck slide on the 4K Alpha Vault in Delaware, listing its security features and six stored items including a Rolex, Louis Vuitton pieces and 9dcc shirts', caption: 'The 4K Alpha Vault and what it held' },
+      { src: '/work/4k-mint-process.webp', alt: 'Deck slide showing four steps to mint an asset: minting request, ship to guardian, guardian services, get NFT', caption: 'Four steps from item to token' },
+      { src: '/work/4k-protocol-layers.webp', alt: 'Deck slide explaining the 4K protocol in four layers: application, service, infrastructure and protocol', caption: 'The protocol, explained in four layers' },
+      { src: '/work/4k-labs-case-studies.webp', alt: 'Deck slide with tokenized merch case studies for 9dcc shirts and Uniswap Unisocks', caption: 'Tokenized merch: 9dcc and Unisocks' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: 'Rolexes in DeFi? NFT marketplace 4K raises $3M to combine NFTs and luxury goods',
+        note: 'CoinDesk on 4K’s seed round, July 2021.',
+        url: 'https://www.coindesk.com/business/2021/07/20/rolexes-in-defi-nft-marketplace-4k-raises-3m-to-combine-nfts-and-luxury-goods',
+        linkLabel: 'Read on CoinDesk',
+      },
+      {
+        label: 'The 4K NFT marketplace goes live',
+        note: 'Market Realist on 4K’s marketplace launch, September 2021.',
+        url: 'https://marketrealist.com/p/4k-nft-marketplace-goes-live/',
+        linkLabel: 'Read on Market Realist',
+      },
+    ],
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
+  },
   'apcia': {
     layout: 'production',
     category: 'Commercial',

@@ -23,15 +23,6 @@ export const legacyFixes = {
     // "seeded the 111+ ecosystem integrations") are removed until sourced.
     dropParagraphsContaining: ['became a reference point'],
   },
-  '4k-protocol': {
-    replace: [
-      ['Tokenization, smart contracts, custody — the infrastructure that makes the thing work. The audience that actually matters — collectors, institutions, high-net-worth buyers — doesn\'t care about the rails.',
-        'Tokenization, smart contracts and custody are the infrastructure that makes the thing work. The audience that actually matters (collectors, institutions, high-net-worth buyers) doesn\'t care about the rails.'],
-      ['Physical collectibles — watches, primarily — tokenized on Ethereum,', 'Physical collectibles, mainly watches, were tokenized on Ethereum,'],
-      ['The answer was certainty — that the thing you hold', 'The answer was certainty: that the thing you hold'],
-      ['across collector-facing and institutional channels — two audiences with', 'across collector-facing and institutional channels, two audiences with'],
-    ],
-  },
   'dc-daily': {
     replace: [
       ['DC Daily — Live Show', 'DC Daily: Live Show'],
