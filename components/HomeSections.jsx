@@ -169,12 +169,21 @@ export function MetricsBand({ results }) {
   return (
     <section className="ed-results" aria-labelledby="results-heading">
       <div className="ed-container">
-        <h2 id="results-heading" className="ed-results-heading">Latest success metrics</h2>
+        <h2 id="results-heading" className="ed-results-heading">Results</h2>
         <ul className="ed-results-grid" role="list">
           {results.map((r, i) => (
             <li key={r.label} className="ed-results-item">
-              <CountUp value={r.metric} className="ed-results-metric" delay={(i % 4) * 90} />
-              <span className="ed-results-label">{r.label}</span>
+              {r.href ? (
+                <Link href={r.href} className="ed-results-link">
+                  <CountUp value={r.metric} className="ed-results-metric" delay={(i % 5) * 90} />
+                  <span className="ed-results-label">{r.label} <span className="ed-results-arrow" aria-hidden="true">→</span></span>
+                </Link>
+              ) : (
+                <>
+                  <CountUp value={r.metric} className="ed-results-metric" delay={(i % 5) * 90} />
+                  <span className="ed-results-label">{r.label}</span>
+                </>
+              )}
             </li>
           ))}
         </ul>
@@ -187,16 +196,20 @@ export function MetricsBand({ results }) {
         }
         .ed-results-grid {
           list-style: none; margin: 0; padding: 0;
-          display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+          display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
           border-top: 1px solid var(--ink-strong);
         }
+        .ed-results-link { display: flex; flex-direction: column; gap: 8px; color: inherit; text-decoration: none; height: 100%; }
+        .ed-results-arrow { display: inline-block; transition: transform 300ms ease; }
+        .ed-results-link:hover .ed-results-label, .ed-results-link:focus-visible .ed-results-label { color: var(--ink-strong); }
+        .ed-results-link:hover .ed-results-arrow, .ed-results-link:focus-visible .ed-results-arrow { transform: translateX(4px); }
         .ed-results-item {
           display: flex; flex-direction: column; gap: 8px;
           padding: 20px 20px 22px;
           border-bottom: 1px solid var(--rule);
           border-left: 1px solid var(--rule);
         }
-        .ed-results-item:nth-child(4n+1) { border-left: 0; padding-left: 0; }
+        .ed-results-item:nth-child(5n+1) { border-left: 0; padding-left: 0; }
         .ed-results-metric {
           font-size: clamp(28px, 2.7vw, 40px); font-weight: 600;
           letter-spacing: -0.035em; line-height: 1; color: var(--ink-strong);
@@ -209,8 +222,9 @@ export function MetricsBand({ results }) {
           .ed-results { padding-bottom: 40px; }
           .ed-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .ed-results-item { padding: 18px 14px 20px; border-left: 1px solid var(--rule); }
-          .ed-results-item:nth-child(4n+1) { padding-left: 14px; border-left: 1px solid var(--rule); }
+          .ed-results-item:nth-child(5n+1) { padding-left: 14px; border-left: 1px solid var(--rule); }
           .ed-results-item:nth-child(odd) { border-left: 0; padding-left: 0; }
+          .ed-results-item:last-child:nth-child(odd) { grid-column: 1 / -1; }
         }
       ` }} />
     </section>
@@ -229,7 +243,10 @@ const MARQUEE_LOGOS = [
 export function LogoMarquee() {
   const logos = [...MARQUEE_LOGOS, ...MARQUEE_LOGOS]
   return (
-    <section className="ed-marquee-section" aria-label="Selected brand credits">
+    <section className="ed-marquee-section" aria-labelledby="marquee-heading">
+      <div className="ed-container">
+        <h2 id="marquee-heading" className="ed-marquee-heading">Brands and partners I’ve worked with</h2>
+      </div>
       <div className="ed-marquee-mask">
         <div className="kanso-marquee ed-marquee-track">
           {logos.map((file, i) => (
@@ -241,6 +258,11 @@ export function LogoMarquee() {
       </div>
       <style dangerouslySetInnerHTML={{ __html: `
         .ed-marquee-section { padding: 10px 0 40px; }
+        .ed-marquee-heading {
+          margin: 0 0 18px;
+          font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+          letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted);
+        }
         .ed-marquee-mask {
           width: 100%;
           overflow: hidden;

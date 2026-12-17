@@ -33,14 +33,11 @@ export const home = {
     'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
-    { metric: '+1,300%', label: 'Gaia network growth in one year, from 50K to 700K+ nodes' },
-    { metric: '111+', label: 'Gaia partnerships and integrations in one year' },
-    { metric: '326K', label: 'Community members across Gaia’s Discord and Telegram' },
-    { metric: '4,000', label: 'Tesoro community members in its first week, all organic' },
-    { metric: '193K', label: 'Tesoro impressions on X in three months (Sep–Dec 2026), at a 3.8% engagement rate' },
-    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report' },
-    { metric: '70+', label: 'Countries represented among PL_Genesis builders, who shipped 880 projects' },
-    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2' },
+    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year, while I led global marketing', href: '/work/gaia-brand-success-2025' },
+    { metric: '111+', label: 'Gaia partnerships and integrations in one year', href: '/work/gaia-brand-success-2025' },
+    { metric: '4,000', label: 'Tesoro community members in its first week, all organic', href: '/work/tesoro' },
+    { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report', href: '/work/devspot' },
+    { metric: '3M+', label: 'Combined YouTube views for Money Talks: A New Era episodes 1 and 2', href: '/work/money-talks' },
   ],
 }
 
@@ -71,7 +68,7 @@ export const featuredProjects = [
   },
   {
     key: 'devspot',
-    title: 'DevSpot / PL_Genesis Hackathon',
+    title: 'DevSpot x PL_Genesis: Frontiers of Collaboration',
     caption: 'Brand & Growth Advisor',
     destinationMode: 'internal',
     slug: 'devspot',
@@ -84,7 +81,7 @@ export const featuredProjects = [
   },
   {
     key: 'tesoro',
-    title: 'Tesoro',
+    title: 'Tesoro: The Black Flag',
     caption: 'Brand Advisor',
     destinationMode: 'internal',
     slug: 'tesoro',
@@ -92,7 +89,7 @@ export const featuredProjects = [
   },
   {
     key: 'money-talks',
-    title: 'Money Talks',
+    title: 'Money Talks: A New Era',
     caption: 'Producer',
     destinationMode: 'internal',
     slug: 'money-talks',
@@ -100,7 +97,7 @@ export const featuredProjects = [
   },
   {
     key: 'dc-comics',
-    title: 'DC Comics',
+    title: 'DC Comics Presents Visionnaires',
     caption: 'Creator & Showrunner',
     destinationMode: 'internal',
     slug: 'dc-visionnaires',
@@ -108,7 +105,7 @@ export const featuredProjects = [
   },
   {
     key: 'apcia',
-    title: 'APCIA',
+    title: 'APCIA: Moments',
     caption: 'Creative',
     destinationMode: 'internal',
     slug: 'apcia',
@@ -116,7 +113,7 @@ export const featuredProjects = [
   },
   {
     key: 'generosity-water',
-    title: 'Generosity Water',
+    title: 'Gaia x Generosity Water',
     caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'generosity-water',
@@ -133,6 +130,18 @@ export const featuredProjects = [
       src: '/work/gaia-samsung.png',
       alt: 'Three Samsung phones running the Gaia AI assistant, showing staking, chat, and model selection screens',
       position: 'center 42%',
+    },
+  },
+  {
+    key: 'gaia-lafw',
+    title: 'Gaia x LA Fashion Week',
+    caption: 'Creative Director, Gaia',
+    destinationMode: 'internal',
+    slug: 'gaia-la-fashion-week',
+    art: {
+      kind: 'image',
+      src: '/work/gaia-lafw-banner.webp',
+      alt: 'Gaia and LA Fashion Week logos side by side over a dark Gaia pattern',
     },
   },
   {
@@ -220,7 +229,7 @@ export const proofCards = [
     foot: 'Episodes 1 & 2',
     image: '/work/money-talks.jpg',
     href: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
-    label: 'Money Talks: New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
+    label: 'Money Talks: A New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
   },
   {
     key: 'plg',
@@ -269,7 +278,7 @@ export const highlights = [
   },
   {
     date: 'August 2026',
-    headline: 'Money Talks: New Era returns on YouTube',
+    headline: 'Money Talks: A New Era returns on YouTube',
     blurb:
       'I produced the Las Vegas reality series. Its first two episodes have passed 3 million combined views on YouTube.',
     url: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
@@ -345,7 +354,7 @@ export const caseStudies = {
       { src: '/work/nike-swim-05.webp', alt: 'A woman in a black Nike logo-print one-piece lies along the pool edge, arms over her head' },
     ],
     nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextTitle: 'Money Talks: A New Era',
   },
   'revup-america': {
     layout: 'production',
@@ -385,7 +394,7 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Quirq',
-    intro: 'Taking XO Builders to market as Quirq — brand and marketing for AI agents that do real work.',
+    intro: 'Taking XO Builders to market as Quirq: brand and marketing for AI agents that do real work.',
     role: 'Fractional CMO',
     scope: 'Brand & Marketing',
     period: 'May – Oct 2026',
@@ -395,27 +404,27 @@ export const caseStudies = {
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
-      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI — including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI, including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
     sections: [
       {
         heading: 'From XO Builders to Quirq',
         body:
-          'The company began as XO Builders. I led its rebrand to Quirq — the positioning, messaging, and visual identity behind the new name — and wrote the launch playbook for partners introducing its AI agent infrastructure.',
+          'The company began as XO Builders. I led its rebrand to Quirq, including the positioning, messaging, and visual identity behind the new name, and wrote the launch playbook for partners introducing its AI agent infrastructure.',
       },
       {
         heading: 'The image system',
         body:
-          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images — people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
+          'The brand runs on two registers: a sober product voice, and an editorial campaign world of cinematic, art-directed images of people and machines sharing ordinary moments. The work spanned the campaign thesis, the image system, titling rules, and the templates the team ships with.',
       },
       {
         heading: 'Working with OpenAI',
         body:
-          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API — testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
+          'For months before the public beta, Quirq worked privately with the OpenAI team under early access to the Agents API, testing real workloads around a simple thesis: agents should scale with an organization’s workload.',
       },
       {
         heading: 'The announcement',
         body:
-          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated — work that feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
+          'When OpenAI took the Agents API to public beta in September 2026, Quirq announced alongside it. The story was told through a working demo: an open-source project managed entirely by AI agents, where a chat request becomes a feature request, an agent spins up in a sandbox, builds and tests the feature, opens a pull request, and the environment shuts down. In early tests, Quirq reported the approach can cut agent fleet infrastructure costs by up to 50% versus the other architectures it evaluated. That work feeds Orgs on XO, Quirq’s managed agent layer powered by the Agents API.',
       },
       {
         heading: 'Partner integrations',
@@ -463,12 +472,12 @@ export const caseStudies = {
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'tesoro',
-    nextTitle: 'Tesoro',
+    nextTitle: 'Tesoro: The Black Flag',
   },
   'tesoro': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'Tesoro',
+    title: 'Tesoro: The Black Flag',
     intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
     role: 'Brand Advisor',
     scope: 'Marketing & Creative',
@@ -478,7 +487,7 @@ export const caseStudies = {
       alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
-      'As brand advisor, I developed Tesoro’s brand identity and launch communications — coordinating creative, distribution, and community for its launch on Robinhood Chain.',
+      'As brand advisor, I developed Tesoro’s brand identity and launch communications, coordinating creative, distribution, and community for its launch on Robinhood Chain.',
     stats: [
       { metric: '0 → 4,000', label: 'Community members in the first week, all organic' },
       { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
@@ -493,17 +502,17 @@ export const caseStudies = {
       {
         heading: 'The Black Flag brand',
         body:
-          'Tesoro pairs the polish of a modern financial product with a world of its own — the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
+          'Tesoro pairs the polish of a modern financial product with a world of its own: the Black Flag, the chest, the Armada, and Hidalgo, its pirate parrot. The brand runs in two registers: clean, serious product communication, and a cinematic maritime culture the community rallies around.',
       },
       {
         heading: 'The treasury story',
         body:
-          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex — announced on FT.com — points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
+          '$TORO trades feed a treasury contract that buys real assets for holders, with gold as the default. The December partnership with Streamex, announced on FT.com, points that gold at GLDY, Streamex’s gold product, once it is live on Robinhood Chain.',
       },
     ],
     gallery: [
       { src: '/work/tesoro-streamex.webp', alt: 'Streamex x Tesoro partnership announcement over a close-up of an iron-banded treasure chest', caption: 'Streamex partnership announcement' },
-      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'The Black Flag — brand world' },
+      { src: '/work/tesoro-blackflag.jpg', alt: 'Close-up of a textured black flag waving over a stormy sea with gold coins in the air', caption: 'Brand world: the Black Flag' },
     ],
     coverage: [
       {
@@ -520,12 +529,12 @@ export const caseStudies = {
       },
     ],
     nextSlug: 'devspot',
-    nextTitle: 'DevSpot / PL_Genesis',
+    nextTitle: 'DevSpot × PL_Genesis: Frontiers of Collaboration',
   },
   'devspot': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'DevSpot / PL_Genesis',
+    title: 'DevSpot × PL_Genesis: Frontiers of Collaboration',
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
     role: 'Brand & Growth Advisor',
     scope: 'Brand & Growth Marketing',
@@ -536,12 +545,12 @@ export const caseStudies = {
       alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
     },
     myRole:
-      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration — Protocol Labs’ flagship global hackathon — and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
+      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration, Protocol Labs’ flagship global hackathon, and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
     sections: [
       {
         heading: 'The hackathon',
         body:
-          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers — Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology — with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
+          'PL_Genesis continues Protocol Labs’ global builder series, bringing together developers, researchers, and founders. This chapter focused on four frontiers (Web3 and digital human rights, crypto and economic systems, AI and robotics, and neurotechnology), with Fresh Code and Existing Code tracks and more than $150,000 awarded in prizes.',
       },
       {
         heading: 'The field',
@@ -557,7 +566,7 @@ export const caseStudies = {
     coverage: [
       {
         label: 'DevSpot Builder Ecosystem Report, H1 2026',
-        note: 'DevSpot’s published figures for PL_Genesis: Frontiers — registrations, submissions, and prize pool.',
+        note: 'Registrations, submissions, and prize pool for PL_Genesis: Frontiers, as published by DevSpot.',
         url: 'https://devspot.app/report/h1-2026',
         linkLabel: 'Read the report',
       },
@@ -585,7 +594,7 @@ export const caseStudies = {
   'money-talks': {
     layout: 'production',
     category: 'Production',
-    title: 'Money Talks: New Era',
+    title: 'Money Talks: A New Era',
     intro: 'A returning reality series, released on YouTube.',
     role: 'Producer',
     scope: 'Television',
@@ -593,7 +602,7 @@ export const caseStudies = {
       kind: 'video',
       videoUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
       poster: '/work/money-talks.jpg',
-      alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
+      alt: 'Money Talks: A New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
     myRole: 'Producer',
@@ -601,11 +610,11 @@ export const caseStudies = {
       {
         heading: 'The series',
         body:
-          'Money Talks: New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
+          'Money Talks: A New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
       },
     ],
     nextSlug: 'apcia',
-    nextTitle: 'APCIA — Moments',
+    nextTitle: 'APCIA: Moments',
   },
   'gaia-brand-success-2025': {
     layout: 'brand',
@@ -628,7 +637,7 @@ export const caseStudies = {
       {
         heading: 'The challenge',
         body:
-          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once — the operators powering the network and the developers building on it — while giving a technical product a brand people wanted to be part of.',
+          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once, the operators powering the network and the developers building on it, while giving a technical product a brand people wanted to be part of.',
       },
       {
         heading: 'Building the team',
@@ -648,12 +657,12 @@ export const caseStudies = {
       {
         heading: 'Beyond the screen',
         body:
-          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure — the story we told as “AI for the world, not just the web.”',
+          'In 2025 the brand moved into the physical world: the Gaia AI Phone with Samsung put agents on a device people carry, and a partnership with Generosity™ brought Gaia’s verifiable AI into water-quality infrastructure. We told that story as “AI for the world, not just the web.”',
       },
       {
         heading: 'In the room',
         body:
-          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored — managing the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
+          'I led Gaia’s large presence at Korea Blockchain Week 2025, which Gaia sponsored. I managed the agencies, vendors, and global team behind it, alongside Gaia’s keynote. The brand also carried into a booth at TOKEN2049 and Gaia’s Builder Day, where node operators, developers, and partners met the team in person.',
       },
     ],
     gallery: [
@@ -666,7 +675,7 @@ export const caseStudies = {
   'dc-visionnaires': {
     layout: 'production',
     category: 'Production',
-    title: 'DC’s Visionnaires',
+    title: 'DC Comics Presents Visionnaires',
     intro: 'A documentary series about the artists behind DC Comics.',
     role: 'Creator & Showrunner',
     scope: 'Documentary series',
@@ -713,10 +722,98 @@ export const caseStudies = {
     nextSlug: 'revup-america',
     nextTitle: 'RevUp America',
   },
+  'gaia-la-fashion-week': {
+    layout: 'brand',
+    category: 'Partnerships & Events',
+    title: 'Gaia × LA Fashion Week',
+    intro: 'How a decentralized AI network earned a speaking slot and Premier Partner billing at LA Fashion Week, and what we told a room of fashion and beauty creators.',
+    role: 'Creative Director, Gaia',
+    scope: 'Partnership & Event',
+    period: 'Nov 2024',
+    hero: { kind: 'image', src: '/work/gaia-lafw-hero.webp', alt: 'The Gaia icon and the LAFW logo side by side over a dark Gaia pattern' },
+    myRole:
+      'I ran the LA Fashion Week partnership for Gaia. I negotiated the package, developed the creator concept, worked on the presentation and produced Gaia’s appearance at the Creator360 Influencer Academy on November 13, 2024.',
+    sections: [
+      {
+        heading: 'The brief',
+        body:
+          'Gaia wanted to know whether it could reach people outside its usual audience of developers and node operators. The Creator360 Influencer Academy, an afternoon program for fashion and beauty creators during LA Fashion Week at W Hollywood, was the test. The goal was to show creators and brands what a custom AI agent could do for them, and to measure the interest that came back.',
+      },
+      {
+        heading: 'The audience',
+        body:
+          'Most of the creators in that room had no reason to care about decentralized networks, and some were skeptical of AI. Many already used ChatGPT to plan posts and write captions. What those tools could not do was sound like them, keep their data in their hands, or pay them for what they put in. That was the case we could make.',
+      },
+      {
+        heading: 'The concept',
+        body:
+          'I built the pitch around a fan. A follower answers a few questions about their style, and the creator’s AI, trained on the creator’s taste, puts together an outfit from a brand’s current collection. The creator owns the agent and earns from it. We explored a live demo in the creators’ lounge, but the final package centered on the stage, so the concept went into the presentation as five use cases any creator could picture.',
+      },
+      {
+        heading: 'The negotiation',
+        body:
+          'The organizers’ first offer paired a 45-minute session with three days in the Creators’ Lounge, and it was more than we had budgeted. I countered with one day in the lounge and held on to the session, because time in front of creators was what we needed. The final package covered the Academy session and named Gaia a Premier Partner of LA Fashion Week. We agreed terms ten days before the event.',
+      },
+      {
+        heading: 'The presentation',
+        body:
+          'The deck, Living Knowledge Systems, opened with how creators already use AI and where generic tools fall short: they flatten a creator’s voice, they give creators no ownership of their data, and they pay nothing back. Then it showed what changes when a creator owns the agent. One slide listed five uses for fashion creators:',
+        items: [
+          'A style advice chatbot that answers in the creator’s voice.',
+          'A virtual personal shopper that matches the creator’s picks to each follower’s taste.',
+          'A drop assistant that tracks limited releases and sends alerts.',
+          'A style quiz that builds a profile for each follower.',
+          'A shopping guide to the creator’s favorite products, discounts and deals.',
+        ],
+      },
+      {
+        heading: 'The day',
+        body:
+          'Gaia’s co-founder and COO gave the address in the 3:30 p.m. slot, right before Michelle Phan’s keynote. The closing slide made the case that creators should own, and be able to earn from, their identity, creativity and data.',
+      },
+      {
+        heading: 'Production',
+        body:
+          'In the ten days before the event, I worked through the contract and payment setup with Gaia’s operations and finance team, sent the organizers our brand kit and speaker materials, joined the production and filming calls, arranged guest access for our team and finished the deck. The final version went to the producers on the morning of the event.',
+      },
+      {
+        heading: 'The results',
+        body:
+          'Gaia shared the program with Michelle Phan, Shopline and GuruNanda. LA Fashion Week’s official recap listed Gaia as one of six Premier Partners, alongside Nike, Citi and Snapchat.',
+      },
+    ],
+    gallery: [
+      { src: '/work/gaia-lafw-speaker.webp', alt: 'Gaia’s co-founder presenting on stage, with screens glowing behind him', caption: 'The address at W Hollywood' },
+      { src: '/work/gaia-lafw-fashion-ideas.webp', alt: 'Gaia’s co-founder on stage beside a slide listing five fashion uses for AI agents, with the audience in the foreground', caption: 'Five uses for fashion creators' },
+      { src: '/work/gaia-lafw-agents-slide.webp', alt: 'Wide view of the stage with a slide of AI agents already running, and the audience seated in front', caption: 'Agents already running on Gaia' },
+      { src: '/work/gaia-lafw-stage.webp', alt: 'The Gaia logo and the title Living Knowledge Systems projected above the speaker and audience', caption: 'Living Knowledge Systems' },
+      { src: '/work/gaia-lafw-close.webp', alt: 'Gaia’s co-founder speaking with a slide clicker in hand', caption: 'On stage' },
+      { src: '/work/gaia-lafw-audience.webp', alt: 'A photographer in the foreground shoots the speaker on stage', caption: 'From the audience' },
+      { src: '/work/gaia-lafw-full.webp', alt: 'Full-length view of the speaker on stage between plants and lounge chairs', caption: 'The Creator360 stage' },
+      { src: '/work/gaia-lafw-mid.webp', alt: 'The speaker mid-presentation with the clicker in view', caption: 'Mid-presentation' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: 'LAFW by N4XT Experiences returned for its third season at W Hollywood',
+        note: 'LA Fashion Week’s official recap, listing Gaia as a Premier Partner. PR Newswire, November 2024.',
+        url: 'https://www.prnewswire.com/news-releases/lafw-by-n4xt-experiences-returned-for-its-third-season-with-exclusive-pop-ups-panels-presentations-and-shows-at-w-hollywood-302312100.html',
+        linkLabel: 'Read on PR Newswire',
+      },
+      {
+        label: 'LA Fashion Week returns: a dazzling showcase of style, innovation and emerging talent',
+        note: 'Ritz Herald on the season and its premier partners, including Gaia. November 2024.',
+        url: 'https://ritzherald.com/la-fashion-week-returns-a-dazzling-showcase-of-style-innovation-and-emerging-talent/',
+        linkLabel: 'Read on Ritz Herald',
+      },
+    ],
+    nextSlug: 'generosity-water',
+    nextTitle: 'Gaia × Generosity Water',
+  },
   'generosity-water': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'Generosity Water',
+    title: 'Gaia × Generosity Water',
     intro: 'Bringing Gaia’s verifiable AI into real-world water infrastructure through a partnership with Generosity™.',
     role: 'Global Head of Marketing, Gaia',
     scope: 'Partnership & Campaign',
@@ -807,13 +904,166 @@ export const caseStudies = {
         linkLabel: 'Read on AiThority',
       },
     ],
-    nextSlug: 'generosity-water',
-    nextTitle: 'Generosity Water',
+    nextSlug: 'gaia-la-fashion-week',
+    nextTitle: 'Gaia × LA Fashion Week',
+  },
+  '4k-protocol': {
+    layout: 'brand',
+    category: 'Brand & Marketing',
+    title: '4K Protocol',
+    intro: 'I led marketing and brand for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
+    role: 'Director of Brand Marketing & GTM',
+    scope: 'Marketing, Brand & Go-to-Market',
+    tile: { kind: 'field', src: '/work/4k-logo.webp', bg: '#0E36FF', logoWidth: 'auto', logoHeight: '62%', alt: '4K logo' },
+    hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
+    myRole:
+      'I led marketing and brand at 4K. I owned the strategy, positioning, go-to-market and rebrand, and led the team and partners who took it to market.',
+    stats: [
+      { metric: '$5M → $10M+', label: 'Assets held in the 4K vault, July 2022 to March 2023, per company decks' },
+      { metric: '1:1', label: 'Every NFT backed by a real item in an insured vault, redeemable at any time' },
+      { metric: '3', label: 'Audiences in one go-to-market plan: collectors, brands and institutions' },
+    ],
+    sections: [
+      {
+        heading: 'The challenge',
+        body:
+          '4K turned physical collectibles into NFTs. Each token was backed one-to-one by an item in an insured vault, and the holder could redeem it for the real thing at any time. It was a new kind of ownership, and the company was explaining it the hard way: the 2022 materials led with guardians, oracles, validators and token mechanics. The people 4K needed to win were collectors, brands and institutions. They cared about what they were buying, not how the protocol worked.',
+      },
+      {
+        heading: 'The insight',
+        body:
+          'I started with one question: what would make someone buy a watch they have never held? The answer was certainty. The item is real, its history can be checked, it is insured, and you can take it home whenever you want. Every message had to earn that certainty.',
+      },
+      {
+        heading: 'The strategy',
+        body:
+          'We stopped selling the protocol and started selling the asset. The item, the vault and the right to redeem came first, and the technology became the proof instead of the pitch. Each audience got its own reason to care:',
+        items: [
+          'Collectors: own a grail without storing it, and trade it in seconds.',
+          'Brands: turn a product drop into a digital title that follows every item.',
+          'Institutions: hold and borrow against real assets with clear custody.',
+        ],
+      },
+      {
+        heading: 'The rebrand',
+        body:
+          'I led the move from the dark, space-themed 2022 look to a clean blue and white identity under the line “All The World’s Assets On-Chain.” The new system put the item at the center of every screen and slide, and carried across the product, the channels and every deck the company used in 2023.',
+      },
+      {
+        heading: 'Going to market',
+        body:
+          'Most buyers had never held a crypto wallet, so the campaigns explained ownership in plain steps: send in the item, the vault checks and insures it, and you get the NFT. Launches like 9dcc’s first drop showed it working, with an NFT minted for every physical shirt and the shirts held in the vault.',
+      },
+      {
+        heading: 'Selling to brands and institutions',
+        body:
+          'I built the sales story and decks the company used with brands and institutional buyers. They walked a buyer through custody, ownership and redemption, and used real cases like 9dcc and Uniswap’s Unisocks to show what tokenized merch could do.',
+      },
+      {
+        heading: 'Leading the team',
+        body:
+          'I led the marketing team and creative partners, set priorities across brand, content, social and partnerships, and kept one message from the sales decks to the product screens.',
+      },
+      {
+        heading: 'The results',
+        body:
+          'Assets in 4K’s Delaware vault grew from more than $5 million in July 2022 to more than $10 million by March 2023, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade.',
+      },
+    ],
+    gallery: [
+      { src: '/work/4k-inside-nft.webp', alt: 'Deck slide titled Inside a 4K NFT, showing a Rolex Daytona Meteorite listing with its token ID, guardian, insured value and fees', caption: 'Inside a 4K NFT: the token as a digital title for one watch' },
+      { src: '/work/4k-alpha-vault.webp', alt: 'Deck slide on the 4K Alpha Vault in Delaware, listing its security features and six stored items including a Rolex, Louis Vuitton pieces and 9dcc shirts', caption: 'The 4K Alpha Vault and what it held' },
+      { src: '/work/4k-mint-process.webp', alt: 'Deck slide showing four steps to mint an asset: minting request, ship to guardian, guardian services, get NFT', caption: 'Four steps from item to token' },
+      { src: '/work/4k-protocol-layers.webp', alt: 'Deck slide explaining the 4K protocol in four layers: application, service, infrastructure and protocol', caption: 'The protocol, explained in four layers' },
+      { src: '/work/4k-labs-case-studies.webp', alt: 'Deck slide with tokenized merch case studies for 9dcc shirts and Uniswap Unisocks', caption: 'Tokenized merch: 9dcc and Unisocks' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: 'Rolexes in DeFi? NFT marketplace 4K raises $3M to combine NFTs and luxury goods',
+        note: 'CoinDesk on 4K’s seed round, July 2021.',
+        url: 'https://www.coindesk.com/business/2021/07/20/rolexes-in-defi-nft-marketplace-4k-raises-3m-to-combine-nfts-and-luxury-goods',
+        linkLabel: 'Read on CoinDesk',
+      },
+      {
+        label: 'The 4K NFT marketplace goes live',
+        note: 'Market Realist on 4K’s marketplace launch, September 2021.',
+        url: 'https://marketrealist.com/p/4k-nft-marketplace-goes-live/',
+        linkLabel: 'Read on Market Realist',
+      },
+    ],
+    nextSlug: 'gaia-brand-success-2025',
+    nextTitle: 'Gaia',
+  },
+  'center-common-ground': {
+    layout: 'brand',
+    category: 'Campaign',
+    title: 'Center for Common Ground: Pink Fist',
+    intro: 'Brand and creative for the 2022 midterm campaign that carried Rick Robinson’s Pink Fist, a VOTE image that spread across the country in 2020, into an NFT collection supporting The Center for Common Ground.',
+    role: 'Brand & Creative Consultant',
+    scope: 'Brand, Creative & NFT Launch',
+    period: '2022 midterms',
+    tile: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square' },
+    hero: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square, New York' },
+    myRole:
+      'I was the brand and creative consultant on Pink Fist for the 2022 midterms, working with Los Angeles artist Rick Robinson to take the image from the streets to an NFT collection and media rollout supporting The Center for Common Ground.',
+    sections: [
+      {
+        heading: 'The challenge',
+        body:
+          'The Center for Common Ground is a nonpartisan 501(c)(3) voting rights organization that mobilizes underrepresented communities. For the 2022 midterms it needed awareness and funds, and a way to reach people who do not usually hear from voting campaigns.',
+      },
+      {
+        heading: 'The starting point',
+        body:
+          'Pink Fist already had a following. Robinson made it in 2020, inspired by the fist stencils that went up across Los Angeles: pink for love, flowers for renewal, cement for the feet on the street, and one word over it, VOTE. That year it ran on billboards in Times Square and Brooklyn, on Hollywood Boulevard, along the 405 freeway, and in San Francisco, Sacramento and Atlanta, carried by volunteers with thousands of posters, stickers and postcards.',
+      },
+      {
+        heading: 'The idea',
+        body:
+          'For the midterms, we took a symbol people already knew into a new format. Pink Fist Sculptures, Robinson’s first NFT collection, kept the same simple message and gave collectors a new way to support voting rights.',
+      },
+      {
+        heading: 'What I did',
+        items: [
+          'Shaped the brand and message for the midterm campaign, keeping VOTE at the center.',
+          'Directed the creative for the NFT collection and its launch site, pinkfistnft.com.',
+          'Planned the media rollout that introduced the collection to voters, collectors and the art world.',
+          'Tied every piece back to The Center for Common Ground, so the campaign raised awareness for its work.',
+        ],
+      },
+      {
+        heading: 'The results',
+        body:
+          'Pink Fist moved from billboards and street posters into digital collectibles, giving The Center for Common Ground a second campaign built on an image people already recognized.',
+      },
+    ],
+    gallery: [
+      { src: '/work/pinkfist-times-square.webp', alt: 'Pink Fist VOTE billboards above a Times Square intersection', caption: 'Times Square, New York, 2020' },
+      { src: '/work/pinkfist-la-billboards.webp', alt: 'Two large Pink Fist VOTE billboards on a building wall in Los Angeles', caption: 'Los Angeles, 2020' },
+      { src: '/work/pinkfist-405.webp', alt: 'Pink Fist VOTE billboards seen from traffic on a Los Angeles freeway', caption: 'The 405 freeway, 2020' },
+      { src: '/work/pinkfist-john-lewis-mural.webp', alt: 'The John Lewis HERO mural in Atlanta with a small Pink Fist poster at its base', caption: 'Homage at the John Lewis mural, Atlanta' },
+      { src: '/work/pinkfist-mobile-billboard.webp', alt: 'A truck with a Pink Fist VOTE billboard parked in a city street', caption: 'A mobile billboard' },
+      { src: '/work/pinkfist-street-posters.webp', alt: 'Pink Fist VOTE posters on street poles outside a city building', caption: 'Street posters put up by volunteers' },
+      { src: '/work/pinkfist-sculpture.webp', alt: 'A pink fist sculpture among potted plants', caption: 'A Pink Fist sculpture' },
+      { src: '/work/pinkfist-rollout.webp', alt: 'A collage of Pink Fist VOTE billboards across several cities', caption: 'Pink Fist across the country' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: '#PinkFist',
+        note: 'The campaign on Rick Robinson’s Primitive Pop site, with photos from every city.',
+        url: 'https://www.primitivepop.net/pink-fist',
+        linkLabel: 'Visit Primitive Pop',
+      },
+    ],
+    nextSlug: 'apcia',
+    nextTitle: 'APCIA: Moments',
   },
   'apcia': {
     layout: 'production',
     category: 'Commercial',
-    title: 'APCIA — Moments',
+    title: 'APCIA: Moments',
     intro: 'A 60-second spot for the American Property Casualty Insurance Association, set in the aftermath of a disaster.',
     role: 'Creative',
     scope: 'Commercial',
@@ -832,14 +1082,21 @@ export const caseStudies = {
       },
     ],
     nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextTitle: 'DC Comics Presents Visionnaires',
   },
 }
+
+/**
+ * Testimonials for the home page. Hidden while empty. Exact words only, approved
+ * by the person quoted: { text, name, title, company, href? }
+ * A case study can also take a single `quote` in the same shape.
+ */
+export const quotes = []
 
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
 export const workColumns = [
-  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'gaia-lafw', 'nike-swim'] },
   { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'revup-america', 'round-up'] },
 ]
 

@@ -3,6 +3,8 @@ import { works as staticWorks } from '../../../data/works'
 import { caseStudies } from '../../../data/site'
 import { client } from '../../../lib/sanity/client'
 import LegacyCaseStudy from '../../../components/LegacyCaseStudy'
+import { applyLegacyFixes } from '../../../data/legacyFixes'
+import Quotes from '../../../components/Quotes'
 
 export const revalidate = 10
 
@@ -19,9 +21,9 @@ async function getWork(slug) {
   try {
     const { workBySlugQuery } = await import('../../../lib/sanity/queries')
     const data = await client.fetch(workBySlugQuery, { slug })
-    if (data) return data
+    if (data) return applyLegacyFixes(slug, data)
   } catch {}
-  return staticWorks.find(w => w.slug === slug) || null
+  return applyLegacyFixes(slug, staticWorks.find(w => w.slug === slug) || null)
 }
 
 export async function generateMetadata({ params }) {
@@ -33,9 +35,10 @@ export async function generateMetadata({ params }) {
       alternates: { canonical: `/work/${params.slug}` },
     }
   }
-  const w = staticWorks.find((x) => x.slug === params.slug)
+  const w = await getWork(params.slug)
   return {
     title: w ? `${w.title} — Ryan Palmieri` : 'Work — Ryan Palmieri',
+    ...(w?.summary ? { description: w.summary } : {}),
     alternates: { canonical: `/work/${params.slug}` },
   }
 }
@@ -154,7 +157,14 @@ function CaseBody({ cs }) {
       {(cs.sections || []).map((s) => (
         <div className="ed-case-row" key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>
           <h2 className="ed-case-row-label">{s.heading}</h2>
-          <p className="ed-case-row-text">{s.body}</p>
+          <div>
+            {s.body && <p className="ed-case-row-text">{s.body}</p>}
+            {s.items && s.items.length > 0 && (
+              <ul className="ed-case-row-list">
+                {s.items.map((it) => <li key={it}>{it}</li>)}
+              </ul>
+            )}
+          </div>
         </div>
       ))}
       {cs.coverage && cs.coverage.length > 0 && (
@@ -193,11 +203,12 @@ function CaseBody({ cs }) {
           <p className="ed-case-metric-label">{cs.result.label}</p>
         </div>
       )}
+      <Quotes quotes={cs.quote} heading="Testimonial" bare />
       <div className="ed-case-nav">
         <Link href="/work" className="ed-link">All work ←</Link>
         {cs.nextSlug && (
           <Link href={`/work/${cs.nextSlug}`} className="ed-case-next">
-            Next project — {cs.nextTitle} <span aria-hidden="true">→</span>
+            Next project: {cs.nextTitle} <span aria-hidden="true">→</span>
           </Link>
         )}
       </div>
@@ -280,6 +291,14 @@ function CaseStyles() {
         margin: 0; max-width: 680px;
         font-size: 19px; line-height: 1.55; color: var(--ink);
       }
+      .ed-case-row-text + .ed-case-row-list { margin-top: 14px; }
+      .ed-case-row-list {
+        margin: 0; padding: 0 0 0 1.1em; max-width: 680px;
+        font-size: 19px; line-height: 1.55; color: var(--ink);
+        display: grid; gap: 8px; list-style: disc outside;
+      }
+      .ed-case-row-list li { display: list-item; padding-left: 4px; }
+      .ed-case-row-list li::marker { color: var(--ink-muted); }
       .ed-case-coverage { padding-top: 28px; margin-top: 10px; }
       .ed-case-coverage-label {
         font-family: var(--font-mono); font-size: 11px; font-weight: 500;
