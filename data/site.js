@@ -140,9 +140,8 @@ export const featuredProjects = [
     slug: 'gaia-la-fashion-week',
     art: {
       kind: 'image',
-      src: '/work/gaia-lafw-stage.webp',
-      alt: 'The Gaia logo projected above a speaker and audience at the Creator360 Influencer Academy, LA Fashion Week',
-      position: 'center 8%',
+      src: '/work/gaia-lafw-banner.webp',
+      alt: 'Gaia and LA Fashion Week logos side by side over a darkened stage photo',
     },
   },
   {
