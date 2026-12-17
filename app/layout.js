@@ -12,7 +12,7 @@ const personJsonLd = {
   '@type': 'Person',
   name: site.name,
   url: 'https://www.ryanpalmieri.com',
-  image: 'https://www.ryanpalmieri.com/headshot.png',
+  image: 'https://www.ryanpalmieri.com/about-ryan-headshot.webp',
   jobTitle: 'Brand & Marketing Leader',
   description: home.positioning,
   knowsAbout: home.disciplines,
