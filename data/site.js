@@ -726,63 +726,80 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Partnerships & Events',
     title: 'Gaia × LA Fashion Week',
-    intro: 'Taking decentralized AI to fashion and beauty creators on the Creator360 Influencer Academy stage at LA Fashion Week.',
+    intro: 'How a decentralized AI network earned a speaking slot and Premier Partner billing at LA Fashion Week, and what we told a room of fashion and beauty creators.',
     role: 'Creative Director, Gaia',
     scope: 'Partnership & Event',
     period: 'Nov 2024',
-    hero: { kind: 'image', src: '/work/gaia-lafw-speaker.webp', alt: 'Gaia co-founder Shashank Sripada presenting on stage at the Creator360 Influencer Academy, with screens glowing behind him' },
+    hero: { kind: 'image', src: '/work/gaia-lafw-hero.webp', alt: 'The Gaia icon and the LAFW logo side by side over a dark Gaia pattern' },
     myRole:
-      'I led Gaia’s side of the LA Fashion Week partnership from Los Angeles. I negotiated the package, shaped the creator story and the presentation with co-founder Shashank Sripada, and ran the materials, logistics and follow-up that put Gaia on stage 16 days after I was brought in.',
+      'I ran the LA Fashion Week partnership for Gaia. I negotiated the package, developed the creator concept, worked on the presentation and produced Gaia’s appearance at the Creator360 Influencer Academy on November 13, 2024.',
     stats: [
       { metric: '16 days', label: 'From my introduction to the partnership to Gaia on stage' },
-      { metric: 'Premier Partner', label: 'Gaia’s listing in LA Fashion Week’s official recap, alongside Nike, Citi and Snapchat' },
-      { metric: '5', label: 'Fashion uses for a creator’s own AI agent, shown on stage' },
+      { metric: 'Premier Partner', label: 'Gaia’s billing in LA Fashion Week’s official recap, alongside Nike, Citi and Snapchat' },
     ],
     sections: [
       {
-        heading: 'The challenge',
+        heading: 'The brief',
         body:
-          'Gaia is a decentralized AI network. Fashion and beauty creators had little reason to care how a network of computers works, and many were wary of AI. The brief was to show them what an AI agent of their own could do for their followers and for the brands they work with.',
+          'Gaia wanted to know whether it could reach people outside its usual audience of developers and node operators. The Creator360 Influencer Academy, an afternoon program for fashion and beauty creators during LA Fashion Week at W Hollywood, was the test. The goal was to show creators and brands what a custom AI agent could do for them, and to measure the interest that came back.',
       },
       {
-        heading: 'The idea',
+        heading: 'The audience',
         body:
-          'I started with a question a fashion creator could answer. A follower tells you what they like to wear: how would you put together an outfit for them from a brand’s current collection? If a creator’s AI could do that with the creator’s own eye for style, decentralized AI stopped being abstract.',
+          'Most of the creators in that room had no reason to care about decentralized networks, and some were skeptical of AI. Many already used ChatGPT to plan posts and write captions. What those tools could not do was sound like them, keep their data in their hands, or pay them for what they put in. That was the case we could make.',
       },
       {
-        heading: 'The deal',
+        heading: 'The concept',
         body:
-          'Shashank brought me in to move an early conversation with LA Fashion Week forward. The first proposal was built around a three-day lounge activation and went past our budget. I kept the part that mattered, time on stage in front of creators, and traded away the space. The signed package put Gaia on the Creator360 Influencer Academy program and named it a Premier Partner of LA Fashion Week.',
+          'I built the pitch around a fan. A follower answers a few questions about their style, and the creator’s AI, trained on the creator’s taste, puts together an outfit from a brand’s current collection. The creator owns the agent and earns from it. We explored a live demo in the creators’ lounge, but the final package centered on the stage, so the concept went into the presentation as five use cases any creator could picture.',
       },
       {
-        heading: 'The talk',
+        heading: 'The negotiation',
         body:
-          'Shashank and I worked on the presentation, Living Knowledge Systems, around a creator’s workday: the AI tools they already use, what those tools miss, and what changes when the creator owns the agent. On November 13 at W Hollywood, Shashank gave the address just before Michelle Phan’s keynote. One slide showed five ways a creator’s agent could work for fans:',
+          'The organizers’ first offer paired a 45-minute session with three days in the Creators’ Lounge, and it was more than we had budgeted. I countered with one day in the lounge and held on to the session, because time in front of creators was what we needed. The final package covered the Academy session and named Gaia a Premier Partner of LA Fashion Week. We agreed terms ten days before the event.',
+      },
+      {
+        heading: 'The presentation',
+        body:
+          'The deck, Living Knowledge Systems, opened with how creators already use AI and where generic tools fall short: they flatten a creator’s voice, they give creators no ownership of their data, and they pay nothing back. Then it showed what changes when a creator owns the agent. One slide listed five uses for fashion creators:',
         items: [
-          'A style advice chatbot that speaks in the creator’s own fashion voice.',
-          'A virtual personal shopper that matches the creator’s taste to each follower.',
-          'A drop assistant that tracks limited-edition releases and sends alerts.',
-          'A style quiz that builds a follower’s fashion profile.',
-          'A branded shopping guide to the creator’s picks, discounts and deals.',
+          'A style advice chatbot that answers in the creator’s voice.',
+          'A virtual personal shopper that matches the creator’s picks to each follower’s taste.',
+          'A drop assistant that tracks limited releases and sends alerts.',
+          'A style quiz that builds a profile for each follower.',
+          'A shopping guide to the creator’s favorite products, discounts and deals.',
         ],
       },
       {
-        heading: 'Making it happen',
+        heading: 'The day',
         body:
-          'In the ten days between the signed offer and the stage, I brought in Gaia’s operations and finance team for the agreement, delivered the brand kit and speaker materials to the organizers, joined the production calls, handled guest access, and got the final deck and our speaker to the venue on the day.',
+          'Gaia’s co-founder and COO gave the address in the 3:30 p.m. slot, right before Michelle Phan’s keynote. The closing slide made the case that creators should own, and be able to earn from, their identity, creativity and data.',
+      },
+      {
+        heading: 'Production',
+        body:
+          'In the ten days before the event, I worked through the contract and payment setup with Gaia’s operations and finance team, sent the organizers our brand kit and speaker materials, joined the production and filming calls, arranged guest access for our team and finished the deck. The final version went to the producers on the morning of the event.',
       },
       {
         heading: 'The results',
         body:
-          'Gaia shared the Creator360 program with speakers including Michelle Phan, and LA Fashion Week’s official recap listed Gaia among its Premier Partners, alongside Nike, Citi and Snapchat.',
+          'Gaia shared the program with Michelle Phan, Shopline and GuruNanda. LA Fashion Week’s official recap listed Gaia as one of six Premier Partners, alongside Nike, Citi and Snapchat.',
+      },
+      {
+        heading: 'Looking back',
+        body:
+          'The brief asked us to measure inbound interest, and we did not build a way to count it. Next time I would put a tracked link or QR code on the closing slide and follow up with an offer for creators, so every inquiry could be traced back to the event.',
       },
     ],
     gallery: [
-      { src: '/work/gaia-lafw-fashion-ideas.webp', alt: 'Shashank Sripada on stage beside a slide listing five fashion uses for AI agents, with the audience in the foreground', caption: 'Five ways a creator’s agent could work for fans' },
-      { src: '/work/gaia-lafw-agents-slide.webp', alt: 'Wide view of the stage with a slide of AI agents already in use, and the audience seated in front', caption: 'Gaia’s examples of AI agents already in use' },
-      { src: '/work/gaia-lafw-stage.webp', alt: 'The Gaia logo and Living Knowledge Systems title projected above the speaker and audience', caption: 'Living Knowledge Systems at W Hollywood' },
-      { src: '/work/gaia-lafw-audience.webp', alt: 'A photographer in the foreground shoots Shashank Sripada speaking on stage', caption: 'The Creator360 Influencer Academy' },
-      { src: '/work/gaia-lafw-backdrop.webp', alt: 'Three people in front of the Creator360 Influencer Academy and LAFW photo wall', caption: 'The Creator360 photo wall' },
+      { src: '/work/gaia-lafw-speaker.webp', alt: 'Gaia’s co-founder presenting on stage, with screens glowing behind him', caption: 'The address at W Hollywood' },
+      { src: '/work/gaia-lafw-fashion-ideas.webp', alt: 'Gaia’s co-founder on stage beside a slide listing five fashion uses for AI agents, with the audience in the foreground', caption: 'Five uses for fashion creators' },
+      { src: '/work/gaia-lafw-agents-slide.webp', alt: 'Wide view of the stage with a slide of AI agents already running, and the audience seated in front', caption: 'Agents already running on Gaia' },
+      { src: '/work/gaia-lafw-stage.webp', alt: 'The Gaia logo and the title Living Knowledge Systems projected above the speaker and audience', caption: 'Living Knowledge Systems' },
+      { src: '/work/gaia-lafw-close.webp', alt: 'Gaia’s co-founder speaking with a slide clicker in hand', caption: 'On stage' },
+      { src: '/work/gaia-lafw-audience.webp', alt: 'A photographer in the foreground shoots the speaker on stage', caption: 'From the audience' },
+      { src: '/work/gaia-lafw-full.webp', alt: 'Full-length view of the speaker on stage between plants and lounge chairs', caption: 'The Creator360 stage' },
+      { src: '/work/gaia-lafw-mid.webp', alt: 'The speaker mid-presentation with the clicker in view', caption: 'Mid-presentation' },
     ],
     galleryLayout: 'natural',
     coverage: [
