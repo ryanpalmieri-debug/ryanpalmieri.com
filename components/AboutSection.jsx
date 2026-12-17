@@ -15,7 +15,7 @@ export default function AboutSection() {
         <hr className="ed-rule" />
         <div className="ed-about-top">
           <figure className="ed-about-photo">
-            <img src="/headshot.png" alt="Ryan Palmieri" loading="lazy" />
+            <img src="/about-ryan.webp" alt="Ryan Palmieri speaking on a panel" loading="lazy" />
           </figure>
           <div>
             <p className="ed-about-kicker">About</p>
