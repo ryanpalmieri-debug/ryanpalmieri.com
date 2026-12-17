@@ -141,7 +141,7 @@ export const featuredProjects = [
     art: {
       kind: 'image',
       src: '/work/gaia-lafw-banner.webp',
-      alt: 'Gaia and LA Fashion Week logos side by side over a darkened stage photo',
+      alt: 'Gaia and LA Fashion Week logos side by side over a dark Gaia pattern',
     },
   },
   {
