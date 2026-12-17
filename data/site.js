@@ -733,10 +733,6 @@ export const caseStudies = {
     hero: { kind: 'image', src: '/work/gaia-lafw-hero.webp', alt: 'The Gaia icon and the LAFW logo side by side over a dark Gaia pattern' },
     myRole:
       'I ran the LA Fashion Week partnership for Gaia. I negotiated the package, developed the creator concept, worked on the presentation and produced Gaia’s appearance at the Creator360 Influencer Academy on November 13, 2024.',
-    stats: [
-      { metric: '16 days', label: 'From my introduction to the partnership to Gaia on stage' },
-      { metric: 'Premier Partner', label: 'Gaia’s billing in LA Fashion Week’s official recap, alongside Nike, Citi and Snapchat' },
-    ],
     sections: [
       {
         heading: 'The brief',
