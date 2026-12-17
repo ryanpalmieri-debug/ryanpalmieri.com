@@ -1088,7 +1088,7 @@ export const quotes = []
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
 export const workColumns = [
-  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'gaia-lafw', 'generosity-water', 'nike-swim'] },
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'gaia-lafw', 'nike-swim'] },
   { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'revup-america', 'round-up'] },
 ]
 
