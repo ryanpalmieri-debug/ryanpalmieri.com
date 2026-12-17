@@ -781,11 +781,6 @@ export const caseStudies = {
         body:
           'Gaia shared the program with Michelle Phan, Shopline and GuruNanda. LA Fashion Week’s official recap listed Gaia as one of six Premier Partners, alongside Nike, Citi and Snapchat.',
       },
-      {
-        heading: 'Looking back',
-        body:
-          'The brief asked us to measure inbound interest, and we did not build a way to count it. Next time I would put a tracked link or QR code on the closing slide and follow up with an offer for creators, so every inquiry could be traced back to the event.',
-      },
     ],
     gallery: [
       { src: '/work/gaia-lafw-speaker.webp', alt: 'Gaia’s co-founder presenting on stage, with screens glowing behind him', caption: 'The address at W Hollywood' },
