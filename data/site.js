@@ -37,7 +37,7 @@ export const home = {
     { metric: '111+', label: 'Gaia partnerships and integrations in one year', href: '/work/gaia-brand-success-2025' },
     { metric: '4,000', label: 'Tesoro community members in its first week, all organic', href: '/work/tesoro' },
     { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report', href: '/work/devspot' },
-    { metric: '3M+', label: 'Combined YouTube views for Money Talks: New Era episodes 1 and 2', href: '/work/money-talks' },
+    { metric: '3M+', label: 'Combined YouTube views for Money Talks: A New Era episodes 1 and 2', href: '/work/money-talks' },
   ],
 }
 
@@ -68,7 +68,7 @@ export const featuredProjects = [
   },
   {
     key: 'devspot',
-    title: 'DevSpot / PL_Genesis Hackathon',
+    title: 'DevSpot x PL_Genesis: Frontiers of Collaboration',
     caption: 'Brand & Growth Advisor',
     destinationMode: 'internal',
     slug: 'devspot',
@@ -81,7 +81,7 @@ export const featuredProjects = [
   },
   {
     key: 'tesoro',
-    title: 'Tesoro',
+    title: 'Tesoro: The Black Flag',
     caption: 'Brand Advisor',
     destinationMode: 'internal',
     slug: 'tesoro',
@@ -89,7 +89,7 @@ export const featuredProjects = [
   },
   {
     key: 'money-talks',
-    title: 'Money Talks',
+    title: 'Money Talks: A New Era',
     caption: 'Producer',
     destinationMode: 'internal',
     slug: 'money-talks',
@@ -97,7 +97,7 @@ export const featuredProjects = [
   },
   {
     key: 'dc-comics',
-    title: 'DC Comics',
+    title: 'DC Comics Presents Visionnaires',
     caption: 'Creator & Showrunner',
     destinationMode: 'internal',
     slug: 'dc-visionnaires',
@@ -105,7 +105,7 @@ export const featuredProjects = [
   },
   {
     key: 'apcia',
-    title: 'APCIA',
+    title: 'APCIA: Moments',
     caption: 'Creative',
     destinationMode: 'internal',
     slug: 'apcia',
@@ -113,7 +113,7 @@ export const featuredProjects = [
   },
   {
     key: 'generosity-water',
-    title: 'Generosity Water',
+    title: 'Gaia x Generosity Water',
     caption: 'Global Head of Marketing, Gaia',
     destinationMode: 'internal',
     slug: 'generosity-water',
@@ -217,7 +217,7 @@ export const proofCards = [
     foot: 'Episodes 1 & 2',
     image: '/work/money-talks.jpg',
     href: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
-    label: 'Money Talks: New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
+    label: 'Money Talks: A New Era — 3M+ combined views for episodes 1 and 2 — watch on YouTube',
   },
   {
     key: 'plg',
@@ -266,7 +266,7 @@ export const highlights = [
   },
   {
     date: 'August 2026',
-    headline: 'Money Talks: New Era returns on YouTube',
+    headline: 'Money Talks: A New Era returns on YouTube',
     blurb:
       'I produced the Las Vegas reality series. Its first two episodes have passed 3 million combined views on YouTube.',
     url: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
@@ -342,7 +342,7 @@ export const caseStudies = {
       { src: '/work/nike-swim-05.webp', alt: 'A woman in a black Nike logo-print one-piece lies along the pool edge, arms over her head' },
     ],
     nextSlug: 'money-talks',
-    nextTitle: 'Money Talks',
+    nextTitle: 'Money Talks: A New Era',
   },
   'revup-america': {
     layout: 'production',
@@ -460,12 +460,12 @@ export const caseStudies = {
     ],
     result: { metric: 'Up to 50%', label: 'Lower agent-fleet infrastructure costs in Quirq’s early tests (Sep 2026)' },
     nextSlug: 'tesoro',
-    nextTitle: 'Tesoro',
+    nextTitle: 'Tesoro: The Black Flag',
   },
   'tesoro': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'Tesoro',
+    title: 'Tesoro: The Black Flag',
     intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
     role: 'Brand Advisor',
     scope: 'Marketing & Creative',
@@ -517,12 +517,12 @@ export const caseStudies = {
       },
     ],
     nextSlug: 'devspot',
-    nextTitle: 'DevSpot / PL_Genesis',
+    nextTitle: 'DevSpot × PL_Genesis: Frontiers of Collaboration',
   },
   'devspot': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'DevSpot / PL_Genesis',
+    title: 'DevSpot × PL_Genesis: Frontiers of Collaboration',
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
     role: 'Brand & Growth Advisor',
     scope: 'Brand & Growth Marketing',
@@ -582,7 +582,7 @@ export const caseStudies = {
   'money-talks': {
     layout: 'production',
     category: 'Production',
-    title: 'Money Talks: New Era',
+    title: 'Money Talks: A New Era',
     intro: 'A returning reality series, released on YouTube.',
     role: 'Producer',
     scope: 'Television',
@@ -590,7 +590,7 @@ export const caseStudies = {
       kind: 'video',
       videoUrl: 'https://www.youtube.com/watch?v=VF4t9rtCj3w',
       poster: '/work/money-talks.jpg',
-      alt: 'Money Talks: New Era title card with host in sunglasses against a Las Vegas backdrop',
+      alt: 'Money Talks: A New Era title card with host in sunglasses against a Las Vegas backdrop',
       watchLabel: 'Watch the episode on YouTube',
     },
     myRole: 'Producer',
@@ -598,11 +598,11 @@ export const caseStudies = {
       {
         heading: 'The series',
         body:
-          'Money Talks: New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
+          'Money Talks: A New Era revives the reality series about Steve Stevens, the Las Vegas sports betting consultant known as the “Bookie Killer” and the first sports consultant to be featured on primetime television when the original Money Talks aired on CNBC. The new series follows Steve and his team at VIP Sports day to day and game to game, as they help bettors cut through the noise in a now multi-billion-dollar sports betting industry, from betting apps around the country to stacks of cash in Las Vegas. It premiered on VIP Sports’ YouTube channel in August 2026, and its first two episodes have passed 3 million combined views.',
       },
     ],
     nextSlug: 'apcia',
-    nextTitle: 'APCIA — Moments',
+    nextTitle: 'APCIA: Moments',
   },
   'gaia-brand-success-2025': {
     layout: 'brand',
@@ -663,7 +663,7 @@ export const caseStudies = {
   'dc-visionnaires': {
     layout: 'production',
     category: 'Production',
-    title: 'DC’s Visionnaires',
+    title: 'DC Comics Presents Visionnaires',
     intro: 'A documentary series about the artists behind DC Comics.',
     role: 'Creator & Showrunner',
     scope: 'Documentary series',
@@ -713,7 +713,7 @@ export const caseStudies = {
   'generosity-water': {
     layout: 'brand',
     category: 'Brand & Marketing',
-    title: 'Generosity Water',
+    title: 'Gaia × Generosity Water',
     intro: 'Bringing Gaia’s verifiable AI into real-world water infrastructure through a partnership with Generosity™.',
     role: 'Global Head of Marketing, Gaia',
     scope: 'Partnership & Campaign',
@@ -805,7 +805,7 @@ export const caseStudies = {
       },
     ],
     nextSlug: 'generosity-water',
-    nextTitle: 'Generosity Water',
+    nextTitle: 'Gaia × Generosity Water',
   },
   '4k-protocol': {
     layout: 'brand',
@@ -895,10 +895,80 @@ export const caseStudies = {
     nextSlug: 'gaia-brand-success-2025',
     nextTitle: 'Gaia',
   },
+  'center-common-ground': {
+    layout: 'brand',
+    category: 'Campaign',
+    title: 'Center for Common Ground: Pink Fist',
+    intro: 'A public art campaign that took one image, a pink fist and the word VOTE, onto billboards and streets across the country for the 2020 election.',
+    role: 'Director',
+    scope: 'Campaign & Media Rollout',
+    tile: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square' },
+    hero: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square, New York' },
+    myRole:
+      'I directed the Pink Fist campaign with Los Angeles artist Rick Robinson, taking his artwork from one image to billboards, street posters and an NFT collection in support of The Center for Common Ground.',
+    stats: [
+      { metric: '5', label: 'Cities with Pink Fist billboards and posters: New York, Los Angeles, San Francisco, Sacramento and Atlanta' },
+      { metric: 'Thousands', label: 'Posters, stickers and postcards sent to volunteers to put up in their own cities' },
+    ],
+    sections: [
+      {
+        heading: 'The challenge',
+        body:
+          'In 2020 the streets were full of people demanding social justice. The Center for Common Ground, a nonpartisan 501(c)(3) voting rights organization, needed that energy to show up at the ballot box, and it needed awareness and funds to make that happen.',
+      },
+      {
+        heading: 'The idea',
+        body:
+          'Rick Robinson’s Pink Fist started with the fist stencils that went up across Los Angeles that summer: tough, defiant and determined. He made it pink for love, added flowers for renewal, and set it against cement as a nod to the feet on the street. Over it went one word: VOTE. The message was simple enough for anyone to repeat.',
+      },
+      {
+        heading: 'The rollout',
+        body: 'The campaign ran from summer 2020 through Election Day.',
+        items: [
+          'Billboards in Times Square and Brooklyn in New York, on Hollywood Boulevard, in East LA and along the 405 freeway in Los Angeles, and in San Francisco, Sacramento and Atlanta.',
+          'An homage beside the John Lewis mural in Atlanta.',
+          'Thousands of posters, stickers and postcards for a network of volunteers to put up in their own cities.',
+          'Media partners including New Tradition Media, Marquee Media and 10K Advertising.',
+          'Every sighting shared on Instagram and in The People’s Space, so the campaign kept spreading online.',
+        ],
+      },
+      {
+        heading: 'On-chain',
+        body:
+          'The campaign then moved into digital collectibles. Pink Fist Sculptures, Robinson’s first NFT collection, carried the same message to a new audience.',
+      },
+      {
+        heading: 'The results',
+        body:
+          'Pink Fist became a symbol of the 2020 election, appearing in Times Square, on Hollywood Boulevard and beside the John Lewis mural, while raising awareness and funds for The Center for Common Ground.',
+      },
+    ],
+    gallery: [
+      { src: '/work/pinkfist-times-square.webp', alt: 'Pink Fist VOTE billboards above a Times Square intersection', caption: 'Times Square, New York' },
+      { src: '/work/pinkfist-la-billboards.webp', alt: 'Two large Pink Fist VOTE billboards on a building wall in Los Angeles', caption: 'Los Angeles' },
+      { src: '/work/pinkfist-405.webp', alt: 'Pink Fist VOTE billboards seen from traffic on a Los Angeles freeway', caption: 'The 405 freeway' },
+      { src: '/work/pinkfist-john-lewis-mural.webp', alt: 'The John Lewis HERO mural in Atlanta with a small Pink Fist poster at its base', caption: 'Homage at the John Lewis mural, Atlanta' },
+      { src: '/work/pinkfist-mobile-billboard.webp', alt: 'A truck with a Pink Fist VOTE billboard parked in a city street', caption: 'A mobile billboard on the street' },
+      { src: '/work/pinkfist-street-posters.webp', alt: 'Pink Fist VOTE posters on street poles outside a city building', caption: 'Street posters put up by volunteers' },
+      { src: '/work/pinkfist-sculpture.webp', alt: 'A pink fist sculpture among potted plants', caption: 'A Pink Fist sculpture' },
+      { src: '/work/pinkfist-rollout.webp', alt: 'A collage of Pink Fist VOTE billboards across several cities', caption: 'The rollout' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: '#PinkFist',
+        note: 'The campaign on Rick Robinson’s Primitive Pop site, with photos from every city.',
+        url: 'https://www.primitivepop.net/pink-fist',
+        linkLabel: 'Visit Primitive Pop',
+      },
+    ],
+    nextSlug: 'apcia',
+    nextTitle: 'APCIA: Moments',
+  },
   'apcia': {
     layout: 'production',
     category: 'Commercial',
-    title: 'APCIA — Moments',
+    title: 'APCIA: Moments',
     intro: 'A 60-second spot for the American Property Casualty Insurance Association, set in the aftermath of a disaster.',
     role: 'Creative',
     scope: 'Commercial',
@@ -917,7 +987,7 @@ export const caseStudies = {
       },
     ],
     nextSlug: 'dc-visionnaires',
-    nextTitle: 'DC’s Visionnaires',
+    nextTitle: 'DC Comics Presents Visionnaires',
   },
 }
 

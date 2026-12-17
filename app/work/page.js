@@ -1,6 +1,7 @@
 import ProjectTile from '../../components/ProjectTile'
 import { featuredProjects, featuredSlugs, caseStudies } from '../../data/site'
 import { works as staticWorks } from '../../data/works'
+import { applyLegacyFixes } from '../../data/legacyFixes'
 import { client } from '../../lib/sanity/client'
 import { worksQuery } from '../../lib/sanity/queries'
 
@@ -21,11 +22,11 @@ async function getArchiveWorks() {
 
 export default async function WorkPage() {
   const all = await getArchiveWorks()
-  const archive = all.filter((w) => !featuredSlugs.includes(w.slug))
+  const archive = all.filter((w) => !featuredSlugs.includes(w.slug)).map((w) => applyLegacyFixes(w.slug, w))
 
   const archiveTiles = archive.map((w) => ({
     key: w.slug,
-    title: w.title,
+    title: caseStudies[w.slug]?.title || w.title,
     caption: caseStudies[w.slug]?.role || w.role || w.category || w.client || '',
     destinationMode: 'internal',
     slug: w.slug,
