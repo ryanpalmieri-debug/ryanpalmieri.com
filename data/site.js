@@ -133,6 +133,19 @@ export const featuredProjects = [
     },
   },
   {
+    key: 'gaia-lafw',
+    title: 'Gaia x LA Fashion Week',
+    caption: 'Creative Director, Gaia',
+    destinationMode: 'internal',
+    slug: 'gaia-la-fashion-week',
+    art: {
+      kind: 'image',
+      src: '/work/gaia-lafw-stage.webp',
+      alt: 'The Gaia logo projected above a speaker and audience at the Creator360 Influencer Academy, LA Fashion Week',
+      position: 'center 8%',
+    },
+  },
+  {
     key: 'quirq-openai',
     title: 'Quirq × OpenAI',
     caption: 'Marketing strategy',
@@ -710,6 +723,86 @@ export const caseStudies = {
     nextSlug: 'revup-america',
     nextTitle: 'RevUp America',
   },
+  'gaia-la-fashion-week': {
+    layout: 'brand',
+    category: 'Partnerships & Events',
+    title: 'Gaia × LA Fashion Week',
+    intro: 'Taking decentralized AI to fashion and beauty creators on the Creator360 Influencer Academy stage at LA Fashion Week.',
+    role: 'Creative Director, Gaia',
+    scope: 'Partnership & Event',
+    period: 'Nov 2024',
+    hero: { kind: 'image', src: '/work/gaia-lafw-speaker.webp', alt: 'Gaia co-founder Shashank Sripada presenting on stage at the Creator360 Influencer Academy, with screens glowing behind him' },
+    myRole:
+      'I led Gaia’s side of the LA Fashion Week partnership from Los Angeles. I negotiated the package, shaped the creator story and the presentation with co-founder Shashank Sripada, and ran the materials, logistics and follow-up that put Gaia on stage 16 days after I was brought in.',
+    stats: [
+      { metric: '16 days', label: 'From my introduction to the partnership to Gaia on stage' },
+      { metric: 'Premier Partner', label: 'Gaia’s listing in LA Fashion Week’s official recap, alongside Nike, Citi and Snapchat' },
+      { metric: '5', label: 'Fashion uses for a creator’s own AI agent, shown on stage' },
+    ],
+    sections: [
+      {
+        heading: 'The challenge',
+        body:
+          'Gaia is a decentralized AI network. Fashion and beauty creators had little reason to care how a network of computers works, and many were wary of AI. The brief was to show them what an AI agent of their own could do for their followers and for the brands they work with.',
+      },
+      {
+        heading: 'The idea',
+        body:
+          'I started with a question a fashion creator could answer. A follower tells you what they like to wear: how would you put together an outfit for them from a brand’s current collection? If a creator’s AI could do that with the creator’s own eye for style, decentralized AI stopped being abstract.',
+      },
+      {
+        heading: 'The deal',
+        body:
+          'Shashank brought me in to move an early conversation with LA Fashion Week forward. The first proposal was built around a three-day lounge activation and went past our budget. I kept the part that mattered, time on stage in front of creators, and traded away the space. The signed package put Gaia on the Creator360 Influencer Academy program and named it a Premier Partner of LA Fashion Week.',
+      },
+      {
+        heading: 'The talk',
+        body:
+          'Shashank and I worked on the presentation, Living Knowledge Systems, around a creator’s workday: the AI tools they already use, what those tools miss, and what changes when the creator owns the agent. On November 13 at W Hollywood, Shashank gave the address just before Michelle Phan’s keynote. One slide showed five ways a creator’s agent could work for fans:',
+        items: [
+          'A style advice chatbot that speaks in the creator’s own fashion voice.',
+          'A virtual personal shopper that matches the creator’s taste to each follower.',
+          'A drop assistant that tracks limited-edition releases and sends alerts.',
+          'A style quiz that builds a follower’s fashion profile.',
+          'A branded shopping guide to the creator’s picks, discounts and deals.',
+        ],
+      },
+      {
+        heading: 'Making it happen',
+        body:
+          'In the ten days between the signed offer and the stage, I brought in Gaia’s operations and finance team for the agreement, delivered the brand kit and speaker materials to the organizers, joined the production calls, handled guest access, and got the final deck and our speaker to the venue on the day.',
+      },
+      {
+        heading: 'The results',
+        body:
+          'Gaia shared the Creator360 program with speakers including Michelle Phan, and LA Fashion Week’s official recap listed Gaia among its Premier Partners, alongside Nike, Citi and Snapchat.',
+      },
+    ],
+    gallery: [
+      { src: '/work/gaia-lafw-fashion-ideas.webp', alt: 'Shashank Sripada on stage beside a slide listing five fashion uses for AI agents, with the audience in the foreground', caption: 'Five ways a creator’s agent could work for fans' },
+      { src: '/work/gaia-lafw-agents-slide.webp', alt: 'Wide view of the stage with a slide of AI agents already in use, and the audience seated in front', caption: 'Gaia’s examples of AI agents already in use' },
+      { src: '/work/gaia-lafw-stage.webp', alt: 'The Gaia logo and Living Knowledge Systems title projected above the speaker and audience', caption: 'Living Knowledge Systems at W Hollywood' },
+      { src: '/work/gaia-lafw-audience.webp', alt: 'A photographer in the foreground shoots Shashank Sripada speaking on stage', caption: 'The Creator360 Influencer Academy' },
+      { src: '/work/gaia-lafw-backdrop.webp', alt: 'Three people in front of the Creator360 Influencer Academy and LAFW photo wall', caption: 'The Creator360 photo wall' },
+    ],
+    galleryLayout: 'natural',
+    coverage: [
+      {
+        label: 'LAFW by N4XT Experiences returned for its third season at W Hollywood',
+        note: 'LA Fashion Week’s official recap, listing Gaia as a Premier Partner. PR Newswire, November 2024.',
+        url: 'https://www.prnewswire.com/news-releases/lafw-by-n4xt-experiences-returned-for-its-third-season-with-exclusive-pop-ups-panels-presentations-and-shows-at-w-hollywood-302312100.html',
+        linkLabel: 'Read on PR Newswire',
+      },
+      {
+        label: 'LA Fashion Week returns: a dazzling showcase of style, innovation and emerging talent',
+        note: 'Ritz Herald on the season and its premier partners, including Gaia. November 2024.',
+        url: 'https://ritzherald.com/la-fashion-week-returns-a-dazzling-showcase-of-style-innovation-and-emerging-talent/',
+        linkLabel: 'Read on Ritz Herald',
+      },
+    ],
+    nextSlug: 'generosity-water',
+    nextTitle: 'Gaia × Generosity Water',
+  },
   'generosity-water': {
     layout: 'brand',
     category: 'Brand & Marketing',
@@ -804,8 +897,8 @@ export const caseStudies = {
         linkLabel: 'Read on AiThority',
       },
     ],
-    nextSlug: 'generosity-water',
-    nextTitle: 'Gaia × Generosity Water',
+    nextSlug: 'gaia-la-fashion-week',
+    nextTitle: 'Gaia × LA Fashion Week',
   },
   '4k-protocol': {
     layout: 'brand',
@@ -899,59 +992,54 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Campaign',
     title: 'Center for Common Ground: Pink Fist',
-    intro: 'A public art campaign that took one image, a pink fist and the word VOTE, onto billboards and streets across the country for the 2020 election.',
-    role: 'Director',
-    scope: 'Campaign & Media Rollout',
+    intro: 'Brand and creative for the 2022 midterm campaign that carried Rick Robinson’s Pink Fist, a VOTE image that spread across the country in 2020, into an NFT collection supporting The Center for Common Ground.',
+    role: 'Brand & Creative Consultant',
+    scope: 'Brand, Creative & NFT Launch',
+    period: '2022 midterms',
     tile: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square' },
     hero: { kind: 'image', src: '/work/pinkfist-times-square-nasdaq.webp', alt: 'The Pink Fist VOTE artwork on the Nasdaq tower in Times Square, New York' },
     myRole:
-      'I directed the Pink Fist campaign with Los Angeles artist Rick Robinson, taking his artwork from one image to billboards, street posters and an NFT collection in support of The Center for Common Ground.',
-    stats: [
-      { metric: '5', label: 'Cities with Pink Fist billboards and posters: New York, Los Angeles, San Francisco, Sacramento and Atlanta' },
-      { metric: 'Thousands', label: 'Posters, stickers and postcards sent to volunteers to put up in their own cities' },
-    ],
+      'I was the brand and creative consultant on Pink Fist for the 2022 midterms, working with Los Angeles artist Rick Robinson to take the image from the streets to an NFT collection and media rollout supporting The Center for Common Ground.',
     sections: [
       {
         heading: 'The challenge',
         body:
-          'In 2020 the streets were full of people demanding social justice. The Center for Common Ground, a nonpartisan 501(c)(3) voting rights organization, needed that energy to show up at the ballot box, and it needed awareness and funds to make that happen.',
+          'The Center for Common Ground is a nonpartisan 501(c)(3) voting rights organization that mobilizes underrepresented communities. For the 2022 midterms it needed awareness and funds, and a way to reach people who do not usually hear from voting campaigns.',
+      },
+      {
+        heading: 'The starting point',
+        body:
+          'Pink Fist already had a following. Robinson made it in 2020, inspired by the fist stencils that went up across Los Angeles: pink for love, flowers for renewal, cement for the feet on the street, and one word over it, VOTE. That year it ran on billboards in Times Square and Brooklyn, on Hollywood Boulevard, along the 405 freeway, and in San Francisco, Sacramento and Atlanta, carried by volunteers with thousands of posters, stickers and postcards.',
       },
       {
         heading: 'The idea',
         body:
-          'Rick Robinson’s Pink Fist started with the fist stencils that went up across Los Angeles that summer: tough, defiant and determined. He made it pink for love, added flowers for renewal, and set it against cement as a nod to the feet on the street. Over it went one word: VOTE. The message was simple enough for anyone to repeat.',
+          'For the midterms, we took a symbol people already knew into a new format. Pink Fist Sculptures, Robinson’s first NFT collection, kept the same simple message and gave collectors a new way to support voting rights.',
       },
       {
-        heading: 'The rollout',
-        body: 'The campaign ran from summer 2020 through Election Day.',
+        heading: 'What I did',
         items: [
-          'Billboards in Times Square and Brooklyn in New York, on Hollywood Boulevard, in East LA and along the 405 freeway in Los Angeles, and in San Francisco, Sacramento and Atlanta.',
-          'An homage beside the John Lewis mural in Atlanta.',
-          'Thousands of posters, stickers and postcards for a network of volunteers to put up in their own cities.',
-          'Media partners including New Tradition Media, Marquee Media and 10K Advertising.',
-          'Every sighting shared on Instagram and in The People’s Space, so the campaign kept spreading online.',
+          'Shaped the brand and message for the midterm campaign, keeping VOTE at the center.',
+          'Directed the creative for the NFT collection and its launch site, pinkfistnft.com.',
+          'Planned the media rollout that introduced the collection to voters, collectors and the art world.',
+          'Tied every piece back to The Center for Common Ground, so the campaign raised awareness for its work.',
         ],
-      },
-      {
-        heading: 'On-chain',
-        body:
-          'The campaign then moved into digital collectibles. Pink Fist Sculptures, Robinson’s first NFT collection, carried the same message to a new audience.',
       },
       {
         heading: 'The results',
         body:
-          'Pink Fist became a symbol of the 2020 election, appearing in Times Square, on Hollywood Boulevard and beside the John Lewis mural, while raising awareness and funds for The Center for Common Ground.',
+          'Pink Fist moved from billboards and street posters into digital collectibles, giving The Center for Common Ground a second campaign built on an image people already recognized.',
       },
     ],
     gallery: [
-      { src: '/work/pinkfist-times-square.webp', alt: 'Pink Fist VOTE billboards above a Times Square intersection', caption: 'Times Square, New York' },
-      { src: '/work/pinkfist-la-billboards.webp', alt: 'Two large Pink Fist VOTE billboards on a building wall in Los Angeles', caption: 'Los Angeles' },
-      { src: '/work/pinkfist-405.webp', alt: 'Pink Fist VOTE billboards seen from traffic on a Los Angeles freeway', caption: 'The 405 freeway' },
+      { src: '/work/pinkfist-times-square.webp', alt: 'Pink Fist VOTE billboards above a Times Square intersection', caption: 'Times Square, New York, 2020' },
+      { src: '/work/pinkfist-la-billboards.webp', alt: 'Two large Pink Fist VOTE billboards on a building wall in Los Angeles', caption: 'Los Angeles, 2020' },
+      { src: '/work/pinkfist-405.webp', alt: 'Pink Fist VOTE billboards seen from traffic on a Los Angeles freeway', caption: 'The 405 freeway, 2020' },
       { src: '/work/pinkfist-john-lewis-mural.webp', alt: 'The John Lewis HERO mural in Atlanta with a small Pink Fist poster at its base', caption: 'Homage at the John Lewis mural, Atlanta' },
-      { src: '/work/pinkfist-mobile-billboard.webp', alt: 'A truck with a Pink Fist VOTE billboard parked in a city street', caption: 'A mobile billboard on the street' },
+      { src: '/work/pinkfist-mobile-billboard.webp', alt: 'A truck with a Pink Fist VOTE billboard parked in a city street', caption: 'A mobile billboard' },
       { src: '/work/pinkfist-street-posters.webp', alt: 'Pink Fist VOTE posters on street poles outside a city building', caption: 'Street posters put up by volunteers' },
       { src: '/work/pinkfist-sculpture.webp', alt: 'A pink fist sculpture among potted plants', caption: 'A Pink Fist sculpture' },
-      { src: '/work/pinkfist-rollout.webp', alt: 'A collage of Pink Fist VOTE billboards across several cities', caption: 'The rollout' },
+      { src: '/work/pinkfist-rollout.webp', alt: 'A collage of Pink Fist VOTE billboards across several cities', caption: 'Pink Fist across the country' },
     ],
     galleryLayout: 'natural',
     coverage: [
@@ -1001,7 +1089,7 @@ export const quotes = []
 /** Slugs of archive entries already represented by a featured tile. */
 /** Homepage work section: three columns, four tiles each, by project key. */
 export const workColumns = [
-  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'generosity-water', 'nike-swim'] },
+  { key: 'marketing-brand', heading: 'Marketing & Brand', items: ['gaia', 'quirq', 'quirq-openai', 'tesoro', 'devspot', 'gaia-samsung', 'gaia-lafw', 'generosity-water', 'nike-swim'] },
   { key: 'content', heading: 'Content', items: ['money-talks', 'apcia', 'dc-comics', 'revup-america', 'round-up'] },
 ]
 
