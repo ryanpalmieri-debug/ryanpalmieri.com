@@ -669,6 +669,32 @@ export const caseStudies = {
       { src: '/work/gaia-token2049.png', alt: 'Gaia booth at TOKEN2049 with an illuminated logo wall, hanging plants, and a Living Knowledge Systems display', caption: 'TOKEN2049 booth' },
       { src: '/work/gaia-builder-day.png', alt: 'Gaia Builder Day event branding', caption: 'Builder Day' },
     ],
+    coverage: [
+      {
+        label: 'The founder betting on a decentralized future for AI',
+        note: 'Forbes profile of Gaia CEO Matt Wright and the company’s co-founders. September 2025.',
+        url: 'https://www.forbes.com/sites/amyguttman/2025/09/01/the-founder-betting-on-a-decentralized-future-for-ai/',
+        linkLabel: 'Read on Forbes',
+      },
+      {
+        label: 'Gaia Labs enters crypto hardware race with AI-powered Web3 phone',
+        note: 'Cointelegraph on the launch of the Gaia AI Phone. September 2025.',
+        url: 'https://cointelegraph.com/news/web3-gaia-hardware-crypto-phones-consoles',
+        linkLabel: 'Read on Cointelegraph',
+      },
+      {
+        label: 'The renaissance returns with decentralized AI',
+        note: 'Opinion column by Gaia CEO Matt Wright in Cointelegraph. June 2025.',
+        url: 'https://cointelegraph.com/opinion/renaissance-decentralized-ai',
+        linkLabel: 'Read on Cointelegraph',
+      },
+      {
+        label: 'Gaia is building ‘living knowledge systems’ for AI agents',
+        note: 'Sponsored feature in Decrypt with Matt Wright on Gaia’s vision for AI agents. January 2025.',
+        url: 'https://decrypt.co/297060/gaia-is-building-living-knowledge-systems-for-ai-agents',
+        linkLabel: 'Read on Decrypt',
+      },
+    ],
     nextSlug: 'quirq',
     nextTitle: 'Quirq',
   },
