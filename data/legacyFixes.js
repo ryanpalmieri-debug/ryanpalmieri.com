@@ -23,6 +23,12 @@ export const legacyFixes = {
     // "seeded the 111+ ecosystem integrations") are removed until sourced.
     dropParagraphsContaining: ['became a reference point'],
   },
+  'we-live-outside': {
+    replace: [
+      ['Feature film trailer capturing the spirit of adventure and wilderness.',
+        'Trailer for a feature film about the homelessness crisis in Los Angeles.'],
+    ],
+  },
   'dc-daily': {
     replace: [
       ['DC Daily — Live Show', 'DC Daily: Live Show'],
