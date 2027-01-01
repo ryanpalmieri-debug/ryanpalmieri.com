@@ -6,7 +6,7 @@
  */
 export const legacyFixes = {
   'first-autonomous-agents-hackathon': {
-    role: 'Head of Marketing',
+    role: 'Global Head of Marketing, Gaia',
     replace: [
       ['Designing the world’s first fully autonomous hackathon event — where AI agents competed alongside humans.',
         'A global, remote hackathon where AI agents competed alongside humans.'],

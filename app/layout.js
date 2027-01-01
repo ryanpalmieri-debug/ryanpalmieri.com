@@ -13,7 +13,7 @@ const personJsonLd = {
   name: site.name,
   url: 'https://www.ryanpalmieri.com',
   image: 'https://www.ryanpalmieri.com/about-ryan-headshot.webp',
-  jobTitle: 'Brand & Marketing Leader',
+  jobTitle: 'Head of Marketing',
   description: home.positioning,
   knowsAbout: home.disciplines,
   address: { '@type': 'PostalAddress', addressLocality: 'Los Angeles', addressRegion: 'CA', addressCountry: 'US' },
@@ -22,7 +22,7 @@ const personJsonLd = {
 
 export const metadata = {
   metadataBase: new URL('https://www.ryanpalmieri.com'),
-  title: 'Ryan Palmieri — Brand & Marketing Leader',
+  title: 'Ryan Palmieri — Head of Marketing, Brand Strategy & Growth',
   description:
     "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   icons: {
@@ -33,7 +33,7 @@ export const metadata = {
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
   },
   openGraph: {
-    title: 'Ryan Palmieri — Brand & Marketing Leader',
+    title: 'Ryan Palmieri — Head of Marketing, Brand Strategy & Growth',
     description:
       "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials.",
     type: 'website',
@@ -50,7 +50,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ryan Palmieri — Brand & Marketing Leader',
+    title: 'Ryan Palmieri — Head of Marketing, Brand Strategy & Growth',
     description:
       'Storyteller building brands and marketing engines for the machine age.',
     images: ['/og.png'],
