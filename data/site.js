@@ -6,11 +6,11 @@
 
 export const site = {
   name: 'Ryan Palmieri',
-  title: 'Ryan Palmieri — Brand & Marketing Leader',
+  title: 'Ryan Palmieri — Head of Marketing, Brand Strategy & Growth',
   description:
     "I'm Ryan Palmieri. I build brands and lead marketing teams. I also produce television and commercials. Los Angeles · Former Global Head of Marketing at Gaia.",
   email: 'ryanpalmieri@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/ryan-palmieri-715190213/',
+  linkedin: 'https://www.linkedin.com/in/ryan-palmieri/',
   calendly: 'https://calendly.com/ryanpalmieri/30min',
   availability:
     "I'm open to brand and marketing leadership roles, fractional CMO engagements, and select projects.",
@@ -28,12 +28,12 @@ export const home = {
     'Creative Direction',
   ],
   location: 'Los Angeles',
-  currentRole: 'Principal, independent brand & marketing practice',
+  currentRole: 'Principal, Marketing & Brand Strategy',
   positioning:
     'Brand and go-to-market leader for AI and frontier-tech companies.',
   status: 'Open to full-time CMO roles, fractional CMO engagements, and select creative projects',
   results: [
-    { metric: '700K+', label: 'Gaia network nodes, up from 50K in one year, while I led global marketing', href: '/work/gaia-brand-success-2025' },
+    { metric: '710K', label: 'Gaia network nodes, up from 50K in one year, while I led global marketing', href: '/work/gaia-brand-success-2025' },
     { metric: '111+', label: 'Gaia partnerships and integrations in one year', href: '/work/gaia-brand-success-2025' },
     { metric: '4,000', label: 'Tesoro community members in its first week, all organic', href: '/work/tesoro' },
     { metric: '2,477', label: 'Builders registered for Protocol Labs’ PL_Genesis hackathon, per DevSpot’s H1 2026 report', href: '/work/devspot' },
@@ -69,7 +69,7 @@ export const featuredProjects = [
   {
     key: 'devspot',
     title: 'DevSpot x PL_Genesis: Frontiers of Collaboration',
-    caption: 'Brand & Growth Advisor',
+    caption: 'Marketing & Brand Consultant',
     destinationMode: 'internal',
     slug: 'devspot',
     art: {
@@ -82,7 +82,7 @@ export const featuredProjects = [
   {
     key: 'tesoro',
     title: 'Tesoro: The Black Flag',
-    caption: 'Brand Advisor',
+    caption: 'Marketing & Brand Advisor',
     destinationMode: 'internal',
     slug: 'tesoro',
     art: { kind: 'image', src: '/work/tesoro-armada-tile.jpg', alt: 'The Tesoro wordmark in gold over a black flag and a gathering armada on a stormy sea' },
@@ -98,7 +98,7 @@ export const featuredProjects = [
   {
     key: 'dc-comics',
     title: 'DC Comics Presents Visionnaires',
-    caption: 'Creator & Showrunner',
+    caption: 'Creator & Senior Producer',
     destinationMode: 'internal',
     slug: 'dc-visionnaires',
     art: { kind: 'image', src: '/work/dc-visionnaires-cms.png', alt: 'Artist Jorge Jiménez walking outdoors in the DC Visionnaires episode' },
@@ -197,7 +197,7 @@ export const proofCards = [
     key: 'tesoro',
     kicker: 'Financial Times · Dec 2026',
     title: 'Tesoro brings Streamex gold to Robinhood Chain',
-    foot: 'Brand advisor',
+    foot: 'Marketing & brand advisor',
     image: '/work/tesoro-blackflag.jpg',
     href: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
     label: 'Tesoro brings Streamex gold to Robinhood Chain — read the FT announcement',
@@ -214,12 +214,12 @@ export const proofCards = [
   {
     key: 'gaia',
     kicker: 'Gaia · Network nodes',
-    metric: '50K → 700K+',
+    metric: '50K → 710K',
     foot: 'In one year · Case study',
     image: '/work/gaia-brand.webp',
     href: '/work/gaia-brand-success-2025',
     internal: true,
-    label: 'Gaia’s network grew from 50K to 700K+ nodes in one year — read the case study',
+    label: 'Gaia’s network grew from 50K to 710K nodes in one year — read the case study',
   },
   {
     key: 'money',
@@ -248,7 +248,7 @@ export const highlights = [
     date: 'December 2026',
     headline: 'Tesoro brings Streamex gold to Robinhood Chain',
     blurb:
-      'I advise Tesoro on brand and launch communications. It announced $TORO V2 — bringing Streamex gold to Robinhood Chain — on FT.com.',
+      'I advise Tesoro on brand and customer acquisition. It announced $TORO V2 — bringing Streamex gold to Robinhood Chain — on FT.com.',
     url: 'https://markets.ft.com/data/announce/detail?dockey=600-202612010830DGAP____CORPNEWS_corporate_2445232_en-1',
     linkLabel: 'Read the FT announcement',
   },
@@ -288,7 +288,7 @@ export const highlights = [
     date: 'Spring 2026',
     headline: 'Protocol Labs’ PL_Genesis hackathon',
     blurb:
-      'I oversaw marketing for Frontiers of Collaboration, Protocol Labs’ global hackathon. The event awarded more than $150,000 in prizes.',
+      'I directed marketing for Frontiers of Collaboration, Protocol Labs’ global hackathon. It drew 2,477 registrations and 572 project submissions, beating its targets by 24% and 27%.',
     url: 'https://app.blockworks.com/report/state-of-filecoin-q3-2025',
     linkLabel: 'Read the Blockworks report',
   },
@@ -297,23 +297,23 @@ export const highlights = [
 export const about = {
   heading: 'I build brands and lead marketing teams.',
   intro:
-    'I’m Ryan Palmieri, a brand and marketing leader based in Los Angeles. My work spans company positioning, marketing leadership, television, and commercials.',
+    'I’m Ryan Palmieri, a marketing executive based in Los Angeles with more than 15 years across technology, advertising, and entertainment.',
   sections: [
     {
       label: 'Brand & Marketing',
       body:
-        'I help frontier tech companies define their story and bring it to market. My experience includes leading global teams for established companies and startups.',
+        'I was promoted from creative and production roles to lead marketing at two companies, most recently building Gaia’s global marketing organization across the US, Europe, and Asia. Today I advise founders on brand strategy, product launches, and customer acquisition.',
     },
     {
       label: 'Creative Leadership & Production',
       body:
-        'More than a decade in film and television production shapes how I lead creative work. I’ve directed a documentary series and supervised campaigns for Warner Bros. and DC, and produced national campaigns for Nike and Adidas. I take creative work from brief through launch, and I’m a member of the Television Academy.',
+        'Producing national commercials and original programming taught me which ideas hold an audience’s attention before a campaign budget is committed. As a senior producer at Warner Bros. (Telepictures and DC Entertainment), I developed the DC Visionnaires documentary series and produced DC FanDome panels with talent on three continents. As an independent producer I’ve overseen budgets of more than $1M and crews of 50+, and at RadicalMedia I coordinated 30+ commercials a year, including work for Nike and Adidas. I’m a member of the Television Academy.',
     },
   ],
   roles: [
-    { org: 'Tesoro', role: 'Brand Advisor' },
+    { org: 'Tesoro', role: 'Marketing & Brand Advisor' },
     { org: 'Quirq', role: 'Fractional CMO' },
-    { org: 'DevSpot / Protocol Labs', role: 'Brand & Growth Advisor' },
+    { org: 'DevSpot', role: 'Marketing & Brand Consultant' },
     { org: 'Gaia', role: 'Global Head of Marketing' },
   ],
   resumeUrl: '/ryan-palmieri-resume.pdf',
@@ -404,7 +404,7 @@ export const caseStudies = {
       alt: 'Quirq workspace topology: glowing session clusters for Claude Code, Cursor, and Codex orbiting the quirq mark',
     },
     myRole:
-      'As fractional CMO, I set go-to-market priorities with the CEO, CSO, and CTO, led the rebrand from XO Builders to Quirq, shaped how the company explains its work in AI agents, and led the marketing around its collaboration with OpenAI, including the announcement that ran alongside OpenAI’s Agents API public beta launch.',
+      'As fractional CMO, I led Quirq’s rebrand from XO Builders and its beta launch, set go-to-market priorities with the CEO, CSO, and CTO, and directed the marketing campaign announcing Quirq’s early access to OpenAI’s Agents API, which ran alongside the API’s public beta launch.',
     sections: [
       {
         heading: 'From XO Builders to Quirq',
@@ -478,8 +478,8 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Tesoro: The Black Flag',
-    intro: 'Brand and launch marketing for an onchain financial platform on Robinhood Chain.',
-    role: 'Brand Advisor',
+    intro: 'Brand and launch marketing for a creator launchpad built on Robinhood Chain.',
+    role: 'Marketing & Brand Advisor',
     scope: 'Marketing & Creative',
     hero: {
       kind: 'image',
@@ -487,7 +487,7 @@ export const caseStudies = {
       alt: 'A black flag streams over stormy seas as tall ships gather under dark clouds and drifting gold embers',
     },
     myRole:
-      'As brand advisor, I developed Tesoro’s brand identity and launch communications, coordinating creative, distribution, and community for its launch on Robinhood Chain.',
+      'As marketing and brand advisor, I developed Tesoro’s brand identity and launch strategy with the founders. I advise on customer acquisition and oversee the agencies responsible for public relations and community growth.',
     stats: [
       { metric: '0 → 4,000', label: 'Community members in the first week, all organic' },
       { metric: '193K', label: 'Impressions on X in three months (Sep–Dec 2026)' },
@@ -536,16 +536,16 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: 'DevSpot × PL_Genesis: Frontiers of Collaboration',
     intro: 'Marketing for Frontiers of Collaboration, the flagship hackathon from Protocol Labs.',
-    role: 'Brand & Growth Advisor',
-    scope: 'Brand & Growth Marketing',
-    period: 'Nov 2025 – Apr 2026',
+    role: 'Marketing & Brand Consultant',
+    scope: 'Marketing & Brand',
+    period: '2026',
     hero: {
       kind: 'image',
       src: '/work/devspot-plgenesis.webp',
       alt: 'PL_Genesis: Frontiers of Collaboration hackathon site — an astronaut in a lawn chair on the moon looking at Earth',
     },
     myRole:
-      'As brand and growth advisor to DevSpot and Protocol Labs, I developed the brand and growth campaigns for PL_Genesis: Frontiers of Collaboration, Protocol Labs’ flagship global hackathon, and helped reposition DevSpot’s hackathon platform for developers in AI, enterprise software, and biotech.',
+      'As marketing and brand consultant to DevSpot, I directed marketing for PL_Genesis: Frontiers of Collaboration, Protocol Labs’ flagship global developer competition. It attracted 2,477 registrations and 572 project submissions, beating its targets by 24% and 27%. I also developed DevSpot’s acquisition pitch for Protocol Labs.',
     sections: [
       {
         heading: 'The hackathon',
@@ -555,12 +555,12 @@ export const caseStudies = {
       {
         heading: 'The field',
         body:
-          'Builders from more than 70 countries created 880 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
+          'Builders from more than 70 countries submitted 572 projects across 22 challenges. The judging panel included Protocol Labs founder Juan Benet alongside leaders from Flow, NEAR, Starknet, Lit Protocol, Matter Labs, Storacha, and Consensys.',
       },
     ],
     stats: [
       { metric: '2,477', label: 'Builders registered' },
-      { metric: '70+', label: 'Countries represented' },
+      { metric: '572', label: 'Projects submitted' },
       { metric: '$155K+', label: 'Prize pool' },
     ],
     coverage: [
@@ -620,15 +620,15 @@ export const caseStudies = {
     layout: 'brand',
     category: 'Brand & Marketing',
     title: 'Gaia',
-    intro: 'Building Gaia’s brand and global marketing team as its network grew from 50,000 to more than 700,000 nodes in one year.',
+    intro: 'Building Gaia’s brand and global marketing team as its network grew from 50,000 to 710,000 nodes in one year.',
     role: 'Global Head of Marketing',
     scope: 'Brand, Marketing & Community',
     period: 'Aug 2024 – Jan 2026',
     hero: { kind: 'image', src: '/work/gaia-brand.webp', alt: 'The gaia wordmark in white over a vivid aerial texture of orange, pink, green, and gold' },
     myRole:
-      'I joined Gaia as Creative Director in August 2024 and was promoted to lead global marketing in January 2025. I set marketing priorities with the founders and investors, built the team, and directed brand, content, PR, paid media, partnerships, and regional community.',
+      'I joined Gaia as Creative Director in August 2024 and was promoted to Global Head of Marketing in January 2025. I built the marketing department from the ground up, led a global team of 20+ reporting to the CEO and COO, and set quarterly targets for product adoption, partnerships, and community growth.',
     stats: [
-      { metric: '50K → 700K+', label: 'Network nodes in one year while I led global marketing' },
+      { metric: '50K → 710K', label: 'Network nodes in one year while I led global marketing' },
       { metric: '5 mo.', label: 'From Creative Director to Global Head of Marketing' },
       { metric: '326K', label: 'Discord and Telegram members served by the regional community teams I directed' },
       { metric: '111+', label: 'Partnerships and integrations in one year' },
@@ -637,7 +637,12 @@ export const caseStudies = {
       {
         heading: 'The challenge',
         body:
-          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once, the operators powering the network and the developers building on it, while giving a technical product a brand people wanted to be part of.',
+          'Gaia is a decentralized AI network run by the people who operate its nodes. Marketing had to speak to two audiences at once, the operators powering the network and the developers building on it, while giving a technical product a brand people wanted to be part of. Adoption data pointed the way: I repositioned the platform around developers who wanted to run and customize AI models on their own hardware.',
+      },
+      {
+        heading: 'Gaia Domains',
+        body:
+          'I led go-to-market strategy and customer acquisition for Gaia Domains, a service that gives AI agents custom web addresses. It generated $700K in sales within four months of launch.',
       },
       {
         heading: 'Building the team',
@@ -652,7 +657,7 @@ export const caseStudies = {
       {
         heading: 'Partners and builders',
         body:
-          'I planned campaigns with integration partners across an ecosystem of more than 111 partners, and led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
+          'I led joint marketing campaigns with MoonPay and Linea and oversaw marketing across more than 111 ecosystem partnerships and product integrations. I also led Gaia’s first Autonomous Agents Hackathon, recruiting its sponsors and partners.',
       },
       {
         heading: 'Beyond the screen',
@@ -703,7 +708,7 @@ export const caseStudies = {
     category: 'Production',
     title: 'DC Comics Presents Visionnaires',
     intro: 'A documentary series about the artists behind DC Comics.',
-    role: 'Creator & Showrunner',
+    role: 'Creator & Senior Producer',
     scope: 'Documentary series',
     hero: {
       kind: 'video',
@@ -713,7 +718,7 @@ export const caseStudies = {
       watchLabel: 'Watch the film',
     },
     myRole:
-      'I created DC’s Visionnaires, a documentary series that explores the artists behind DC Comics, and served as its showrunner.',
+      'As a senior producer at Warner Bros., I developed and pitched Visionnaires, a documentary series profiling the artists behind DC Comics. I secured an order for eight episodes and produced the first film.',
     sections: [
       {
         heading: 'The series',
@@ -938,12 +943,13 @@ export const caseStudies = {
     category: 'Brand & Marketing',
     title: '4K Protocol',
     intro: 'I led marketing and brand for a company that put luxury watches, sneakers and other collectibles on the blockchain.',
-    role: 'Director of Brand Marketing & GTM',
+    role: 'Director of Brand Marketing & Creative',
     scope: 'Marketing, Brand & Go-to-Market',
+    period: 'Jun 2021 – May 2024',
     tile: { kind: 'field', src: '/work/4k-logo.webp', bg: '#0E36FF', logoWidth: 'auto', logoHeight: '62%', alt: '4K logo' },
     hero: { kind: 'image', src: '/work/4k-cover.webp', alt: 'The 4K logo in white on a bright blue field, with the line All The World’s Assets On-Chain' },
     myRole:
-      'I led marketing and brand at 4K. I owned the strategy, positioning, go-to-market and rebrand, and led the team and partners who took it to market.',
+      'I joined 4K as Head of Production in June 2021 and was promoted to Director of Brand Marketing & Creative in September 2022, reporting directly to the CEO. I led marketing and creative, managed brand strategy, agency relationships and departmental spending, and had final approval over brand messaging and creative.',
     stats: [
       { metric: '$5M → $10M+', label: 'Assets held in the 4K vault, July 2022 to March 2023, per company decks' },
       { metric: '1:1', label: 'Every NFT backed by a real item in an insured vault, redeemable at any time' },
@@ -973,7 +979,7 @@ export const caseStudies = {
       {
         heading: 'The rebrand',
         body:
-          'I led the move from the dark, space-themed 2022 look to a clean blue and white identity under the line “All The World’s Assets On-Chain.” The new system put the item at the center of every screen and slide, and carried across the product, the channels and every deck the company used in 2023.',
+          'I led the move from the dark, space-themed 2022 look to a clean blue and white identity under the line “All The World’s Assets On-Chain.” The new system put the item at the center of every screen and slide, and carried across the product, the channels and every deck the company used in 2023. I also directed the website redesign and the advertising campaigns that introduced it.',
       },
       {
         heading: 'Going to market',
@@ -993,7 +999,7 @@ export const caseStudies = {
       {
         heading: 'The results',
         body:
-          'Assets in 4K’s Delaware vault grew from more than $5 million in July 2022 to more than $10 million by March 2023, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade.',
+          'Assets in 4K’s Delaware vault grew from more than $5 million in July 2022 to more than $10 million by March 2023, according to the company’s own decks. The vault held pieces like a Rolex Daytona Meteorite, a Louis Vuitton × Nike Air Force 1 and a graded, unopened Final Fantasy cartridge. 4K NFTs traded on OpenSea and were used as loan collateral on Arcade. I also helped expand 4K into financial services through a lending partnership that let collectors borrow against the value of their assets.',
       },
     ],
     gallery: [

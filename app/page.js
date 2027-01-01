@@ -8,7 +8,7 @@ import { getHomeContent } from '../lib/content'
 export const revalidate = 10
 
 export const metadata = {
-  title: 'Ryan Palmieri — Brand & Marketing Leader',
+  title: 'Ryan Palmieri — Head of Marketing, Brand Strategy & Growth',
   description:
     'Storyteller building brands and marketing engines for the machine age. Marketing leadership, brand strategy, go-to-market, and creative direction. Los Angeles · Former Global Head of Marketing at Gaia.',
   alternates: { canonical: '/' },
